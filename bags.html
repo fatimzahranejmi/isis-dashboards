@@ -268,8 +268,123 @@
       border: 1px solid rgba(15, 118, 110, 0.22);
       border-radius: 6px;
       padding: 7px 10px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       font-weight: 600;
+    }
+
+    .radar-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 560px) {
+      .radar-grid { grid-template-columns: 1fr; }
+    }
+    .radar-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .radar-card-active {
+      border-color: rgba(15, 118, 110, 0.38);
+      background: rgba(204, 251, 241, 0.22);
+    }
+    .radar-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .radar-platform {
+      font-size: 12.2px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+    .radar-detail {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+      font-family: var(--font-mono);
+      word-break: break-word;
+    }
+    .radar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+    .radar-btn {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11.2px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 5px;
+      text-decoration: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-medium);
+      color: var(--text-primary);
+      transition: all 0.14s ease;
+    }
+    .radar-btn:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+    }
+    .radar-btn-primary {
+      background: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+    .radar-btn-primary:hover {
+      background: #115E59;
+      color: #FFFFFF;
+    }
+
+    .gads-box {
+      background: var(--bg-app);
+      border: 1px solid rgba(15, 118, 110, 0.35);
+      border-radius: 8px;
+      padding: 11px 12px;
+      margin-bottom: 14px;
+    }
+    .gads-header {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--brand-teal);
+      margin-bottom: 4px;
+    }
+    .gads-meta {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .gads-creative-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    @media (max-width: 560px) {
+      .gads-creative-list { grid-template-columns: 1fr; }
+    }
+    .gads-creative-card {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      text-decoration: none;
+      transition: border-color 0.14s ease;
+    }
+    .gads-creative-card:hover {
+      border-color: var(--brand-teal);
     }
 
     .tag-list {
@@ -419,7 +534,7 @@
     <!-- Top Editorial Bar -->
     <div class="top-bar">
       <div class="top-brand">DABI &amp; CO. &nbsp;·&nbsp; INTERNAL, FOR THE SALES TEAM</div>
-      <div class="top-meta">Prepared Dec 06, 2026 &nbsp;·&nbsp; Pre-Call Qualification Brief</div>
+      <div class="top-meta">Prepared Dec 07, 2026 &nbsp;·&nbsp; Pre-Call Qualification Brief</div>
     </div>
 
     <!-- Hero Snapshot -->
@@ -427,7 +542,7 @@
       <div>
         <div class="brand-title">BAGS</div>
         <div class="brand-handle">@bags_saudi_arabia · 9,924 IG Followers</div>
-        <p class="brand-summary">A Saudi-based homegrown handbag brand creating thoughtfully designed, durable leather goods and totes built to accompany modern women from morning meetings to quiet evenings. Operating on an e-commerce model via Zid, they focus on craftsmanship, everyday practicality, and sleek aesthetics under the banner &#x27;Your Day. Your Way. Your BAGS&#x27;.</p>
+        <p class="brand-summary">BAGS is a Saudi-owned label creating functional, thoughtfully designed everyday handbags like the Aura and Abyss models, operating entirely online via their Zid store. Their collections focus on high-durability craftsmanship that seamlessly transitions from busy workdays to relaxed personal moments.</p>
         <div class="quick-links">
           <a href="https://www.instagram.com/bags_saudi_arabia/" target="_blank" class="link-pill link-pill-primary">Instagram ↗</a>
 <a href="https://www.tiktok.com/@bagssaudi" target="_blank" class="link-pill">TikTok ↗</a>
@@ -452,7 +567,7 @@
           <div class="kpi-value">
             <span class="badge badge-green">Best Fit · Pursue Actively</span>
           </div>
-          <div class="kpi-industry-main">Industry: Saudi Designer Handbags &amp; Totes</div>
+          <div class="kpi-industry-main">Industry: Women&#x27;s Designer Handbags &amp; Totes</div>
           <div class="kpi-sub">Group: Fashion, Accessories &amp; Design-Led</div>
         </div>
 
@@ -502,46 +617,38 @@
       <!-- Left: Published Ads, Pixels & Identity-Locked Ad Library -->
       <div class="card">
         <div class="section-header">
-          <div class="section-title">2A. Published Ads &amp; Pixel Forensics</div>
-          <div class="section-subtitle">Exact-domain Google Ads count, site pixel IDs, and identity-locked Live Ad Library links.</div>
+          <div class="section-title">2A. Published Ads, Channel Pixel Radar &amp; Ad Libraries</div>
+          <div class="section-subtitle">Auto-verified Google/YouTube creatives, installed ad pixels (Meta/Snap/TikTok), and identity-locked 1-click Ad Library buttons.</div>
         </div>
 
         <div class="verdict-banner" style="border-left-color: #0F766E;">
           <div class="verdict-title">Published Ads &amp; Tracking Check</div>
-          <div class="verdict-text">0 published Google Ads on &#x27;bags.com.sa&#x27;, BUT active Meta Pixel, TikTok Pixel, Snapchat Pixel installed on their own site (confirms past/active social ad setup — click exact-match Meta/TikTok links below to check live ad count).</div>
+          <div class="verdict-text">0 published Google Ads on &#x27;bags.com.sa&#x27;, BUT active Meta Pixel, TikTok Pixel, Snapchat Pixel (ID: abdde9d3…) detected on their website (confirms paid social ad setup — use the 1-click channel buttons below to view live creatives).</div>
         </div>
 
-        <div class="mini-stats" style="grid-template-columns: 1fr 1fr;">
-          <div class="mini-stat">
-            <div class="mini-stat-lbl">Published Google Ads (Exact Domain)</div>
-            <div class="mini-stat-val">0 Ads (bags.com.sa)</div>
-          </div>
-          <div class="mini-stat">
-            <div class="mini-stat-lbl">Ad Pixels on Brand's Site</div>
-            <div class="mini-stat-val">3 Active Pixel(s)</div>
-          </div>
+        <div class="identity-guard">🔒 Locked to exact domain &#x27;bags.com.sa&#x27; &amp; IG &#x27;@bags_saudi_arabia&#x27; (prevents namesake brand mix-ups)</div>
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">4-Platform Ad &amp; Pixel Radar (1-Click Live Inspection)</div>
+        <div class="radar-grid">
+          <div class="radar-card radar-card-active">  <div>    <div class="radar-top">      <span class="radar-platform">Meta (Instagram &amp; FB)</span>      <span class="badge badge-green">Pixel Active ✓</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Meta Pixel installed on site</div>  </div>  <div class="radar-actions"><a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22bags.com.sa%22&amp;search_type=keyword_exact_phrase" target="_blank" class="radar-btn radar-btn-primary">Search &quot;bags.com.sa&quot; ↗</a><a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22bags_saudi_arabia%22&amp;search_type=keyword_exact_phrase" target="_blank" class="radar-btn">By &quot;@bags_saudi_arabia&quot; ↗</a></div></div>
+<div class="radar-card radar-card-active">  <div>    <div class="radar-top">      <span class="radar-platform">Snapchat Ads</span>      <span class="badge badge-green">Pixel Active ✓</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Snap Pixel (abdde9d3-a99…)</div>  </div>  <div class="radar-actions"><a href="https://adsgallery.snap.com/?q=bags.com.sa" target="_blank" class="radar-btn radar-btn-primary">Snap Ads Gallery ↗</a></div></div>
+<div class="radar-card radar-card-active">  <div>    <div class="radar-top">      <span class="radar-platform">TikTok Ads</span>      <span class="badge badge-green">Pixel Active ✓</span>    </div>    <div class="radar-detail" style="margin-top:5px;">TikTok Pixel installed on site · @bagssaudi</div>  </div>  <div class="radar-actions"><a href="https://library.tiktok.com/ads?region=ALL&amp;adv_name=bags.com.sa" target="_blank" class="radar-btn radar-btn-primary">TikTok Ad Library ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Google &amp; YouTube Ads</span>      <span class="badge badge-neutral">0 Published Ads</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Auto-checked &#x27;bags.com.sa&#x27;: 0 ads</div>  </div>  <div class="radar-actions"><a href="https://adstransparency.google.com/?region=SA&amp;domain=bags.com.sa" target="_blank" class="radar-btn">Google Transparency ↗</a></div></div>
         </div>
+
+        
 
         <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Pixels, Payments &amp; Booking Stack</div>
-        <div class="tag-list">
+        <div class="tag-list" style="margin-bottom: 2px;">
           <span class="tech-tag" style="border-color:#0F766E; color:#0F766E;">📡 Meta Pixel</span>
 <span class="tech-tag" style="border-color:#0F766E; color:#0F766E;">📡 TikTok Pixel</span>
-<span class="tech-tag" style="border-color:#0F766E; color:#0F766E;">📡 Snapchat Pixel</span>
+<span class="tech-tag" style="border-color:#0F766E; color:#0F766E;">📡 Snapchat Pixel (ID: abdde9d3…)</span>
 <span class="tech-tag" style="border-color:#0F766E; color:#0F766E;">📡 Google Tag Manager</span>
 <span class="tech-tag">💳 Tabby (تابي)</span>
 <span class="tech-tag">💳 Tamara (تمارا)</span>
 <span class="tech-tag">💳 Mada (مدى)</span>
 <span class="tech-tag">💳 Apple Pay</span>
 <span class="tech-tag">🛍️ Zid Store (زد)</span>
-        </div>
-
-        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-top: 8px; margin-bottom: 6px;">1-Click Live Ad Library (Identity-Locked to Avoid Brand Mix-Ups)</div>
-        <div class="identity-guard">🔒 Identity-locked to exact domain &#x27;bags.com.sa&#x27; &amp; IG &#x27;@bags_saudi_arabia&#x27; (prevents namesake brand mix-ups)</div>
-        <div class="quick-links" style="margin-top: 8px;">
-          <a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22bags.com.sa%22&amp;search_type=keyword_exact_phrase" target="_blank" class="link-pill link-pill-primary">Meta Ad Library ("bags.com.sa") ↗</a>
-<a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22bags_saudi_arabia%22&amp;search_type=keyword_exact_phrase" target="_blank" class="link-pill">Meta by @bags_saudi_arabia ↗</a>
-<a href="https://library.tiktok.com/ads?region=SA&amp;adv_name=bags.com.sa" target="_blank" class="link-pill">TikTok Ad Library ↗</a>
-<a href="https://adstransparency.google.com/?region=SA&amp;domain=bags.com.sa" target="_blank" class="link-pill">Google Ads Transparency ↗</a>
         </div>
       </div>
 
@@ -563,7 +670,7 @@
           <tbody>
             <tr><td><strong>Saudi Payment &amp; BNPL Gateways</strong></td><td><span class="pts-pill badge-green">+2</span></td><td style="color: var(--text-secondary);">Tabby (تابي), Tamara (تمارا), Mada (مدى), Apple Pay active — requires official Commercial Registration (سجل تجاري) &amp; active checkout volume.</td></tr>
 <tr><td><strong>Physical Studio / Salon / Showroom</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">Online-only / D2C setup (no physical showroom rent detected).</td></tr>
-<tr><td><strong>Prior Paid Ads / Pixel Setup</strong></td><td><span class="pts-pill badge-green">+2</span></td><td style="color: var(--text-secondary);">Verified ad setup (Meta Pixel, TikTok Pixel, Snapchat Pixel, Google Tag Manager) — confirms willingness to fund paid acquisition.</td></tr>
+<tr><td><strong>Prior Paid Ads / Pixel Setup</strong></td><td><span class="pts-pill badge-green">+2</span></td><td style="color: var(--text-secondary);">Verified ad setup (Meta Pixel, TikTok Pixel, Snapchat Pixel (ID: abdde9d3…), Google Tag Manager) — confirms willingness to fund paid acquisition.</td></tr>
 <tr><td><strong>Paid Storefront / Booking Tech</strong></td><td><span class="pts-pill badge-green">+1</span></td><td style="color: var(--text-secondary);">Pays for dedicated domain/platform (bags.com.sa).</td></tr>
 <tr><td><strong>Package / Item Margin</strong></td><td><span class="pts-pill badge-green">+1</span></td><td style="color: var(--text-secondary);">Handbags, Totes &amp; Leather Goods carries healthy ticket sizes where a handful of orders cover fee + ad spend.</td></tr>
 <tr><td><strong>Audience &amp; Demand Scale</strong></td><td><span class="pts-pill badge-green">+1</span></td><td style="color: var(--text-secondary);">9,924 followers indicates an active repeat customer base.</td></tr>
@@ -596,7 +703,7 @@
 
       <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Buying Signals (Dabi &amp; Co. Section 5)</div>
       <ul class="clean-list">
-        <li>Tested Paid Ads: 0 published Google Ads on &#x27;bags.com.sa&#x27;, BUT active Meta Pixel, TikTok Pixel, Snapchat Pixel installed on their own site (confirms past/active social ad setup — click exact-match Meta/TikTok links below to check live ad count).</li><li>Upcoming Saudi Occasion Hook: Ideal timing to plan Founding Day (Feb 22) &amp; Ramadan/Eid campaign creatives and paid ad testing.</li>
+        <li>Tested Paid Ads: 0 published Google Ads on &#x27;bags.com.sa&#x27;, BUT active Meta Pixel, TikTok Pixel, Snapchat Pixel (ID: abdde9d3…) detected on their website (confirms paid social ad setup — use the 1-click channel buttons below to view live creatives).</li><li>Upcoming Saudi Occasion Hook: Ideal timing to plan Founding Day (Feb 22) &amp; Ramadan/Eid campaign creatives and paid ad testing.</li>
       </ul>
     </div>
 
@@ -649,11 +756,11 @@
     <div class="card">
       <div class="section-header">
         <div class="section-title">4. Sales Pitch Angle &amp; Copy-Ready Openers</div>
-        <div class="section-subtitle">The Seasonal Campaigns &amp; Paid Ads Scale track is ideal for converting their active Meta, TikTok, and Snapchat pixel traffic into higher checkout conversion rates. By aligning high-performing bag lines like Aura and Calm with key Saudi retail moments, we can scale their digital acquisition effectively.</div>
+        <div class="section-subtitle">The Seasonal Campaigns &amp; Paid Ads Scale track is ideal for leveraging their active Meta, TikTok, and Snapchat pixels to drive higher checkout conversions on their Zid store. We can capitalize on high-intent Saudi gifting and seasonal shopping moments with targeted collection drops.</div>
       </div>
 
       <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">2 Tailored Ideas to Mention on Outreach / Call</div>
-      <div class="concept-card"><strong>Idea 1:</strong> Aura &amp; Abyss &#x27;Day-to-Night&#x27; Meta Video Series showcasing the bags transitioning effortlessly from morning work meetings to evening outings.</div><div class="concept-card"><strong>Idea 2:</strong> Founding Day &amp; Ramadan Gift Drops highlighting limited-edition bag bundles and exclusive styling hooks for local gifting seasons.</div>
+      <div class="concept-card"><strong>Idea 1:</strong> A day-to-night styling series highlighting how the Abyss and Aura totes transition effortlessly from morning corporate meetings to evening outings.</div><div class="concept-card"><strong>Idea 2:</strong> A targeted Saudi seasonal drop campaign optimized for peak gifting and festive purchasing windows through performance ads on Instagram and Snapchat.</div>
 
       <div class="two-col" style="margin-top: 8px;">
         <div class="opener-box">
@@ -661,7 +768,7 @@
             <span class="opener-label">Instagram DM Opener</span>
             <button class="copy-btn" onclick="copySpecificText('igDmOpener', this)">Copy IG DM</button>
           </div>
-          <div id="igDmOpener" class="opener-text">Hey team BAGS! Loving the craftsmanship behind the Aura and Calm designs—especially how you balance everyday practicality with such clean aesthetics. We’ve been analyzing local Saudi e-commerce brands and see massive room to scale your Zid store via targeted Meta and TikTok ad funnels. Would love to share a quick 2-slide breakdown on how we scale local bag brands if you&#x27;re open to it.</div>
+          <div id="igDmOpener" class="opener-text">Hey BAGS team! Love the clean lines and everyday practicality of the Aura and Abyss designs. We&#x27;ve been analyzing your active Zid setup and pixel infrastructure, and we&#x27;d love to share a few high-impact paid social angles to scale your daily checkouts across Saudi.</div>
         </div>
 
         <div class="opener-box">
@@ -669,7 +776,7 @@
             <span class="opener-label">WhatsApp Opener</span>
             <button class="copy-btn" onclick="copySpecificText('waOpener', this)">Copy WhatsApp</button>
           </div>
-          <div id="waOpener" class="opener-text">Hi BAGS team, this is Dabi &amp; Co. We love your local handbag designs and how well the Aura and Calm lines resonate with modern Saudi women. With your Zid store and active pixels already set up, we&#x27;ve put together a brief growth concept on scaling your paid acquisition for upcoming seasonal drops. Let us know if you&#x27;d like to take a look!</div>
+          <div id="waOpener" class="opener-text">Hi from Dabi &amp; Co. We love the craftsmanship behind your Saudi-designed bags, especially how models like Calm fit the modern schedule. Would love to connect briefly on scaling your Zid store conversions through high-performing Meta and Snapchat ad campaigns.</div>
         </div>
       </div>
     </div>
@@ -723,19 +830,19 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_1')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_1', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_1" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من BAGS.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع BAGS.
 
 الجودة مو تفصيل.. هي الأساس.
 
@@ -743,7 +850,7 @@
 
 #BAGS #MadeToLast
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -800,26 +907,26 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_2')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_2', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_2" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من BAGS.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع BAGS.
 
 Calm ترافقكِ حتى في أوقات الراحة.
 تصميمها المرن يناسب الجلسات الهادئة في البيت، بنفس الراحة التي يمنحها في أيام العمل.
 خذي وقتكِ، وخذيها معكِ.
 #BAGS #HerJourney
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -876,25 +983,25 @@ Calm ترافقكِ حتى في أوقات الراحة.
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_3')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_3', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_3" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من BAGS.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع BAGS.
 
 من دون أن تُضحّي بالمظهر أو العملية.
 سعة Abyss الرحبة تحمل أغراضكِ بانسيابية، من اجتماعات الصباح حتى آخر الليل.
 #BAGS #YourDayYourWay
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -951,19 +1058,19 @@ Calm ترافقكِ حتى في أوقات الراحة.
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_4')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_4', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_4" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من BAGS.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع BAGS.
 
 ⁨	هالسنة BAGS تقول لكم شكرًا لأنكم كنتوا جزءًا من حكايتنا.
 كل اختيار منكم، وكل لحظة شاركتونا فيها كانت جزءًا من رحلتنا وعشان نختم السنة بشيء يعبّر عن تقديرنا لكم...
@@ -973,7 +1080,7 @@ Calm ترافقكِ حتى في أوقات الراحة.
 ١. تابعي حساب BAGS.
 
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1030,26 +1137,26 @@ Calm ترافقكِ حتى في أوقات الراحة.
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_5')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_5', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_5" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من BAGS.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع BAGS.
 
 Calm هي القطعة التي تشبه أسلوبكِ: بسيطة، مرنة، ودافئة في لونها.
 خطوطها النظيفة تنسجم مع كل إطلالة، وتمنحكِ حضوراً راقياً في أي مكان.
 تعتمدين عليها اليوم، وغداً، وفي كل مشوار.
 #BAGS #HerJourney
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1106,25 +1213,25 @@ Calm هي القطعة التي تشبه أسلوبكِ: بسيطة، مرنة،
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_6')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_6', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_6" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من BAGS.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع BAGS.
 
 Hope بزواياها الحادة وتفاصيلها المعدنية: قطعة لها حضورها الخاص.
 تصميم واضح ومرتب، يكمل إطلالتكِ بهدوء ويبقى معكِ في كل يوم.
 #BAGS #HerStory
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
