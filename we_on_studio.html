@@ -268,8 +268,123 @@
       border: 1px solid rgba(15, 118, 110, 0.22);
       border-radius: 6px;
       padding: 7px 10px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       font-weight: 600;
+    }
+
+    .radar-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 560px) {
+      .radar-grid { grid-template-columns: 1fr; }
+    }
+    .radar-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .radar-card-active {
+      border-color: rgba(15, 118, 110, 0.38);
+      background: rgba(204, 251, 241, 0.22);
+    }
+    .radar-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .radar-platform {
+      font-size: 12.2px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+    .radar-detail {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+      font-family: var(--font-mono);
+      word-break: break-word;
+    }
+    .radar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+    .radar-btn {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11.2px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 5px;
+      text-decoration: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-medium);
+      color: var(--text-primary);
+      transition: all 0.14s ease;
+    }
+    .radar-btn:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+    }
+    .radar-btn-primary {
+      background: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+    .radar-btn-primary:hover {
+      background: #115E59;
+      color: #FFFFFF;
+    }
+
+    .gads-box {
+      background: var(--bg-app);
+      border: 1px solid rgba(15, 118, 110, 0.35);
+      border-radius: 8px;
+      padding: 11px 12px;
+      margin-bottom: 14px;
+    }
+    .gads-header {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--brand-teal);
+      margin-bottom: 4px;
+    }
+    .gads-meta {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .gads-creative-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    @media (max-width: 560px) {
+      .gads-creative-list { grid-template-columns: 1fr; }
+    }
+    .gads-creative-card {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      text-decoration: none;
+      transition: border-color 0.14s ease;
+    }
+    .gads-creative-card:hover {
+      border-color: var(--brand-teal);
     }
 
     .tag-list {
@@ -419,7 +534,7 @@
     <!-- Top Editorial Bar -->
     <div class="top-bar">
       <div class="top-brand">DABI &amp; CO. &nbsp;·&nbsp; INTERNAL, FOR THE SALES TEAM</div>
-      <div class="top-meta">Prepared Dec 06, 2026 &nbsp;·&nbsp; Pre-Call Qualification Brief</div>
+      <div class="top-meta">Prepared Dec 07, 2026 &nbsp;·&nbsp; Pre-Call Qualification Brief</div>
     </div>
 
     <!-- Hero Snapshot -->
@@ -427,7 +542,7 @@
       <div>
         <div class="brand-title">We On Studio</div>
         <div class="brand-handle">@weon.sa · 2,037 IG Followers</div>
-        <p class="brand-summary">We On Studio is a boutique reformer pilates studio operating in Al Malqa, Riyadh, offering mindful movement and personal guidance with packages like single classes at SAR 215, 4 classes at SAR 780, and 10 classes at SAR 1,755. They focus on precision, breath, and a softer kind of strength in a specialized neighborhood environment.</p>
+        <p class="brand-summary">We On Studio is a boutique reformer pilates space located in Al Malqa, Riyadh, offering mindful movement classes focused on precision and strength. Their pricing ranges from SAR 215 for a single drop-in class up to SAR 1,755 for a 10-class pack.</p>
         <div class="quick-links">
           <a href="https://www.instagram.com/weon.sa/" target="_blank" class="link-pill link-pill-primary">Instagram ↗</a>
 <a href="https://www.tiktok.com/@weonstudio" target="_blank" class="link-pill">TikTok ↗</a>
@@ -489,7 +604,7 @@
         </thead>
         <tbody>
           <tr><td><strong>Saudi-based, Saudi customers</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Verified operating in Saudi Arabia &amp; serving Saudi customers.</td></tr>
-<tr><td><strong>Business ready to sell</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Actively operating &amp; selling (last posted 11d ago).</td></tr>
+<tr><td><strong>Business ready to sell</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Actively operating &amp; selling (last posted 12d ago).</td></tr>
 <tr><td><strong>Clear way to buy / book</strong></td><td><span class="pts-pill badge-amber">1 / 2</span></td><td style="color: var(--text-secondary);">Bookings handled via IG bio / DM / walk-in map pin (no direct online booking app linked).</td></tr>
 <tr><td><strong>Brand basics &amp; visuals ready</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Branded identity, clear bio, and usable product/service visuals on grid.</td></tr>
         </tbody>
@@ -501,37 +616,30 @@
       <!-- Left: Published Ads, Pixels & Identity-Locked Ad Library -->
       <div class="card">
         <div class="section-header">
-          <div class="section-title">2A. Published Ads &amp; Pixel Forensics</div>
-          <div class="section-subtitle">Exact-domain Google Ads count, site pixel IDs, and identity-locked Live Ad Library links.</div>
+          <div class="section-title">2A. Published Ads, Channel Pixel Radar &amp; Ad Libraries</div>
+          <div class="section-subtitle">Auto-verified Google/YouTube creatives, installed ad pixels (Meta/Snap/TikTok), and identity-locked 1-click Ad Library buttons.</div>
         </div>
 
         <div class="verdict-banner" style="border-left-color: #B45309;">
           <div class="verdict-title">Published Ads &amp; Tracking Check</div>
-          <div class="verdict-text">No standalone domain to host ad pixels or Google Ads — click exact-handle Meta link below to check if they boosted IG posts.</div>
+          <div class="verdict-text">No standalone domain to host ad pixels or Google Ads — click the exact-handle Meta/Snap links below to check for boosted social ads.</div>
         </div>
 
-        <div class="mini-stats" style="grid-template-columns: 1fr 1fr;">
-          <div class="mini-stat">
-            <div class="mini-stat-lbl">Published Google Ads (Exact Domain)</div>
-            <div class="mini-stat-val">No Custom Domain</div>
-          </div>
-          <div class="mini-stat">
-            <div class="mini-stat-lbl">Ad Pixels on Brand's Site</div>
-            <div class="mini-stat-val">0 Conversion Pixels</div>
-          </div>
+        <div class="identity-guard">🔒 Locked to exact handle &#x27;@weon.sa&#x27; (no custom domain — verify handle match on click)</div>
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">4-Platform Ad &amp; Pixel Radar (1-Click Live Inspection)</div>
+        <div class="radar-grid">
+          <div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Meta (Instagram &amp; FB)</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No standalone site to scan</div>  </div>  <div class="radar-actions"><a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22weon.sa%22&amp;search_type=keyword_exact_phrase" target="_blank" class="radar-btn">Search &quot;weon.sa&quot; ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Snapchat Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No standalone site to scan</div>  </div>  <div class="radar-actions"><a href="https://adsgallery.snap.com/?q=weon.sa" target="_blank" class="radar-btn">Snap Ads Gallery ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">TikTok Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No standalone site to scan · @weonstudio</div>  </div>  <div class="radar-actions"><a href="https://library.tiktok.com/ads?region=ALL&amp;adv_name=weonstudio" target="_blank" class="radar-btn">TikTok Ad Library ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Google &amp; YouTube Ads</span>      <span class="badge badge-neutral">N/A (No Domain)</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Requires custom website domain</div>  </div>  <div class="radar-actions"><a href="https://adstransparency.google.com/?region=SA" target="_blank" class="radar-btn">Google Transparency ↗</a></div></div>
         </div>
+
+        
 
         <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Pixels, Payments &amp; Booking Stack</div>
-        <div class="tag-list">
+        <div class="tag-list" style="margin-bottom: 2px;">
           <span class="tech-tag">📍 In-Studio / Google Maps + IG Bio</span>
-        </div>
-
-        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-top: 8px; margin-bottom: 6px;">1-Click Live Ad Library (Identity-Locked to Avoid Brand Mix-Ups)</div>
-        <div class="identity-guard">🔒 Identity-locked to exact handle &#x27;@weon.sa&#x27; (no custom domain — verify handle match in Ad Library)</div>
-        <div class="quick-links" style="margin-top: 8px;">
-          <a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22weon.sa%22&amp;search_type=keyword_exact_phrase" target="_blank" class="link-pill link-pill-primary">Meta Ad Library ("weon.sa") ↗</a>
-<a href="https://library.tiktok.com/ads?region=SA&amp;adv_name=weonstudio" target="_blank" class="link-pill">TikTok Ad Library ↗</a>
-<a href="https://adstransparency.google.com/?region=SA" target="_blank" class="link-pill">Google Ads Transparency ↗</a>
         </div>
       </div>
 
@@ -572,7 +680,7 @@
       <div class="mini-stats">
         <div class="mini-stat">
           <div class="mini-stat-lbl">Last Post</div>
-          <div class="mini-stat-val">11d ago</div>
+          <div class="mini-stat-val">12d ago</div>
         </div>
         <div class="mini-stat">
           <div class="mini-stat-lbl">Avg / Max Gap Between Posts</div>
@@ -586,7 +694,7 @@
 
       <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Buying Signals (Dabi &amp; Co. Section 5)</div>
       <ul class="clean-list">
-        <li>Irregular Posting + High Brand Care: Irregular / Stretched Founder (Last post 11d ago · Max gap 29d) — owner cares about quality but is stretched thin running everything alone.</li><li>Relying on Organic Reach Alone: 0 published Google Ads &amp; 0 site pixels — ready for a structured 1,000–2,000 SAR/mo paid ads test.</li><li>Friction in Buying Path: Good product visuals, but customers must DM manually with no direct link-in-bio or WhatsApp click-to-order.</li><li>Active Launch / Collection Window: Recent bio or posts signal a new opening, collection drop, or seasonal offer.</li><li>Upcoming Saudi Occasion Hook: Ideal timing to plan Founding Day (Feb 22) &amp; Ramadan/Eid campaign creatives and paid ad testing.</li>
+        <li>Irregular Posting + High Brand Care: Irregular / Stretched Founder (Last post 12d ago · Max gap 29d) — owner cares about quality but is stretched thin running everything alone.</li><li>Relying on Organic Reach Alone: 0 published Google Ads &amp; 0 site pixels — ready for a structured 1,000–2,000 SAR/mo paid ads test.</li><li>Friction in Buying Path: Good product visuals, but customers must DM manually with no direct link-in-bio or WhatsApp click-to-order.</li><li>Active Launch / Collection Window: Recent bio or posts signal a new opening, collection drop, or seasonal offer.</li><li>Upcoming Saudi Occasion Hook: Ideal timing to plan Founding Day (Feb 22) &amp; Ramadan/Eid campaign creatives and paid ad testing.</li>
       </ul>
     </div>
 
@@ -597,11 +705,11 @@
     <div class="card">
       <div class="section-header">
         <div class="section-title">4. Sales Pitch Angle &amp; Copy-Ready Openers</div>
-        <div class="section-subtitle">The Steady Content (SMM) + Starter Paid Ads track fits We On Studio perfectly by establishing a consistent, aesthetic posting cadence for their reformer sessions while deploying hyper-local Meta ads targeting fitness-focused women in Al Malqa and surrounding Riyadh neighborhoods to drive intro pack bookings.</div>
+        <div class="section-subtitle">The Steady Content (SMM) + Starter Paid Ads track is ideal for establishing local neighborhood awareness in Al Malqa, stabilizing your posting cadence, and driving consistent first-time class bookings.</div>
       </div>
 
       <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">2 Tailored Ideas to Mention on Outreach / Call</div>
-      <div class="concept-card"><strong>Idea 1:</strong> Al Malqa Neighborhood Intro: Hyper-local Meta video ads showcasing the serene studio atmosphere, reformer machine details, and a special first-timer trial pack to fill empty reformer slots.</div><div class="concept-card"><strong>Idea 2:</strong> Precision &amp; Form Series: Short-form Reels highlighting instructor corrections and mindful breathing, demonstrating the studio&#x27;s boutique, high-attention coaching style to convert curious locals.</div>
+      <div class="concept-card"><strong>Idea 1:</strong> Introductory Trial Pack Campaign targeting women in Al Malqa and neighboring Riyadh districts looking for a boutique wellness routine.</div><div class="concept-card"><strong>Idea 2:</strong> Aesthetic Studio Atmosphere Reels highlighting reformer mechanics, breathwork, and the premium instructor-led experience.</div>
 
       <div class="two-col" style="margin-top: 8px;">
         <div class="opener-box">
@@ -609,7 +717,7 @@
             <span class="opener-label">Instagram DM Opener</span>
             <button class="copy-btn" onclick="copySpecificText('igDmOpener', this)">Copy IG DM</button>
           </div>
-          <div id="igDmOpener" class="opener-text">Hey team We On! Love the aesthetic and focus on precision at the Al Malqa space. We’ve been helping boutique movement studios in Riyadh turn local IG scrollers into steady studio bookings with targeted meta ads. Would you be open to seeing a quick breakdown of how we&#x27;d fill your reformer classes?</div>
+          <div id="igDmOpener" class="opener-text">Hey We On team! Love the aesthetic and thoughtful approach you&#x27;re building over at Al Malqa. We&#x27;re Dabi &amp; Co., a local studio growth partner here in KSA—would love to chat about helping you fill up those reformer spots consistently.</div>
         </div>
 
         <div class="opener-box">
@@ -617,7 +725,7 @@
             <span class="opener-label">WhatsApp Opener</span>
             <button class="copy-btn" onclick="copySpecificText('waOpener', this)">Copy WhatsApp</button>
           </div>
-          <div id="waOpener" class="opener-text">Hi from Dabi &amp; Co.! We love what you&#x27;re building with We On Studio in Al Malqa. We specialize in helping boutique Riyadh studios scale class bookings through steady content and local paid ads. Let us know if you&#x27;d like to check out a quick 2-minute growth audit for your studio!</div>
+          <div id="waOpener" class="opener-text">Hi We On Studio! This is Dabi &amp; Co. We love your reformer space in Al Malqa. We help boutique studios in Riyadh scale their class bookings through steady social media and localized paid ads. Let&#x27;s connect!</div>
         </div>
       </div>
     </div>
@@ -671,19 +779,19 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_1')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_1', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_1" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من We On Studio.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع We On Studio.
 
 عرض البلاك فرايدي في وي أون 🖤
 خصم ٣٥٪ على كلاسات البيلاتس ريفورمر لفترة محدودة.
@@ -697,7 +805,7 @@
 Black Friday is here at We\On. 🖤
 Get 35% off Reformer Pilates classes f
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -754,19 +862,19 @@ Get 35% off Reformer Pilates classes f
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_2')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_2', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_2" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من We On Studio.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع We On Studio.
 
 القوة مو دايمًا في إنك تسوين أكثر.
 أحيانًا تكون في حركة وحدة،
@@ -783,7 +891,7 @@ Strength isn’t always about doing more.
 Sometimes, it’s about doing one movement,
 w
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -840,19 +948,19 @@ w
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_3')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_3', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_3" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من We On Studio.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع We On Studio.
 
 إنتِ تتحرّكين.
 وإحنا ننتبه للتفاصيل اللي تصنع الفرق.
@@ -868,7 +976,7 @@ We guide.
 We adjust.
 And we know when it’s time to take you furthe
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -925,19 +1033,19 @@ And we know when it’s time to take you furthe
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_4')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_4', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_4" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من We On Studio.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع We On Studio.
 
 You already know the movement.
 Now it’s about refining it.
@@ -950,7 +1058,7 @@ WE challenge what you already know, so your movement keeps evolving.
 
 You know the move. Now own 
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1007,19 +1115,19 @@ You know the move. Now own
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_5')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_5', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_5" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من We On Studio.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع We On Studio.
 
 Starting doesn’t mean knowing everything from day one.
 
@@ -1027,7 +1135,7 @@ Your first session is for discovering the Reformer.
 Then you start understanding the movement.
 With every session, things feel more familiar, and confidence follows
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1084,19 +1192,19 @@ With every session, things feel more familiar, and confidence follows
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_6')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_6', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_6" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من We On Studio.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع We On Studio.
 
 Why We\On?
 
@@ -1105,7 +1213,7 @@ Because movement is only part of it.
 ON is what you feel, your energy, your focus, your confidence, your movement.
 WE is everything that happens around it, the guidance, the details, the corrections, and the
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
