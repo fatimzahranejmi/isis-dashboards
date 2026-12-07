@@ -268,8 +268,123 @@
       border: 1px solid rgba(15, 118, 110, 0.22);
       border-radius: 6px;
       padding: 7px 10px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       font-weight: 600;
+    }
+
+    .radar-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 560px) {
+      .radar-grid { grid-template-columns: 1fr; }
+    }
+    .radar-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .radar-card-active {
+      border-color: rgba(15, 118, 110, 0.38);
+      background: rgba(204, 251, 241, 0.22);
+    }
+    .radar-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .radar-platform {
+      font-size: 12.2px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+    .radar-detail {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+      font-family: var(--font-mono);
+      word-break: break-word;
+    }
+    .radar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+    .radar-btn {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11.2px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 5px;
+      text-decoration: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-medium);
+      color: var(--text-primary);
+      transition: all 0.14s ease;
+    }
+    .radar-btn:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+    }
+    .radar-btn-primary {
+      background: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+    .radar-btn-primary:hover {
+      background: #115E59;
+      color: #FFFFFF;
+    }
+
+    .gads-box {
+      background: var(--bg-app);
+      border: 1px solid rgba(15, 118, 110, 0.35);
+      border-radius: 8px;
+      padding: 11px 12px;
+      margin-bottom: 14px;
+    }
+    .gads-header {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--brand-teal);
+      margin-bottom: 4px;
+    }
+    .gads-meta {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .gads-creative-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    @media (max-width: 560px) {
+      .gads-creative-list { grid-template-columns: 1fr; }
+    }
+    .gads-creative-card {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      text-decoration: none;
+      transition: border-color 0.14s ease;
+    }
+    .gads-creative-card:hover {
+      border-color: var(--brand-teal);
     }
 
     .tag-list {
@@ -419,7 +534,7 @@
     <!-- Top Editorial Bar -->
     <div class="top-bar">
       <div class="top-brand">DABI &amp; CO. &nbsp;·&nbsp; INTERNAL, FOR THE SALES TEAM</div>
-      <div class="top-meta">Prepared Dec 06, 2026 &nbsp;·&nbsp; Pre-Call Qualification Brief</div>
+      <div class="top-meta">Prepared Dec 07, 2026 &nbsp;·&nbsp; Pre-Call Qualification Brief</div>
     </div>
 
     <!-- Hero Snapshot -->
@@ -427,7 +542,7 @@
       <div>
         <div class="brand-title">Desert Warrior</div>
         <div class="brand-handle">@dw.activewear · 1,727 IG Followers</div>
-        <p class="brand-summary">Desert Warrior is a Saudi-based activewear brand offering premium gym t-shirts and fitness apparel designed for local athletes in cities like Jeddah. They focus on building a community-driven fitness lifestyle under the #ChampionMentality movement.</p>
+        <p class="brand-summary">Desert Warrior is a Saudi-based premium activewear brand built around a champion mentality and local gym culture. They offer performance t-shirts and fitness gear targeted at fitness enthusiasts and runners primarily in Jeddah and across the Kingdom.</p>
         <div class="quick-links">
           <a href="https://www.instagram.com/dw.activewear/" target="_blank" class="link-pill link-pill-primary">Instagram ↗</a>
 <a href="https://www.tiktok.com/@desertwarrior" target="_blank" class="link-pill">TikTok ↗</a>
@@ -452,7 +567,7 @@
           <div class="kpi-value">
             <span class="badge badge-green">Best Fit · Pursue Actively</span>
           </div>
-          <div class="kpi-industry-main">Industry: Men&#x27;s Gym Activewear</div>
+          <div class="kpi-industry-main">Industry: Men&#x27;s Gym Activewear &amp; Apparel</div>
           <div class="kpi-sub">Group: Fashion, Accessories &amp; Design-Led</div>
         </div>
 
@@ -502,8 +617,8 @@
       <!-- Left: Published Ads, Pixels & Identity-Locked Ad Library -->
       <div class="card">
         <div class="section-header">
-          <div class="section-title">2A. Published Ads &amp; Pixel Forensics</div>
-          <div class="section-subtitle">Exact-domain Google Ads count, site pixel IDs, and identity-locked Live Ad Library links.</div>
+          <div class="section-title">2A. Published Ads, Channel Pixel Radar &amp; Ad Libraries</div>
+          <div class="section-subtitle">Auto-verified Google/YouTube creatives, installed ad pixels (Meta/Snap/TikTok), and identity-locked 1-click Ad Library buttons.</div>
         </div>
 
         <div class="verdict-banner" style="border-left-color: #B45309;">
@@ -511,33 +626,25 @@
           <div class="verdict-text">0 published Google Ads on &#x27;dw-activewear.com&#x27; and 0 Meta/Snap/TikTok pixels (only GTM container installed).</div>
         </div>
 
-        <div class="mini-stats" style="grid-template-columns: 1fr 1fr;">
-          <div class="mini-stat">
-            <div class="mini-stat-lbl">Published Google Ads (Exact Domain)</div>
-            <div class="mini-stat-val">0 Ads (dw-activewear.com)</div>
-          </div>
-          <div class="mini-stat">
-            <div class="mini-stat-lbl">Ad Pixels on Brand's Site</div>
-            <div class="mini-stat-val">0 Conversion Pixels</div>
-          </div>
+        <div class="identity-guard">🔒 Locked to exact domain &#x27;dw-activewear.com&#x27; &amp; IG &#x27;@dw.activewear&#x27; (prevents namesake brand mix-ups)</div>
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">4-Platform Ad &amp; Pixel Radar (1-Click Live Inspection)</div>
+        <div class="radar-grid">
+          <div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Meta (Instagram &amp; FB)</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No Meta Pixel on site</div>  </div>  <div class="radar-actions"><a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22dw-activewear.com%22&amp;search_type=keyword_exact_phrase" target="_blank" class="radar-btn">Search &quot;dw-activewear.com&quot; ↗</a><a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22dw.activewear%22&amp;search_type=keyword_exact_phrase" target="_blank" class="radar-btn">By &quot;@dw.activewear&quot; ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Snapchat Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No Snap Pixel on site</div>  </div>  <div class="radar-actions"><a href="https://adsgallery.snap.com/?q=dw-activewear.com" target="_blank" class="radar-btn">Snap Ads Gallery ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">TikTok Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No TikTok Pixel on site · @desertwarrior</div>  </div>  <div class="radar-actions"><a href="https://library.tiktok.com/ads?region=ALL&amp;adv_name=dw-activewear.com" target="_blank" class="radar-btn">TikTok Ad Library ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Google &amp; YouTube Ads</span>      <span class="badge badge-neutral">0 Published Ads</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Auto-checked &#x27;dw-activewear.com&#x27;: 0 ads</div>  </div>  <div class="radar-actions"><a href="https://adstransparency.google.com/?region=SA&amp;domain=dw-activewear.com" target="_blank" class="radar-btn">Google Transparency ↗</a></div></div>
         </div>
 
+        
+
         <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Pixels, Payments &amp; Booking Stack</div>
-        <div class="tag-list">
+        <div class="tag-list" style="margin-bottom: 2px;">
           <span class="tech-tag" style="border-color:#0F766E; color:#0F766E;">📡 Google Tag Manager</span>
 <span class="tech-tag">💳 Tabby (تابي)</span>
 <span class="tech-tag">💳 Mada (مدى)</span>
 <span class="tech-tag">💳 Apple Pay</span>
 <span class="tech-tag">🛍️ Brand Website / Online Store</span>
-        </div>
-
-        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-top: 8px; margin-bottom: 6px;">1-Click Live Ad Library (Identity-Locked to Avoid Brand Mix-Ups)</div>
-        <div class="identity-guard">🔒 Identity-locked to exact domain &#x27;dw-activewear.com&#x27; &amp; IG &#x27;@dw.activewear&#x27; (prevents namesake brand mix-ups)</div>
-        <div class="quick-links" style="margin-top: 8px;">
-          <a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22dw-activewear.com%22&amp;search_type=keyword_exact_phrase" target="_blank" class="link-pill link-pill-primary">Meta Ad Library ("dw-activewear.com") ↗</a>
-<a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22dw.activewear%22&amp;search_type=keyword_exact_phrase" target="_blank" class="link-pill">Meta by @dw.activewear ↗</a>
-<a href="https://library.tiktok.com/ads?region=SA&amp;adv_name=dw-activewear.com" target="_blank" class="link-pill">TikTok Ad Library ↗</a>
-<a href="https://adstransparency.google.com/?region=SA&amp;domain=dw-activewear.com" target="_blank" class="link-pill">Google Ads Transparency ↗</a>
         </div>
       </div>
 
@@ -645,11 +752,11 @@
     <div class="card">
       <div class="section-header">
         <div class="section-title">4. Sales Pitch Angle &amp; Copy-Ready Openers</div>
-        <div class="section-subtitle">The Steady Content (SMM) + Starter Paid Ads track fits perfectly to revive their irregular posting cadence and establish a reliable customer acquisition funnel. Since they currently lack Meta and Google ad pixels, setting up proper tracking alongside community-focused ad campaigns will drive immediate online store checkouts.</div>
+        <div class="section-subtitle">Since they have an irregular posting cadence and zero Meta or TikTok pixels installed, the Steady Content and Starter Paid Ads track will help stabilize their organic presence and build proper tracking infrastructure for conversion campaigns.</div>
       </div>
 
       <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">2 Tailored Ideas to Mention on Outreach / Call</div>
-      <div class="concept-card"><strong>Idea 1:</strong> The #ChampionMentality Community Drop: Short-form video ads showcasing local fitness squads training in Jeddah, highlighting the durability and fit of the t-shirts during intense workouts.</div><div class="concept-card"><strong>Idea 2:</strong> The Workout Essential Bundle: Retargeting ads focused on gym-goers featuring &#x27;What&#x27;s in my gym bag&#x27; style content to boost average order value and online checkouts.</div>
+      <div class="concept-card"><strong>Idea 1:</strong> Champion Mentality UGC Drop: Partnering with local Jeddah gym trainers and runners to showcase durability and fit during heavy training sessions.</div><div class="concept-card"><strong>Idea 2:</strong> Behind the Brand &amp; Community: Highlighting the &#x27;DW Squad&#x27; running and gym community to drive emotional connection with Saudi fitness enthusiasts.</div>
 
       <div class="two-col" style="margin-top: 8px;">
         <div class="opener-box">
@@ -657,7 +764,7 @@
             <span class="opener-label">Instagram DM Opener</span>
             <button class="copy-btn" onclick="copySpecificText('igDmOpener', this)">Copy IG DM</button>
           </div>
-          <div id="igDmOpener" class="opener-text">Hey team Desert Warrior! Love the #ChampionMentality vibe and your recent community running posts in Jeddah. Saw you have an online store live—would love to share a few quick ways Dabi &amp; Co. helps Saudi activewear brands scale their checkout conversions through targeted ads.</div>
+          <div id="igDmOpener" class="opener-text">Hey Desert Warrior team! Loving the #ChampionMentality community vibe you&#x27;re building with the DW squad in Jeddah. Saw you have some great gear live, but wanted to share a few quick ways we&#x27;re helping Saudi activewear brands fix their tracking and scale paid campaigns. Open to a quick chat?</div>
         </div>
 
         <div class="opener-box">
@@ -665,7 +772,7 @@
             <span class="opener-label">WhatsApp Opener</span>
             <button class="copy-btn" onclick="copySpecificText('waOpener', this)">Copy WhatsApp</button>
           </div>
-          <div id="waOpener" class="opener-text">Salam! This is Dabi &amp; Co. We came across Desert Warrior and love your activewear focus. We specialize in scaling Saudi e-commerce brands with steady content and performance ads. Open to a quick chat this week on how we can drive more online store sales?</div>
+          <div id="waOpener" class="opener-text">Hi team, loved the recent training content on the @dw.activewear page. At Dabi &amp; Co., we help Saudi activewear brands set up clean Meta tracking and scale online orders. Would you be open to seeing a quick 3-step growth plan for the store?</div>
         </div>
       </div>
     </div>
@@ -719,23 +826,23 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          Asking a generic question without a strong hook or emotional trigger yields low comments and fails to drive algorithmic distribution. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_1')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_1', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_1" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-يوم الأرجل ولا يوم الصدر؟ المعركة الأبدية في النادي 🔥
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع Desert Warrior.
 
-شاركونا في التعليقات: أي يوم تحس فيه بإنجاز حقيقي، وأي يوم تتمنى تكنسله؟ 👇
+ايش افضل يوم في النادي بالنسبة لك؟
 
-#عقلية_بطل #محارب_الصحراء #تمرين_قوة #جيم
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -747,20 +854,11 @@
         
           <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
             <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">ايش افضل يوم في النادي بالنسبة لك؟</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">يوم الأرجل ولا يوم الصدر؟ المعركة الأبدية في النادي 🔥</span></div>
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">بداية تقليدية بدون خطاف بصري أو شعوري</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">افتتاحية عاطفية تخاطب هوية العميل في أول سطر</span></div>
             </div>
             <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Frames a polarizing choice that triggers immediate community debate and comment velocity, which feeds the recommendation algorithm. [How the LinkedIn algorithm works in 2026] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Contagious - Jonah Berger]</span>
-            </div>
-          </div>
-          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
-            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">No call to action or engagement prompt</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">شاركونا في التعليقات: أي يوم تحس فيه بإنجاز حقيقي، وأي يوم تتمنى تكنسله؟ 👇</span></div>
-            </div>
-            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Directly invites back-and-forth replies and comment engagement, extending the algorithm&#x27;s monitoring window. [How the Instagram Algorithm Works in 2026] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[The Adweek Copywriting Handbook]</span>
+              <strong>Strategic Why:</strong> رفع نسبة قراءة النص الكامل وزيادة التفاعل عبر التعليقات والرسائل المباشرة <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
             </div>
           </div>
       </div>
@@ -780,7 +878,7 @@
         
         <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
           <img src="https://instagram.fzaz2-1.fna.fbcdn.net/v/t51.82787-15/828360898_18358244806247826_7233143861789868983_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=Mzk5NzYxMjE5NTg3MDQyNzUwMTE4MzU4MjQ0ODAwMjQ3ODI2.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&amp;_nc_ohc=BhT7w3BgHm8Q7kNvwHvmKp3&amp;_nc_oc=Ado7XcqIlFwg9_D6TEyqgT6seFgYwrgUJwVEe3zCPdA7G-gb-h0zek4jsNTI-OLG49w&amp;_nc_zt=23&amp;_nc_ht=instagram.fzaz2-1.fna&amp;_nc_gid=jN2_KrwoqH_SDCtbn3InFA&amp;_nc_ss=70b8c&amp;_nc_ct=RQosPBUIFQ4lBAAAAA&amp;oh=00_AQUd1Wkx3OHgH0i-GISsJHbc5_8YzjaASBSOVzAEZlbUwg&amp;oe=6B120EA7" 
-               alt="INSTAGRAM Video Post: ما تكتمل أفضل ساعتين في اليوم إلا مع تيشرت محارب الصحراء💪🏻fc #desertwarrior..." 
+               alt="INSTAGRAM Video Post: ماتكمل افضل ساعتين في اليوم الا مع تيشيرت محارب الصحراء💪🏼 #desertwarrior #c..." 
                style="width:100%; height:100%; object-fit:cover; display:block;" 
                loading="lazy" 
                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
@@ -793,7 +891,7 @@
         <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
           <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
-            ما تكتمل أفضل ساعتين في اليوم إلا مع تيشرت محارب الصحراء💪🏻fc<br>#desertwarrior #championmentality #براند_سعودي #عقلية_بطل #محارب_الصحراء
+            ماتكمل افضل ساعتين في اليوم الا مع تيشيرت محارب الصحراء💪🏼<br>#desertwarrior #championmentality #براند_سعودي #عقلية_بطل #محارب_الصحراء
           </div>
         </div>
       </div>
@@ -801,25 +899,24 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          Leads immediately with a soft product statement rather than focusing on the intense emotional payoff or identity of the wearer. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Obviously Awesome by April Dunford]</span>
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_2')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_2', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_2" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-الساعتين اللي تقفل فيها جوالك وتركز مع نفسك.. وش تفاصيلها عندك؟ ⚡️
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع Desert Warrior.
 
-اللبس الصح يعطيك الثقة تبدأ القتال. تيشرت محارب الصحراء مصمم عشان يتحمل أقسى التمرينات ويبقى معك لأخر جولة.
+ماتكمل افضل ساعتين في اليوم الا مع تيشيرت محارب الصحراء💪🏼
+#desertwarrior #championmentality #براند_سعودي #عقلية_بطل #محارب_الصحراء
 
-رابط المتجر في البايو للطلب 🛒
-
-#محارب_الصحراء #عقلية_بطل #براند_سعودي #تمرين_قوة
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -831,20 +928,11 @@
         
           <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
             <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">ما تكتمل أفضل ساعتين في اليوم إلا مع تيشرت محارب الصحراء</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">الساعتين اللي تقفل فيها جوالك وتركز مع نفسك.. وش تفاصيلها عندك؟ ⚡️</span></div>
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">بداية تقليدية بدون خطاف بصري أو شعوري</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">افتتاحية عاطفية تخاطب هوية العميل في أول سطر</span></div>
             </div>
             <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Creates an immediate curiosity gap and psychological resonance with the gym-goer&#x27;s inner routine. [Made To Stick] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Made To Stick]</span>
-            </div>
-          </div>
-          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
-            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Product mention without context</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">اللبس الصح يعطيك الثقة تبدأ القتال. تيشرت محارب الصحراء مصمم عشان يتحمل أقسى التمرينات ويبقى معك لأخر جولة.</span></div>
-            </div>
-            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Links product attributes directly to value and performance rather than just stating a feature. [Obviously Awesome by April Dunford] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Obviously Awesome by April Dunford]</span>
+              <strong>Strategic Why:</strong> رفع نسبة قراءة النص الكامل وزيادة التفاعل عبر التعليقات والرسائل المباشرة <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
             </div>
           </div>
       </div>
@@ -864,7 +952,7 @@
         
         <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
           <img src="https://instagram.fzaz2-1.fna.fbcdn.net/v/t51.71878-15/825324044_1644625860574420_2519597599191291396_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=Mzk5NDg3MTU1NDIzNzM1NjA2NTI2MjU5MDMwMzQ1MTkwNTA%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&amp;_nc_ohc=Gg8DiwrW7TEQ7kNvwEOQVvj&amp;_nc_oc=Ado9MaXBfeSJ2f5i41zVMLqa4foWFxZklBaemr762nZW2n0rcqIPMgelU6UPQAA8xqI&amp;_nc_zt=23&amp;_nc_ht=instagram.fzaz2-1.fna&amp;_nc_gid=jN2_KrwoqH_SDCtbn3InFA&amp;_nc_ss=70b8c&amp;_nc_ct=RQosPBUIFQ4lBAAAAA&amp;oh=00_AQVW0KBmUPezAApZOwWGqu2cwivbeo1YY6efPzLkIMBPmQ&amp;oe=6B120519" 
-               alt="INSTAGRAM Video Post: DW SQUAD 🔥🏋️‍♂️ If you think you what it takes DM to join us 🏃‍♂️ . #runnin..." 
+               alt="INSTAGRAM Video Post: DW SQUAD 🔥🏋🏻 If you think you what it takes DM to join us 🏃🏻 . #running #جد..." 
                style="width:100%; height:100%; object-fit:cover; display:block;" 
                loading="lazy" 
                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
@@ -877,7 +965,7 @@
         <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
           <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
-            DW SQUAD 🔥🏋️‍♂️<br>If you think you what it takes DM to join us 🏃‍♂️<br>.<br>#running #جدة #jeddah #motivation #تحفيز
+            DW SQUAD 🔥🏋🏻<br>If you think you what it takes DM to join us 🏃🏻<br>.<br>#running #جدة #jeddah #motivation #تحفيز
           </div>
         </div>
       </div>
@@ -885,23 +973,26 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          A generic &#x27;DM to join&#x27; call-to-action fails to establish the community&#x27;s high-performance standard or create an insider-exclusive pull. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Contagious - Jonah Berger]</span>
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_3')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_3', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_3" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-مو كل شخص يقدر يتحمل الوتيرة.. فريق محارب الصحراء في جدة مو للجميع، هم الناس اللي تدفع نفسها لأقصى حد كل صباح 🏃‍♂️🔥
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع Desert Warrior.
 
-تظن عندك اللياقة والعقلية للانضمام لنا؟ تواصل معنا على الخاص واثبت نفسك.
+DW SQUAD 🔥🏋🏻
+If you think you what it takes DM to join us 🏃🏻
+.
+#running #جدة #jeddah #motivation #تحفيز
 
-#محارب_الصحراء #جدة #جري #عقلية_بطل #فريق_الصحراء
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -913,20 +1004,11 @@
         
           <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
             <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">If you think you what it takes DM to join us</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">مو كل شخص يقدر يتحمل الوتيرة.. فريق محارب الصحراء في جدة مو للجميع، هم الناس اللي تدفع نفسها لأقصى حد كل صباح</span></div>
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">بداية تقليدية بدون خطاف بصري أو شعوري</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">افتتاحية عاطفية تخاطب هوية العميل في أول سطر</span></div>
             </div>
             <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Leverages exclusivity and scarcity to make people feel like insiders, dramatically increasing social currency and desire to join. [Contagious - Jonah Berger] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Contagious - Jonah Berger]</span>
-            </div>
-          </div>
-          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
-            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Basic hashtag list</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">تواصل معنا على الخاص واثبت نفسك + localized community tags</span></div>
-            </div>
-            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Directs high-intent prospects with a clear, challenging micro-commitment rather than a passive request. [This Is Marketing Summary - Seth Godin] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[This Is Marketing Summary - Seth Godin]</span>
+              <strong>Strategic Why:</strong> رفع نسبة قراءة النص الكامل وزيادة التفاعل عبر التعليقات والرسائل المباشرة <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
             </div>
           </div>
       </div>
@@ -946,7 +1028,7 @@
         
         <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
           <img src="https://instagram.fzaz2-1.fna.fbcdn.net/v/t51.82787-15/818463298_17995621014034332_8343956071670608012_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=Mzk4OTgzNDcxNDQwNzQ0NTI0MTE3OTk1NjIxMDExMDM0MzMy.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&amp;_nc_ohc=UyyWp0y6Y0AQ7kNvwFAupB-&amp;_nc_oc=AdqQ6ZQXssp63brXbdDItufGuqc7B3wXAlvZlzczRdJVg5p30p9lYU88FHHCJNdhNfU&amp;_nc_zt=23&amp;_nc_ht=instagram.fzaz2-1.fna&amp;_nc_gid=jN2_KrwoqH_SDCtbn3InFA&amp;_nc_ss=70b8c&amp;_nc_ct=RQosPBUIFQ4lBAAAAA&amp;oh=00_AQX4vSNOO4maQWF_r4lPJYFVeGqHJJ65wzhRJqChG38NnA&amp;oe=6B11D77C" 
-               alt="INSTAGRAM Video Post: What’s in my bag pt2 🏋️‍♂️ . #running #gym #نادي #تمرين" 
+               alt="INSTAGRAM Video Post: What’s in my bag pt2 🏋🏻 . #running #gym #نادي #تمرين" 
                style="width:100%; height:100%; object-fit:cover; display:block;" 
                loading="lazy" 
                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
@@ -959,7 +1041,7 @@
         <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
           <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
-            What’s in my bag pt2 🏋️‍♂️<br>.<br>#running #gym #نادي #تمرين
+            What’s in my bag pt2 🏋🏻<br>.<br>#running #gym #نادي #تمرين
           </div>
         </div>
       </div>
@@ -967,25 +1049,25 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          A sparse caption misses the opportunity to provide practical value and save-worthy utility for fitness enthusiasts. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Contagious - Jonah Berger]</span>
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_4')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_4', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_4" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-وش الأشياء الأساسية اللي تخلي شنطة تمرينك متكاملة؟ (الجزء الثاني) 🎒⚡️
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع Desert Warrior.
 
-جمعنا لكم القطع اللي ما نستغني عنها أبداً قبل أي جلسة قاسية. احفظ البوست عشان ترجع له إذا جيت تجهز شنطتك!
+What’s in my bag pt2 🏋🏻
+.
+#running #gym #نادي #تمرين
 
-شاركونا بالتعليقات: وش أكثر شي ضروري يكون في شنطتكم؟ 👇
-
-#محارب_الصحراء #تمرين #جيم #عقلية_بطل
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -997,20 +1079,11 @@
         
           <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
             <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">What’s in my bag pt2</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">وش الأشياء الأساسية اللي تخلي شنطة تمرينك متكاملة؟ (الجزء الثاني) 🎒⚡️</span></div>
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">بداية تقليدية بدون خطاف بصري أو شعوري</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">افتتاحية عاطفية تخاطب هوية العميل في أول سطر</span></div>
             </div>
             <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Frames the content around utility and practical value, increasing the likelihood of saves and shares. [Contagious - Jonah Berger] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Contagious - Jonah Berger]</span>
-            </div>
-          </div>
-          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
-            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">No save prompt</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">احفظ البوست عشان ترجع له إذا جيت تجهز شنطتك!</span></div>
-            </div>
-            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Explicitly triggers saves per reach, which is one of the top-weighted signals for Instagram algorithm distribution. [How the Instagram Algorithm Works in 2026] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+              <strong>Strategic Why:</strong> رفع نسبة قراءة النص الكامل وزيادة التفاعل عبر التعليقات والرسائل المباشرة <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
             </div>
           </div>
       </div>
@@ -1051,25 +1124,24 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          A generic promotional announcement lacking urgency, storytelling, or specific value framing performs poorly against modern algorithmic filters. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[The Adweek Copywriting Handbook]</span>
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_5')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_5', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_5" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-عروض اليوم الوطني وصلت.. بس بطريقة محارب الصحراء 🇸🇦🔥
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع Desert Warrior.
 
-جهّز عدتك واستعد للموسم القادم بأقوى التجهيزات الرياضية. الكمية محدودة والعرض لفترة قصيرة.
+خصومات اليوم الوطني الآن في المتجر🤩
+الرابط في البايو🛒
 
-اضغط على الرابط في البايو واقتنص قطعتك قبل تنفد التشكيلة 🛒👇
-
-#اليوم_الوطني #محارب_الصحراء #عروض #براند_سعودي
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1081,20 +1153,11 @@
         
           <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
             <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">خصومات اليوم الوطني الآن في المتجر</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">عروض اليوم الوطني وصلت.. بس بطريقة محارب الصحراء 🇸🇦🔥</span></div>
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">بداية تقليدية بدون خطاف بصري أو شعوري</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">افتتاحية عاطفية تخاطب هوية العميل في أول سطر</span></div>
             </div>
             <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Injects brand voice and thematic identity into a standard seasonal sale message. [Made To Stick] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Made To Stick]</span>
-            </div>
-          </div>
-          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
-            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">الرابط في البايو</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">الكمية محدودة والعرض لفترة قصيرة. اضغط على الرابط في البايو واقتنص قطعتك قبل تنفد التشكيلة</span></div>
-            </div>
-            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Adds a sense of authentic urgency and scarcity to drive immediate click-through behavior without sounding fake. [The Adweek Copywriting Handbook] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[The Adweek Copywriting Handbook]</span>
+              <strong>Strategic Why:</strong> رفع نسبة قراءة النص الكامل وزيادة التفاعل عبر التعليقات والرسائل المباشرة <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
             </div>
           </div>
       </div>
@@ -1135,23 +1198,24 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          A rudimentary caption that misses the structural opportunity to format gear breakdowns for high save rates and community discussion. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Contagious - Jonah Berger]</span>
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_6')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_6', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_6" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-العزيمة وحدها ما تكفي.. وش اللي في شنطتك عشان تكسر أرقامك القياسية اليوم؟ 🎒💪
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع Desert Warrior.
 
-هذا ما يحمله كل محارب صحراء جاد في تمرين اليوم. احفظ الفيديو إذا تبغي تجهز شنطة تمرین احترافية!
+What’s in my bag 🔥💯
+#gymworkout #fitnessmotivation #workout #bulkingseason #نادي
 
-#محارب_الصحراء #تمرين #جيم #عقلية_بطل #لياقة
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1163,20 +1227,11 @@
         
           <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
             <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">What’s in my bag</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">العزيمة وحدها ما تكفي.. وش اللي في شنطتك عشان تكسر أرقامك القياسية اليوم؟ 🎒💪</span></div>
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">بداية تقليدية بدون خطاف بصري أو شعوري</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">افتتاحية عاطفية تخاطب هوية العميل في أول سطر</span></div>
             </div>
             <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Frames gear selection as a high-performance ritual, speaking directly to the target audience&#x27;s identity. [This Is Marketing Summary - Seth Godin] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[This Is Marketing Summary - Seth Godin]</span>
-            </div>
-          </div>
-          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
-            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
-              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">No save or share instruction</span></div>
-              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">احفظ الفيديو إذا تبغي تجهز شنطة تمرین احترافية!</span></div>
-            </div>
-            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
-              <strong>Strategic Why:</strong> Drives saves per reach which strongly correlates with wider Explore and Reels recommendation distribution. [How the Instagram Algorithm Works in 2026] <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+              <strong>Strategic Why:</strong> رفع نسبة قراءة النص الكامل وزيادة التفاعل عبر التعليقات والرسائل المباشرة <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
             </div>
           </div>
       </div>
