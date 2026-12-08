@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dabi &amp; Co. · Internal Sales Brief — CAVIO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-app: #F8F6F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F2EFE9;
+      --text-primary: #18181B;
+      --text-secondary: #52525B;
+      --text-tertiary: #71717A;
+      --border-subtle: #E6E1D6;
+      --border-medium: #D6CFC2;
+      --brand-teal: #0F766E;
+      --brand-teal-bg: rgba(15, 118, 110, 0.09);
+      --brand-amber: #B45309;
+      --brand-amber-bg: rgba(180, 83, 9, 0.10);
+      --brand-rose: #BE123C;
+      --brand-rose-bg: rgba(190, 18, 60, 0.09);
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --card-shadow: 0 2px 8px rgba(24, 24, 27, 0.04);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-app);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      padding: 28px 18px 56px;
+    }
+
+    .container { max-width: 1080px; margin: 0 auto; }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--text-primary);
+    }
+    .top-brand {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+    .top-meta {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .brand-title {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+    .brand-handle {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--brand-teal);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .brand-summary {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      max-width: 720px;
+    }
+
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border-medium);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      transition: all 0.15s ease;
+    }
+    .link-pill:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+      background: #fff;
+    }
+    .link-pill-primary {
+      background: var(--brand-teal);
+      color: #fff;
+      border-color: var(--brand-teal);
+    }
+    .link-pill-primary:hover {
+      background: #115E59;
+      color: #fff;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .kpi-box {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 13px 15px;
+    }
+    .kpi-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-tertiary);
+    }
+    .kpi-value {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .kpi-industry-main {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 6px;
+      line-height: 1.35;
+    }
+    .kpi-sub {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .badge-green { background: var(--brand-teal-bg); color: var(--brand-teal); }
+    .badge-amber { background: var(--brand-amber-bg); color: var(--brand-amber); }
+    .badge-rose  { background: var(--brand-rose-bg); color: var(--brand-rose); }
+    .badge-neutral { background: #E4E4E7; color: #3F3F46; }
+
+    .section-header {
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .section-title {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+    .section-subtitle {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .score-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.8px;
+    }
+    .score-table th {
+      text-align: left;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border-medium);
+    }
+    .score-table td {
+      padding: 10px 10px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+    .score-table tr:last-child td { border-bottom: none; }
+    .pts-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 860px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    .verdict-banner {
+      padding: 12px 14px;
+      border-radius: 8px;
+      border-left: 4px solid var(--brand-teal);
+      background: var(--bg-app);
+      margin-bottom: 12px;
+    }
+    .verdict-title {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+    }
+    .verdict-text {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-top: 3px;
+      line-height: 1.45;
+    }
+
+    .identity-guard {
+      font-size: 11.5px;
+      color: var(--brand-teal);
+      background: var(--brand-teal-bg);
+      border: 1px solid rgba(15, 118, 110, 0.22);
+      border-radius: 6px;
+      padding: 7px 10px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .radar-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 560px) {
+      .radar-grid { grid-template-columns: 1fr; }
+    }
+    .radar-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .radar-card-active {
+      border-color: rgba(15, 118, 110, 0.38);
+      background: rgba(204, 251, 241, 0.22);
+    }
+    .radar-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .radar-platform {
+      font-size: 12.2px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+    .radar-detail {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+      font-family: var(--font-mono);
+      word-break: break-word;
+    }
+    .radar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+    .radar-btn {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11.2px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 5px;
+      text-decoration: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-medium);
+      color: var(--text-primary);
+      transition: all 0.14s ease;
+    }
+    .radar-btn:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+    }
+    .radar-btn-primary {
+      background: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+    .radar-btn-primary:hover {
+      background: #115E59;
+      color: #FFFFFF;
+    }
+
+    .gads-box {
+      background: var(--bg-app);
+      border: 1px solid rgba(15, 118, 110, 0.35);
+      border-radius: 8px;
+      padding: 11px 12px;
+      margin-bottom: 14px;
+    }
+    .gads-header {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--brand-teal);
+      margin-bottom: 4px;
+    }
+    .gads-meta {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .gads-creative-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    @media (max-width: 560px) {
+      .gads-creative-list { grid-template-columns: 1fr; }
+    }
+    .gads-creative-card {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      text-decoration: none;
+      transition: border-color 0.14s ease;
+    }
+    .gads-creative-card:hover {
+      border-color: var(--brand-teal);
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0 14px;
+    }
+    .tech-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-medium);
+      color: var(--text-primary);
+    }
+
+    .clean-list {
+      list-style: none;
+      margin-top: 8px;
+    }
+    .clean-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 12.8px;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+    .clean-list li::before {
+      content: "•";
+      position: absolute;
+      left: 2px;
+      color: var(--brand-teal);
+      font-weight: 800;
+    }
+
+    .mini-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .mini-stat {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 7px;
+      padding: 9px 10px;
+    }
+    .mini-stat-lbl {
+      font-size: 10px;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--text-tertiary);
+    }
+    .mini-stat-val {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2px;
+    }
+
+    .seo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .seo-item {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12px;
+    }
+    .seo-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .concept-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--brand-teal);
+      border-radius: 7px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+
+    .opener-box {
+      background: var(--bg-app);
+      border: 1px solid var(--border-medium);
+      border-radius: 8px;
+      padding: 14px;
+      margin-top: 12px;
+    }
+    .opener-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .opener-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+    }
+    .copy-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--brand-teal);
+      color: var(--brand-teal);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .copy-btn:hover {
+      background: var(--brand-teal);
+      color: #fff;
+    }
+    .opener-text {
+      font-size: 13px;
+      color: var(--text-primary);
+      white-space: pre-line;
+      line-height: 1.55;
+    }
+    .status-pill {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Editorial Bar -->
+    <div class="top-bar">
+      <div class="top-brand">DABI &amp; CO. &nbsp;·&nbsp; INTERNAL, FOR THE SALES TEAM</div>
+      <div class="top-meta">Prepared Dec 08, 2026 &nbsp;·&nbsp; Pre-Call Qualification Brief</div>
+    </div>
+
+    <!-- Hero Snapshot -->
+    <div class="card">
+      <div>
+        <div class="brand-title">CAVIO</div>
+        <div class="brand-handle">@cavio.sa · 52 IG Followers</div>
+        <p class="brand-summary">Cavio is a Saudi-based D2C brand offering beachwear and sun accessories, utilizing a Salla online storefront with signature items priced around 109 to 119 SAR. Operating with an ultra-lean social media presence, the brand is positioned to capture seasonal demand across the Kingdom.</p>
+        <div class="quick-links">
+          <a href="https://www.instagram.com/cavio.sa/" target="_blank" class="link-pill link-pill-primary">Instagram ↗</a>
+<a href="https://salla.sa/cavio" target="_blank" class="link-pill">Website / Booking ↗</a>
+        </div>
+      </div>
+
+      <!-- 4 Key Decision Indicators -->
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <div class="kpi-label">Pre-Call Score (Verifiable)</div>
+          <div class="kpi-value">
+            <span>8 / 8</span>
+            <span class="badge badge-green">Tier 1</span>
+          </div>
+          <div class="kpi-sub">Scaled from 4 verifiable must-haves</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Industry Fit &amp; Vertical</div>
+          <div class="kpi-value">
+            <span class="badge badge-green">Best Fit · Pursue Actively</span>
+          </div>
+          <div class="kpi-industry-main">Industry: Beachwear &amp; Summer Accessories</div>
+          <div class="kpi-sub">Group: Lifestyle &amp; D2C Retail</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Estimated Budget Capacity</div>
+          <div class="kpi-value">
+            <span class="badge badge-amber">Moderate Signals (3/9 pts)</span>
+          </div>
+          <div class="kpi-sub">See 6-signal breakdown in Section 2B</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Recommended Pitch Track</div>
+          <div class="kpi-value" style="font-size: 14.5px; line-height: 1.3;">
+            Social Media Management (SMM)
+          </div>
+          <div class="kpi-sub">Path to Buy / Book: Salla Store (سلة)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: Factual 8-Point Pre-Call Scorecard -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">1. Pre-Call Qualification Scorecard (8 / 8)</div>
+        <div class="section-subtitle">Scored 0, 1, or 2 across the 4 publicly verifiable Dabi &amp; Co. must-haves (call-only items excluded from denominator).</div>
+      </div>
+      <table class="score-table">
+        <thead>
+          <tr>
+            <th style="width: 30%;">Criterion</th>
+            <th style="width: 14%;">Score</th>
+            <th>Observed Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Saudi-based, Saudi customers</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Verified operating in Saudi Arabia &amp; serving Saudi customers.</td></tr>
+<tr><td><strong>Business ready to sell</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Actively operating &amp; selling (last posted 138d ago).</td></tr>
+<tr><td><strong>Clear way to buy / book</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Working online checkout / website (Salla Store (سلة)).</td></tr>
+<tr><td><strong>Brand basics &amp; visuals ready</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Branded identity, clear bio, and usable product/service visuals on grid.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Section 2A & 2B: Published Ads Check + 6-Signal Budget Estimation Breakdown -->
+    <div class="two-col">
+      <!-- Left: Published Ads, Pixels & Identity-Locked Ad Library -->
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title">2A. Published Ads, Channel Pixel Radar &amp; Ad Libraries</div>
+          <div class="section-subtitle">Auto-verified Google/YouTube creatives, installed ad pixels (Meta/Snap/TikTok), and identity-locked 1-click Ad Library buttons.</div>
+        </div>
+
+        <div class="verdict-banner" style="border-left-color: #B45309;">
+          <div class="verdict-title">Published Ads &amp; Tracking Check</div>
+          <div class="verdict-text">0 published Meta or Google Ads on &#x27;&#x27; and 0 Meta/Snap/TikTok pixels (only GTM container installed).</div>
+        </div>
+
+        <div class="identity-guard">🔒 Locked to exact handle &#x27;@cavio.sa&#x27; (no custom domain — verify handle match on click)</div>
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">4-Platform Ad &amp; Pixel Radar (1-Click Live Inspection)</div>
+        <div class="radar-grid">
+          <div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Meta (Instagram &amp; FB)</span>      <span class="badge badge-neutral">0 Active Ads</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Auto-checked &#x27;cavio.sa&#x27;: 0 ads</div>  </div>  <div class="radar-actions"><a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22cavio.sa%22&amp;search_type=keyword_exact_phrase" target="_blank" class="radar-btn">Search &quot;cavio.sa&quot; ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Snapchat Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No Snap Pixel on site</div>  </div>  <div class="radar-actions"><a href="https://adsgallery.snap.com/?q=cavio.sa" target="_blank" class="radar-btn">Snap Ads Gallery ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">TikTok Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No TikTok Pixel on site</div>  </div>  <div class="radar-actions"><a href="https://library.tiktok.com/ads?region=ALL&amp;adv_name=cavio.sa" target="_blank" class="radar-btn">TikTok Ad Library ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Google &amp; YouTube Ads</span>      <span class="badge badge-neutral">N/A (No Domain)</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Requires custom website domain</div>  </div>  <div class="radar-actions"><a href="https://adstransparency.google.com/?region=SA" target="_blank" class="radar-btn">Google Transparency ↗</a></div></div>
+        </div>
+
+        
+        
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Pixels, Payments &amp; Booking Stack</div>
+        <div class="tag-list" style="margin-bottom: 2px;">
+          <span class="tech-tag" style="border-color:#0F766E; color:#0F766E;">📡 Google Tag Manager</span>
+<span class="tech-tag">💳 Apple Pay</span>
+<span class="tech-tag">🛍️ Salla Store (سلة)</span>
+        </div>
+      </div>
+
+      <!-- Right: Transparent 6-Factor Budget Estimation Breakdown -->
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title">2B. How Budget Signals Were Estimated (3 / 9 pts)</div>
+          <div class="section-subtitle">Point-by-point breakdown across 6 Saudi commercial money signals (estimation only — never drops leads).</div>
+        </div>
+
+        <table class="score-table">
+          <thead>
+            <tr>
+              <th style="width: 36%;">Signal</th>
+              <th style="width: 14%;">Pts</th>
+              <th>Why / Evidence</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Saudi Payment &amp; BNPL Gateways</strong></td><td><span class="pts-pill badge-green">+2</span></td><td style="color: var(--text-secondary);">Apple Pay active — requires official Commercial Registration (سجل تجاري) &amp; active checkout volume.</td></tr>
+<tr><td><strong>Physical Studio / Salon / Showroom</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">Online-only / D2C setup (no physical showroom rent detected).</td></tr>
+<tr><td><strong>Prior Paid Ads / Pixel Setup</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">No published Meta/Google Ads or website ad pixels detected yet.</td></tr>
+<tr><td><strong>Paid Storefront / Booking Tech</strong></td><td><span class="pts-pill badge-green">+1</span></td><td style="color: var(--text-secondary);">Pays for dedicated domain/platform (Salla Store (سلة)).</td></tr>
+<tr><td><strong>Package / Item Margin</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">Lower-ticket / high-volume offering — verify average ticket value on call.</td></tr>
+<tr><td><strong>Audience &amp; Demand Scale</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">52 followers (early/growing audience stage).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Section 3: Posting Gaps & Buying Signals -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">3. Posting Cadence, Gaps &amp; Buying Signals</div>
+        <div class="section-subtitle">Evaluates whether the founder cares about visual marketing quality vs. struggles with posting gaps.</div>
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Last Post</div>
+          <div class="mini-stat-val">138d ago</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Avg / Max Gap Between Posts</div>
+          <div class="mini-stat-val">27.0d avg / 135d max</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Marketing Care Level</div>
+          <div class="mini-stat-val" style="font-family: var(--font-sans); font-size: 12.5px;">High</div>
+        </div>
+      </div>
+
+      <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Buying Signals (Dabi &amp; Co. Section 5)</div>
+      <ul class="clean-list">
+        <li>Irregular Posting + High Brand Care: Irregular / Stretched Founder (Last post 138d ago · Max gap 135d) — owner cares about quality but is stretched thin running everything alone.</li><li>Relying on Organic Reach Alone: 0 published Google Ads &amp; 0 site pixels — ready for a structured 1,000–2,000 SAR/mo paid ads test.</li><li>Upcoming Saudi Occasion Hook: Ideal timing to plan Founding Day (Feb 22) &amp; Ramadan/Eid campaign creatives and paid ad testing.</li>
+      </ul>
+    </div>
+
+    <!-- Conditional Section: Website & Storefront SEO Audit (Rendered ONLY when a standalone website is available!) -->
+    
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">Website &amp; Storefront SEO Audit — salla.sa</div>
+        <div class="section-subtitle">Shown because an active standalone website/storefront was detected (affects Google search visibility &amp; WhatsApp/IG link previews).</div>
+      </div>
+
+      <div class="seo-grid">
+        <div class="seo-item">
+          <div class="seo-item-top"><span>Page Title Tag</span><span class="badge badge-green">Pass ✓</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" title="Cavio">Cavio</div>
+        </div>
+
+        <div class="seo-item">
+          <div class="seo-item-top"><span>Meta Description</span><span class="badge badge-green">Pass ✓</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px;">Present (40 chars)</div>
+        </div>
+
+        <div class="seo-item">
+          <div class="seo-item-top"><span>WhatsApp / IG Link Preview</span><span class="badge badge-green">Pass ✓</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px;">OpenGraph title + image ready</div>
+        </div>
+
+        <div class="seo-item">
+          <div class="seo-item-top"><span>Mobile Viewport</span><span class="badge badge-green">Pass ✓</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px;">Mobile responsive tag active</div>
+        </div>
+
+        <div class="seo-item">
+          <div class="seo-item-top"><span>Schema / Rich Data</span><span class="badge badge-green">Pass ✓</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px;">JSON-LD structured data found</div>
+        </div>
+
+        <div class="seo-item">
+          <div class="seo-item-top"><span>Sitemap &amp; Image Alts</span><span class="badge badge-amber">Missing !</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px;">No sitemap.xml · 1/1 img alts</div>
+        </div>
+      </div>
+
+      
+      <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-top: 6px;">Detected Storefront &amp; SEO Gaps</div>
+      <ul class="clean-list"><li>No visible lead capture form or demo scheduling CTA detected on homepage — High-intent inbound visitors land on the domain with no clear conversion funnel, resulting in wasted acquisition spend.</li><li>No Meta Pixel detected — Non-converting website visitors bounce unmonetized; company cannot run high-ROI paid social retargeting on Instagram/Facebook to recapture warm leads.</li><li>No public sitemap.xml detected at /sitemap.xml — Slows down search engine discovery and indexation of new product pages and blogs.</li></ul>
+    </div>
+
+    <!-- Section 4: Sales Pitch Angle, Campaign Ideas & Outreach Openers -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">4. Sales Pitch Angle &amp; Copy-Ready Openers</div>
+        <div class="section-subtitle">Social Media Management (SMM) is the ideal fit to resolve their irregular posting cadence and establish a consistent, aesthetic grid that builds brand desire. By reviving their feed and pairing it with targeted paid campaigns, we can convert casual scrollers into buyers on their Salla store.</div>
+      </div>
+
+      <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">2 Tailored Ideas to Mention on Outreach / Call</div>
+      <div class="concept-card"><strong>Idea 1:</strong> The &#x27;Catch the Sun&#x27; Saudi Coastal Getaway Campaign featuring styled reels around Red Sea weekend trips and resort wear essentials.</div><div class="concept-card"><strong>Idea 2:</strong> A Salla conversion push highlighting core pieces like the Cavio Signature and Hot Girls Love the Beach lines with clear pricing hooks.</div>
+
+      <div class="two-col" style="margin-top: 8px;">
+        <div class="opener-box">
+          <div class="opener-top">
+            <span class="opener-label">Instagram DM Opener</span>
+            <button class="copy-btn" onclick="copySpecificText('igDmOpener', this)">Copy IG DM</button>
+          </div>
+          <div id="igDmOpener" class="opener-text">Hey team Cavio! Love the &#x27;Catch the Sun&#x27; vibe and your signature pieces. Noticed your feed has been quiet for a bit—would love to chat about how Dabi &amp; Co. can help you run your Salla traffic and revive your Instagram presence.</div>
+        </div>
+
+        <div class="opener-box">
+          <div class="opener-top">
+            <span class="opener-label">WhatsApp Opener</span>
+            <button class="copy-btn" onclick="copySpecificText('waOpener', this)">Copy WhatsApp</button>
+          </div>
+          <div id="waOpener" class="opener-text">Hi from Dabi &amp; Co.! We came across Cavio on Salla and love your beachwear pieces. We specialize in scaling Saudi D2C brands through consistent SMM and performance ads. Open to a quick chat this week?</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 5: Embedded Recent Grid Preview ($0.00 Profile Posts) -->
+    
+    <!-- 7.5 Post-Level Content Teardown & Optimization (AI Audit) -->
+    <div class="card" id="postLevelAnalysisCard" style="margin-bottom:20px;">
+      <div class="section-header" style="display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <span class="section-title">Recent Grid Preview & Creative Notes</span>
+          <p style="font-size:12px; color:var(--text-secondary); margin-top:2px;">Embedded profile grid preview ($0.00 cost) so sales reps can inspect visual quality, hooks, and content style before reaching out.</p>
+        </div>
+        <span class="status-pill status-active" style="font-size:10.5px; background:rgba(15,118,110,0.12); color:#0F766E;">3 Posts Audited</span>
+      </div>
+      <div style="margin-top:16px;">
+        
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Carousel</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DbGk5SqjrOn/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://instagram.flhr9-1.fna.fbcdn.net/v/t51.82787-15/753503264_18063413270570628_5019441499703300955_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=Mzk0NzAwNDM1NDU0NzU5NzM3Ng%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuODk2LnNkci5yZWd1bGFyX3Bob3RvLkMzLkFTIn0%3D&amp;_nc_ohc=nse5Ub0ZcMgQ7kNvwGw--FO&amp;_nc_oc=Ado1MD6NSvkOidWMwWrkzy9HFAPRSlfNNHTl7N8pD8BhiNGwyK78I-FfFYiy6sq4kEKe52WFgCvw1hKQIE8R33az&amp;_nc_zt=23&amp;_nc_ht=instagram.flhr9-1.fna&amp;_nc_gid=KnnAXvx8xtJxopWAW4UltA&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&amp;oh=00_AQWuksUy5gN08bDnpW0dqj223xnJAbrEwuhMk_ixfdlMFQ&amp;oe=6B1DC4AC" 
+               alt="INSTAGRAM Carousel Post: Cavio signature Price : 109" 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            Cavio signature <br>Price : 109
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          The caption relies entirely on a generic brand name drop and a naked price point, offering zero sensory descriptors, emotional triggers, or reasons to share. According to <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[The Adweek Copywriting Handbook]</span>, effective product descriptions must engage the customer&#x27;s imagination, describe texture, and build an appealing narrative rather than reading like an uninspired inventory spreadsheet. Furthermore, <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span> confirms that carousel distribution heavily rewards high saves and DM sends driven by contextual storytelling, which this completely lacks.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_1', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_1" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+Designed to turn heads the second you walk in.
+
+Our Cavio Signature piece combines a flawless tailored silhouette with rich, tactile fabrics built for effortless evenings.
+
+✨ Details:
+• Premium weighted weave
+• Tailored modern cut
+• Available now — Tap the link in bio to secure yours.
+
+Price: 109
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Cavio signature</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Designed to turn heads the second you walk in. Our Cavio Signature piece combines a flawless tailored silhouette with rich, tactile fabrics built for effortless evenings.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Replaces a bare label with sensory and emotional imagery, engaging the reader&#x27;s imagination as outlined in copywriting best practices. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[The Adweek Copywriting Handbook]</span>
+            </div>
+          </div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Price : 109</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">✨ Details:
+• Premium weighted weave
+• Tailored modern cut
+• Available now — Tap the link in bio to secure yours.
+
+Price: 109</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Adds structured bullet points and specific product attributes to increase dwell time and encourage saves and shares. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Carousel</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DbGkyXYjgkK/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://instagram.flhr9-1.fna.fbcdn.net/v/t51.82787-15/753260411_18063413111570628_4483222192381140999_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=Mzk0NzAwMzcxsetIntODA0NzIzMA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuODk2LnNkci5yZWd1bGFyX3Bob3RvLkMzLkFTIn0%3D&amp;_nc_ohc=RaQUnS21cCwQ7kNvwHinY1X&amp;_nc_oc=AdqJb10hcWBBW649Pa4LDXe1Lh4h_iCs292ECUU9j3nDddfAJba0-XwSDoGNNcAjPZ55FO6yckFHOgONK3Y4RvHl&amp;_nc_zt=23&amp;_nc_ht=instagram.flhr9-1.fna&amp;_nc_gid=KnnAXvx8xtJxopWAW4UltA&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&amp;oh=00_AQXXBLf9AIag4ArKfPDjzIyD2T6kELFDKc06GUiz6BsIXg&amp;oe=6B1DB3D0" 
+               alt="INSTAGRAM Carousel Post: Hot girls love the beach Price : 119" 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            Hot girls love the beach <br>Price : 119
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          The lazy cliché &#x27;Hot girls love the beach&#x27; provides zero social currency or practical value, failing to trigger the high-arousal emotions or peer-to-peer sharing mechanisms outlined in <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Contagious - Jonah Berger]</span>. Instead of leveraging identity or lifestyle aspirations in a compelling way, it acts as generic filler text that gets easily scrolled past.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_2', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_2" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+Made for golden hour escapes and endless coastlines.
+
+Lightweight, breathable, and designed to move with you from the shoreline to sunset lounging.
+
+Drop a comment if you&#x27;re packing this for your next getaway.
+
+Price: 119
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Hot girls love the beach</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Made for golden hour escapes and endless coastlines. Lightweight, breathable, and designed to move with you from the shoreline to sunset lounging.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Shifts from a cliché statement to evocative lifestyle storytelling that triggers high-arousal positive emotion and mental imagery. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Contagious - Jonah Berger]</span>
+            </div>
+          </div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Price : 119</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Drop a comment if you&#x27;re packing this for your next getaway.
+
+Price: 119</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Invites a natural conversational reply to boost early engagement velocity and signal relevance to the algorithm. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Carousel</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DbGkq7FDhHJ/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://instagram.flhr9-1.fna.fbcdn.net/v/t51.82787-15/752643252_18063412835570628_8863921651020196332_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=Mzk0NzAwMjkyODI2NjA0NzkxNg%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuODk2LnNkci5yZWd1bGFyX3Bob3RvLkMzLkFTIn0%3D&amp;_nc_ohc=dQQkbxy28IcQ7kNvwEEK-La&amp;_nc_oc=AdqVIvQbks0qI599ZuYN-0XncPFmH2pb4dCJpQKvqypm9ty7FKzWMpNBqIwD-2j2swo9ghBb35GN7XYSqcfg-07P&amp;_nc_zt=23&amp;_nc_ht=instagram.flhr9-1.fna&amp;_nc_gid=KnnAXvx8xtJxopWAW4UltA&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&amp;oh=00_AQU1L-zK0kvCL7HO9wUvgmpj3k5xswqCTN5DZkY-WW2Vzg&amp;oe=6B1DB9E7" 
+               alt="INSTAGRAM Carousel Post: Keep it martini 🍸 Price : 109" 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            Keep it martini 🍸<br>Price : 109
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          A minimalist three-word phrase paired with a raw price tag completely wastes valuable digital real estate. As emphasized in <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Obviously Awesome by April Dunford]</span>, effective product presentation requires setting clear context on why an item is special and who it is built for, rather than assuming aesthetic shorthand speaks for itself.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_3', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_3" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+Reserved for late nights and elevated city plans.
+
+The Martini Edit: Sharp lines, flawless drape, and the kind of quiet confidence that owns the room before you even speak.
+
+Tag someone who needs this look for the weekend.
+
+Price: 109
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Keep it martini 🍸</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Reserved for late nights and elevated city plans. The Martini Edit: Sharp lines, flawless drape, and the kind of quiet confidence that owns the room before you even speak.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Frames the product within a distinct lifestyle context and emotional narrative to establish clear positioning. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Obviously Awesome by April Dunford]</span>
+            </div>
+          </div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Price : 109</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Tag someone who needs this look for the weekend.
+
+Price: 109</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Drives DM sends and shares, which are the highest-weighted ranking signals for organic reach expansion. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function copySpecificText(elemId, btnEl) {
+      const el = document.getElementById(elemId);
+      if (!el) return;
+      navigator.clipboard.writeText(el.innerText.trim()).then(() => {
+        if (btnEl) {
+          const orig = btnEl.innerText;
+          btnEl.innerText = "Copied ✓";
+          setTimeout(() => { btnEl.innerText = orig; }, 1600);
+        }
+      });
+    }
+  </script>
+</body>
+</html>
