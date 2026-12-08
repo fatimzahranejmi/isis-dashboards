@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dabi &amp; Co. · Internal Sales Brief — Fabricated</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-app: #F8F6F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F2EFE9;
+      --text-primary: #18181B;
+      --text-secondary: #52525B;
+      --text-tertiary: #71717A;
+      --border-subtle: #E6E1D6;
+      --border-medium: #D6CFC2;
+      --brand-teal: #0F766E;
+      --brand-teal-bg: rgba(15, 118, 110, 0.09);
+      --brand-amber: #B45309;
+      --brand-amber-bg: rgba(180, 83, 9, 0.10);
+      --brand-rose: #BE123C;
+      --brand-rose-bg: rgba(190, 18, 60, 0.09);
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --card-shadow: 0 2px 8px rgba(24, 24, 27, 0.04);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-app);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      padding: 28px 18px 56px;
+    }
+
+    .container { max-width: 1080px; margin: 0 auto; }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--text-primary);
+    }
+    .top-brand {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+    .top-meta {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .brand-title {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+    .brand-handle {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--brand-teal);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .brand-summary {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      max-width: 720px;
+    }
+
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border-medium);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      transition: all 0.15s ease;
+    }
+    .link-pill:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+      background: #fff;
+    }
+    .link-pill-primary {
+      background: var(--brand-teal);
+      color: #fff;
+      border-color: var(--brand-teal);
+    }
+    .link-pill-primary:hover {
+      background: #115E59;
+      color: #fff;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .kpi-box {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 13px 15px;
+    }
+    .kpi-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-tertiary);
+    }
+    .kpi-value {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .kpi-industry-main {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 6px;
+      line-height: 1.35;
+    }
+    .kpi-sub {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .badge-green { background: var(--brand-teal-bg); color: var(--brand-teal); }
+    .badge-amber { background: var(--brand-amber-bg); color: var(--brand-amber); }
+    .badge-rose  { background: var(--brand-rose-bg); color: var(--brand-rose); }
+    .badge-neutral { background: #E4E4E7; color: #3F3F46; }
+
+    .section-header {
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .section-title {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+    .section-subtitle {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .score-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.8px;
+    }
+    .score-table th {
+      text-align: left;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border-medium);
+    }
+    .score-table td {
+      padding: 10px 10px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+    .score-table tr:last-child td { border-bottom: none; }
+    .pts-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 860px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    .verdict-banner {
+      padding: 12px 14px;
+      border-radius: 8px;
+      border-left: 4px solid var(--brand-teal);
+      background: var(--bg-app);
+      margin-bottom: 12px;
+    }
+    .verdict-title {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+    }
+    .verdict-text {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-top: 3px;
+      line-height: 1.45;
+    }
+
+    .identity-guard {
+      font-size: 11.5px;
+      color: var(--brand-teal);
+      background: var(--brand-teal-bg);
+      border: 1px solid rgba(15, 118, 110, 0.22);
+      border-radius: 6px;
+      padding: 7px 10px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .radar-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 560px) {
+      .radar-grid { grid-template-columns: 1fr; }
+    }
+    .radar-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .radar-card-active {
+      border-color: rgba(15, 118, 110, 0.38);
+      background: rgba(204, 251, 241, 0.22);
+    }
+    .radar-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .radar-platform {
+      font-size: 12.2px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+    .radar-detail {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+      font-family: var(--font-mono);
+      word-break: break-word;
+    }
+    .radar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+    .radar-btn {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11.2px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 5px;
+      text-decoration: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-medium);
+      color: var(--text-primary);
+      transition: all 0.14s ease;
+    }
+    .radar-btn:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+    }
+    .radar-btn-primary {
+      background: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+    .radar-btn-primary:hover {
+      background: #115E59;
+      color: #FFFFFF;
+    }
+
+    .gads-box {
+      background: var(--bg-app);
+      border: 1px solid rgba(15, 118, 110, 0.35);
+      border-radius: 8px;
+      padding: 11px 12px;
+      margin-bottom: 14px;
+    }
+    .gads-header {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--brand-teal);
+      margin-bottom: 4px;
+    }
+    .gads-meta {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .gads-creative-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    @media (max-width: 560px) {
+      .gads-creative-list { grid-template-columns: 1fr; }
+    }
+    .gads-creative-card {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      text-decoration: none;
+      transition: border-color 0.14s ease;
+    }
+    .gads-creative-card:hover {
+      border-color: var(--brand-teal);
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0 14px;
+    }
+    .tech-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-medium);
+      color: var(--text-primary);
+    }
+
+    .clean-list {
+      list-style: none;
+      margin-top: 8px;
+    }
+    .clean-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 12.8px;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+    .clean-list li::before {
+      content: "•";
+      position: absolute;
+      left: 2px;
+      color: var(--brand-teal);
+      font-weight: 800;
+    }
+
+    .mini-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .mini-stat {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 7px;
+      padding: 9px 10px;
+    }
+    .mini-stat-lbl {
+      font-size: 10px;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--text-tertiary);
+    }
+    .mini-stat-val {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2px;
+    }
+
+    .seo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .seo-item {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12px;
+    }
+    .seo-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .concept-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--brand-teal);
+      border-radius: 7px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+
+    .opener-box {
+      background: var(--bg-app);
+      border: 1px solid var(--border-medium);
+      border-radius: 8px;
+      padding: 14px;
+      margin-top: 12px;
+    }
+    .opener-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .opener-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+    }
+    .copy-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--brand-teal);
+      color: var(--brand-teal);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .copy-btn:hover {
+      background: var(--brand-teal);
+      color: #fff;
+    }
+    .opener-text {
+      font-size: 13px;
+      color: var(--text-primary);
+      white-space: pre-line;
+      line-height: 1.55;
+    }
+    .status-pill {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Editorial Bar -->
+    <div class="top-bar">
+      <div class="top-brand">DABI &amp; CO. &nbsp;·&nbsp; INTERNAL, FOR THE SALES TEAM</div>
+      <div class="top-meta">Prepared Dec 08, 2026 &nbsp;·&nbsp; Pre-Call Qualification Brief</div>
+    </div>
+
+    <!-- Hero Snapshot -->
+    <div class="card">
+      <div>
+        <div class="brand-title">Fabricated</div>
+        <div class="brand-handle">@fabricated.sa · 888 IG Followers</div>
+        <p class="brand-summary">Fabricated is an independent creative studio based in Jeddah, Saudi Arabia, specializing in custom design pieces, artistic direction, and detailed conceptual work. Operating through a Salla digital storefront, they bring handcrafted ideas and textured creations to life.</p>
+        <div class="quick-links">
+          <a href="https://www.instagram.com/fabricated.sa/" target="_blank" class="link-pill link-pill-primary">Instagram ↗</a>
+<a href="https://salla.sa/Fabricated.sa.com" target="_blank" class="link-pill">Website / Booking ↗</a>
+        </div>
+      </div>
+
+      <!-- 4 Key Decision Indicators -->
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <div class="kpi-label">Pre-Call Score (Verifiable)</div>
+          <div class="kpi-value">
+            <span>8 / 8</span>
+            <span class="badge badge-green">Tier 1</span>
+          </div>
+          <div class="kpi-sub">Scaled from 4 verifiable must-haves</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Industry Fit &amp; Vertical</div>
+          <div class="kpi-value">
+            <span class="badge badge-green">Best Fit · Pursue Actively</span>
+          </div>
+          <div class="kpi-industry-main">Industry: Boutique Creative &amp; Design Studio</div>
+          <div class="kpi-sub">Group: Fashion, Accessories &amp; Design-Led</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Estimated Budget Capacity</div>
+          <div class="kpi-value">
+            <span class="badge badge-amber">Moderate Signals (3/9 pts)</span>
+          </div>
+          <div class="kpi-sub">See 6-signal breakdown in Section 2B</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Recommended Pitch Track</div>
+          <div class="kpi-value" style="font-size: 14.5px; line-height: 1.3;">
+            Social Media Management (SMM)
+          </div>
+          <div class="kpi-sub">Path to Buy / Book: Salla Store (سلة)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: Factual 8-Point Pre-Call Scorecard -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">1. Pre-Call Qualification Scorecard (8 / 8)</div>
+        <div class="section-subtitle">Scored 0, 1, or 2 across the 4 publicly verifiable Dabi &amp; Co. must-haves (call-only items excluded from denominator).</div>
+      </div>
+      <table class="score-table">
+        <thead>
+          <tr>
+            <th style="width: 30%;">Criterion</th>
+            <th style="width: 14%;">Score</th>
+            <th>Observed Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Saudi-based, Saudi customers</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Verified operating in Saudi Arabia &amp; serving Saudi customers.</td></tr>
+<tr><td><strong>Business ready to sell</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Actively operating &amp; selling (last posted 34d ago).</td></tr>
+<tr><td><strong>Clear way to buy / book</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Working online checkout / website (Salla Store (سلة)).</td></tr>
+<tr><td><strong>Brand basics &amp; visuals ready</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Branded identity, clear bio, and usable product/service visuals on grid.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Section 2A & 2B: Published Ads Check + 6-Signal Budget Estimation Breakdown -->
+    <div class="two-col">
+      <!-- Left: Published Ads, Pixels & Identity-Locked Ad Library -->
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title">2A. Published Ads, Channel Pixel Radar &amp; Ad Libraries</div>
+          <div class="section-subtitle">Auto-verified Google/YouTube creatives, installed ad pixels (Meta/Snap/TikTok), and identity-locked 1-click Ad Library buttons.</div>
+        </div>
+
+        <div class="verdict-banner" style="border-left-color: #B45309;">
+          <div class="verdict-title">Published Ads &amp; Tracking Check</div>
+          <div class="verdict-text">0 published Meta or Google Ads on &#x27;&#x27; and 0 Meta/Snap/TikTok pixels (only GTM container installed).</div>
+        </div>
+
+        <div class="identity-guard">🔒 Locked to exact handle &#x27;@fabricated.sa&#x27; (no custom domain — verify handle match on click)</div>
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">4-Platform Ad &amp; Pixel Radar (1-Click Live Inspection)</div>
+        <div class="radar-grid">
+          <div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Meta (Instagram &amp; FB)</span>      <span class="badge badge-neutral">0 Active Ads</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Auto-checked &#x27;fabricated.sa&#x27;: 0 ads</div>  </div>  <div class="radar-actions"><a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22fabricated.sa%22&amp;search_type=keyword_exact_phrase" target="_blank" class="radar-btn">Search &quot;fabricated.sa&quot; ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Snapchat Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No Snap Pixel on site</div>  </div>  <div class="radar-actions"><a href="https://adsgallery.snap.com/?q=fabricated.sa" target="_blank" class="radar-btn">Snap Ads Gallery ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">TikTok Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No TikTok Pixel on site</div>  </div>  <div class="radar-actions"><a href="https://library.tiktok.com/ads?region=ALL&amp;adv_name=fabricated.sa" target="_blank" class="radar-btn">TikTok Ad Library ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Google &amp; YouTube Ads</span>      <span class="badge badge-neutral">N/A (No Domain)</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Requires custom website domain</div>  </div>  <div class="radar-actions"><a href="https://adstransparency.google.com/?region=SA" target="_blank" class="radar-btn">Google Transparency ↗</a></div></div>
+        </div>
+
+        
+        
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Pixels, Payments &amp; Booking Stack</div>
+        <div class="tag-list" style="margin-bottom: 2px;">
+          <span class="tech-tag" style="border-color:#0F766E; color:#0F766E;">📡 Google Tag Manager</span>
+<span class="tech-tag">💳 Tamara (تمارا)</span>
+<span class="tech-tag">💳 Mada (مدى)</span>
+<span class="tech-tag">💳 Apple Pay</span>
+<span class="tech-tag">🛍️ Salla Store (سلة)</span>
+        </div>
+      </div>
+
+      <!-- Right: Transparent 6-Factor Budget Estimation Breakdown -->
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title">2B. How Budget Signals Were Estimated (3 / 9 pts)</div>
+          <div class="section-subtitle">Point-by-point breakdown across 6 Saudi commercial money signals (estimation only — never drops leads).</div>
+        </div>
+
+        <table class="score-table">
+          <thead>
+            <tr>
+              <th style="width: 36%;">Signal</th>
+              <th style="width: 14%;">Pts</th>
+              <th>Why / Evidence</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Saudi Payment &amp; BNPL Gateways</strong></td><td><span class="pts-pill badge-green">+2</span></td><td style="color: var(--text-secondary);">Tamara (تمارا), Mada (مدى), Apple Pay active — requires official Commercial Registration (سجل تجاري) &amp; active checkout volume.</td></tr>
+<tr><td><strong>Physical Studio / Salon / Showroom</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">Online-only / D2C setup (no physical showroom rent detected).</td></tr>
+<tr><td><strong>Prior Paid Ads / Pixel Setup</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">No published Meta/Google Ads or website ad pixels detected yet.</td></tr>
+<tr><td><strong>Paid Storefront / Booking Tech</strong></td><td><span class="pts-pill badge-green">+1</span></td><td style="color: var(--text-secondary);">Pays for dedicated domain/platform (Salla Store (سلة)).</td></tr>
+<tr><td><strong>Package / Item Margin</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">Lower-ticket / high-volume offering — verify average ticket value on call.</td></tr>
+<tr><td><strong>Audience &amp; Demand Scale</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">888 followers (early/growing audience stage).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Section 3: Posting Gaps & Buying Signals -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">3. Posting Cadence, Gaps &amp; Buying Signals</div>
+        <div class="section-subtitle">Evaluates whether the founder cares about visual marketing quality vs. struggles with posting gaps.</div>
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Last Post</div>
+          <div class="mini-stat-val">34d ago</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Avg / Max Gap Between Posts</div>
+          <div class="mini-stat-val">30.2d avg / 151d max</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Marketing Care Level</div>
+          <div class="mini-stat-val" style="font-family: var(--font-sans); font-size: 12.5px;">Moderate</div>
+        </div>
+      </div>
+
+      <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Buying Signals (Dabi &amp; Co. Section 5)</div>
+      <ul class="clean-list">
+        <li>Irregular Posting + High Brand Care: Irregular / Stretched Founder (Last post 34d ago · Max gap 151d) — owner cares about quality but is stretched thin running everything alone.</li><li>Relying on Organic Reach Alone: 0 published Google Ads &amp; 0 site pixels — ready for a structured 1,000–2,000 SAR/mo paid ads test.</li><li>Upcoming Saudi Occasion Hook: Ideal timing to plan Founding Day (Feb 22) &amp; Ramadan/Eid campaign creatives and paid ad testing.</li>
+      </ul>
+    </div>
+
+    <!-- Conditional Section: Website & Storefront SEO Audit (Rendered ONLY when a standalone website is available!) -->
+    
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">Website &amp; Storefront SEO Audit — salla.sa</div>
+        <div class="section-subtitle">Shown because an active standalone website/storefront was detected (affects Google search visibility &amp; WhatsApp/IG link previews).</div>
+      </div>
+
+      <div class="seo-grid">
+        <div class="seo-item">
+          <div class="seo-item-top"><span>Page Title Tag</span><span class="badge badge-green">Pass ✓</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" title="Fabricated">Fabricated</div>
+        </div>
+
+        <div class="seo-item">
+          <div class="seo-item-top"><span>Meta Description</span><span class="badge badge-green">Pass ✓</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px;">Present (182 chars)</div>
+        </div>
+
+        <div class="seo-item">
+          <div class="seo-item-top"><span>WhatsApp / IG Link Preview</span><span class="badge badge-green">Pass ✓</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px;">OpenGraph title + image ready</div>
+        </div>
+
+        <div class="seo-item">
+          <div class="seo-item-top"><span>Mobile Viewport</span><span class="badge badge-green">Pass ✓</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px;">Mobile responsive tag active</div>
+        </div>
+
+        <div class="seo-item">
+          <div class="seo-item-top"><span>Schema / Rich Data</span><span class="badge badge-green">Pass ✓</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px;">JSON-LD structured data found</div>
+        </div>
+
+        <div class="seo-item">
+          <div class="seo-item-top"><span>Sitemap &amp; Image Alts</span><span class="badge badge-amber">Missing !</span></div>
+          <div style="color: var(--text-secondary); font-size: 11.5px;">No sitemap.xml · 3/3 img alts</div>
+        </div>
+      </div>
+
+      
+      <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-top: 6px;">Detected Storefront &amp; SEO Gaps</div>
+      <ul class="clean-list"><li>No visible lead capture form or demo scheduling CTA detected on homepage — High-intent inbound visitors land on the domain with no clear conversion funnel, resulting in wasted acquisition spend.</li><li>No Meta Pixel detected — Non-converting website visitors bounce unmonetized; company cannot run high-ROI paid social retargeting on Instagram/Facebook to recapture warm leads.</li><li>No public sitemap.xml detected at /sitemap.xml — Slows down search engine discovery and indexation of new product pages and blogs.</li></ul>
+    </div>
+
+    <!-- Section 4: Sales Pitch Angle, Campaign Ideas & Outreach Openers -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">4. Sales Pitch Angle &amp; Copy-Ready Openers</div>
+        <div class="section-subtitle">Our Social Media Management track is designed specifically for creative studios that struggle with consistent posting due to hands-on production. We step in to maintain a polished, regular grid presence that reflects your artistic standard without draining the founder&#x27;s time.</div>
+      </div>
+
+      <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">2 Tailored Ideas to Mention on Outreach / Call</div>
+      <div class="concept-card"><strong>Idea 1:</strong> Behind-the-Curtain Craft: A short-form video series showing the raw sketches, material textures, and hands-on creation process behind pieces like F:18 to build high perceived value.</div><div class="concept-card"><strong>Idea 2:</strong> Jeddah Creative Stories: Spotlighting local design inspiration and the thoughtful details that go into every Fabricated drop to connect with design-conscious local buyers.</div>
+
+      <div class="two-col" style="margin-top: 8px;">
+        <div class="opener-box">
+          <div class="opener-top">
+            <span class="opener-label">Instagram DM Opener</span>
+            <button class="copy-btn" onclick="copySpecificText('igDmOpener', this)">Copy IG DM</button>
+          </div>
+          <div id="igDmOpener" class="opener-text">Hey Fabricated team! Love the aesthetic and textured details behind your creations in Jeddah. Noticed your grid has been a bit quiet lately—would love to chat about how Dabi &amp; Co. can help manage your social presence while you focus on the craft.</div>
+        </div>
+
+        <div class="opener-box">
+          <div class="opener-top">
+            <span class="opener-label">WhatsApp Opener</span>
+            <button class="copy-btn" onclick="copySpecificText('waOpener', this)">Copy WhatsApp</button>
+          </div>
+          <div id="waOpener" class="opener-text">Hi from Dabi &amp; Co.! We love the creative direction of Fabricated in Jeddah. We help design studios maintain a consistent, high-end social media presence so you don&#x27;t have to worry about the content gap. Open to a quick chat this week?</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 5: Embedded Recent Grid Preview ($0.00 Profile Posts) -->
+    
+    <!-- 7.5 Post-Level Content Teardown & Optimization (AI Audit) -->
+    <div class="card" id="postLevelAnalysisCard" style="margin-bottom:20px;">
+      <div class="section-header" style="display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <span class="section-title">Recent Grid Preview & Creative Notes</span>
+          <p style="font-size:12px; color:var(--text-secondary); margin-top:2px;">Embedded profile grid preview ($0.00 cost) so sales reps can inspect visual quality, hooks, and content style before reaching out.</p>
+        </div>
+        <span class="status-pill status-active" style="font-size:10.5px; background:rgba(15,118,110,0.12); color:#0F766E;">6 Posts Audited</span>
+      </div>
+      <div style="margin-top:16px;">
+        
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Image</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DfTVVOEib2q/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://instagram.fbne3-1.fna.fbcdn.net/v/t51.82787-15/890716587_17907233190596669_4997084172495773081_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDAyMjY1MjcwOTM2NjI1MDkyMg%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTAyNC5zZHIucmVndWxhcl9waG90by5DMy4hQVVDUXQ3a0hWZ0YifQ%3D%3D&amp;_nc_ohc=3ZTWfBRi_QgQ7kNvwFPOX-Z&amp;_nc_oc=AdomDXuMAgih6WpKCsgPIXzn_7AuQDpPloAo6qMC3arGN733RG_itIUkj2nJoMU_xjw&amp;_nc_zt=23&amp;_nc_ht=instagram.fbne3-1.fna&amp;_nc_gid=rr4It4F6Y01xS5ozyecRUA&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&amp;oh=00_AQUCtjSCH1o8ULaLKzrYNT_cTulBiTArKBrfHTDrOjAWuQ&amp;oe=6B1DA3BB" 
+               alt="INSTAGRAM Image Post: Where ideas take shape." 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            Where ideas take shape.
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          The caption relies on an abstract corporate slogan that violates basic clarity principles by failing to specify what is being crafted or for whom <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Obviously Awesome by April Dunford]</span>. Without a concrete narrative or context, viewers scroll past without engaging <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[The Adweek Copywriting Handbook]</span>.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_1', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_1" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+From raw sketch to the final drape. Every piece starts with a single line on paper.
+
+What&#x27;s your non-negotiable detail when looking for the perfect bisht or abaya? Let us know below. 👇
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Where ideas take shape.</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">From raw sketch to the final drape. Every piece starts with a single line on paper.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Replaces vague positioning with a concrete visual process description that grounds the brand in tangible craftsmanship. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Obviously Awesome by April Dunford]</span>
+            </div>
+          </div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">No engagement prompt or directional text.</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">What&#x27;s your non-negotiable detail when looking for the perfect bisht or abaya? Let us know below. 👇</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Adds a conversational prompt to invite comments and build relationship signals required by the algorithm. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026 (Ranking Signals)]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Image</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DfTTgXaIQOj/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://instagram.fbne3-1.fna.fbcdn.net/v/t51.82787-15/887092237_17907231048596669_2347447244661750306_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDAyMjY0NDY3OTIxMzM4NDYxMQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTEzNi5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&amp;_nc_ohc=jouCxOG7IiMQ7kNvwGB685N&amp;_nc_oc=AdqiXvyDlZGfVrPiLp3h6sihORE0-xk7gCzt855gTp0_kxx7iU_zTqZ4cJxrIP7Te-Q&amp;_nc_zt=23&amp;_nc_ht=instagram.fbne3-1.fna&amp;_nc_gid=rr4It4F6Y01xS5ozyecRUA&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&amp;oh=00_AQXZI5iYlF_9cYox1mBS71TvUNMkNJP4dbgfVHvP0tVhTA&amp;oe=6B1D9F07" 
+               alt="INSTAGRAM Image Post: The little details behind every creation" 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            The little details behind every creation
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          The caption is overly generic and fails to spark curiosity or provide practical value <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Contagious - Jonah Berger]</span>. It misses the opportunity to educate buyers on the meticulous craftsmanship that justifies premium positioning <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Obviously Awesome by April Dunford]</span>.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_2', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_2" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+Precision stitching isn&#x27;t just about how it looks—it&#x27;s how the fabric moves with you.
+
+Swipe to see the hand-finished touches that go into our latest collection.
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">The little details behind every creation</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Precision stitching isn&#x27;t just about how it looks—it&#x27;s how the fabric moves with you.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Focuses on functional value and tangible attributes rather than abstract design claims. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Obviously Awesome by April Dunford]</span>
+            </div>
+          </div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">No directional cue for the media.</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Swipe to see the hand-finished touches that go into our latest collection.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Encourages carousel swiping behavior, increasing dwell time and positive algorithmic ranking signals. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026 (Ranking Signals)]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Image</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DfTTZgRIBqP/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://instagram.fbne3-1.fna.fbcdn.net/v/t51.82787-15/886948472_17907230919596669_4552410481632280375_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDAyMjY0NDIwNzY4OTY2OTI2Mw%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTIxNi5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&amp;_nc_ohc=7T6SaGUPQpIQ7kNvwGDhNWe&amp;_nc_oc=AdqMyzlEimM7zNjJ3z39FWlDeOZH0v2MKXJTwvSbneLChZP4VpijMOApGpOvItHOyWk&amp;_nc_zt=23&amp;_nc_ht=instagram.fbne3-1.fna&amp;_nc_gid=rr4It4F6Y01xS5ozyecRUA&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&amp;oh=00_AQUyLsOzm40m8lfq-EAUXdB6wAF0F3igATlcuF0muFSpZQ&amp;oe=6B1DAF5E" 
+               alt="INSTAGRAM Image Post: Sketches, textures &amp; little details" 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            Sketches, textures &amp; little details
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          A purely descriptive list of nouns fails to trigger any emotional response or give the audience social currency to share <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Contagious - Jonah Berger]</span>. It leaves the brand voice feeling sterile and disconnected from its community <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[This Is Marketing Summary - Seth Godin]</span>.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_3', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_3" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+Where texture meets intent. We spend weeks testing fabric weight before a single cut is made.
+
+Are you team lightweight silk or structured linen for your seasonal wear?
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Sketches, textures &amp; little details</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Where texture meets intent. We spend weeks testing fabric weight before a single cut is made.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Frames the design process as a deliberate craft story rather than a random collection of items. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Made To Stick]</span>
+            </div>
+          </div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">No community question.</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Are you team lightweight silk or structured linen for your seasonal wear?</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Uses a choice-based prompt to stimulate comments and boost comment-per-reach distribution metrics. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026 (Ranking Signals)]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Image</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DZNhEqVMnf0/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://instagram.fbne3-1.fna.fbcdn.net/v/t51.82787-15/718092641_17881104732596669_8126830313559479633_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=MzkxMjkyOTEwNzEyMDM4ODA4NA%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMjEwMC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&amp;_nc_ohc=UzfhfnXOwocQ7kNvwH6zlig&amp;_nc_oc=Adp9POaBdAnvr_soGUPfmf6X1ORNucZQBblFSm7MphBRpVv_yNOIxjAk7GM33a5NUm4&amp;_nc_zt=23&amp;_nc_ht=instagram.fbne3-1.fna&amp;_nc_gid=rr4It4F6Y01xS5ozyecRUA&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&amp;oh=00_AQUL41_zvSiYC3IPL2-8yM7rKzlh7vSwdcizU7Dv1_C8SQ&amp;oe=6B1DA28B" 
+               alt="INSTAGRAM Image Post: F:18" 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            F:18
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          A minimalist code or collection identifier like &#x27;F:18&#x27; without explanation acts as an inside joke that excludes prospective buyers, violating the clarity rule of positioning <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[Obviously Awesome by April Dunford]</span>. It fails to communicate product benefits or attributes.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_4', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_4" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+Introducing Collection F:18. Designed for modern movement with traditional silhouettes.
+
+Tap the link in bio to explore the full lineup.
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">F:18</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Introducing Collection F:18. Designed for modern movement with traditional silhouettes.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Instantly translates an obscure code into a clear, benefit-driven product introduction. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Obviously Awesome by April Dunford]</span>
+            </div>
+          </div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Missing action step.</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Tap the link in bio to explore the full lineup.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Provides a straightforward call to action for interested buyers. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[The Adweek Copywriting Handbook]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Image</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DZNhC2aM4i5/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://instagram.fbne3-1.fna.fbcdn.net/v/t51.82787-15/717993789_17881104714596669_5961624472582901740_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=MzkxMjkyODk4MjY1MDI5MjQwOQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzA3Mi5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&amp;_nc_ohc=JRmWGBXd7JAQ7kNvwHQHzWS&amp;_nc_oc=AdrWfDj3v2N87s-eVUJTw5YxMiS5QZdAiLs-F71NzfSh9D7IfZ4wvj1Ht5o4AE3RvPM&amp;_nc_zt=23&amp;_nc_ht=instagram.fbne3-1.fna&amp;_nc_gid=rr4It4F6Y01xS5ozyecRUA&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&amp;oh=00_AQWX8MMjXSLOnpB6drNX2y1J3EwYhwibJpMaMv-Tl2z-nQ&amp;oe=6B1DB8BE" 
+               alt="INSTAGRAM Image Post: F:18" 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            F:18
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          Repeating &#x27;F:18&#x27; identically across multiple posts without adding context or storytelling wastes valuable content real estate and fails to build distinctive memory structures <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How Brands Grow]</span>.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_5', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_5" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+The details that set Collection F:18 apart: clean lines, premium weight, and effortless drape.
+
+Which colorway are you eyeing?
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">F:18</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">The details that set Collection F:18 apart: clean lines, premium weight, and effortless drape.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Expands the cryptic code into descriptive value pillars that highlight product attributes. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[Obviously Awesome by April Dunford]</span>
+            </div>
+          </div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">No interactive element.</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Which colorway are you eyeing?</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Invites audience participation to increase comment velocity. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026 (Ranking Signals)]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Image</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DZNg7bUMquW/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://instagram.fbne3-1.fna.fbcdn.net/v/t51.82787-15/717016767_17881104627596669_4697473107164983875_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=111&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=MzkxMjkyODk4MjY1MDI5MjQwOQ%3D%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzA3Mi5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&amp;_nc_ohc=BbUP8l9hJGwQ7kNvwFOHhFI&amp;_nc_oc=AdoXtOq7QzVeSBAMWTHHaoTWrHpoollR8hp7zLJGOe3mAOWX_d-B2CECYOlQAeJMt40&amp;_nc_zt=23&amp;_nc_ht=instagram.fbne3-1.fna&amp;_nc_gid=rr4It4F6Y01xS5ozyecRUA&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&amp;oh=00_AQU0kX_87mUN-UJtdgFr4WGgtO0g24E2q1k05AWIFAjvvA&amp;oe=6B1D9F05" 
+               alt="INSTAGRAM Image Post: F:18 double face القصة: ربع بشت دبل فيس القماش: حرير مغسول مشجر تركي" 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            F:18<br><br>double face<br><br>القصة: ربع بشت دبل فيس <br>القماش: حرير مغسول مشجر تركي
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          While including product specifications (cut and fabric) in Arabic is essential, formatting them as a raw, unstyled list misses the opportunity to tell a compelling product story <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[The Adweek Copywriting Handbook]</span>. Structuring specifications with emotional and practical benefits increases perceived value.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_6', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_6" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+Collection F:18 | قطعة مزدوجة الوجوه بتصميم ربع بشت المصنوع من الحرير المغسول المشجر التركي.
+
+تجمع بين فخامة التفاصيل وراحة الارتداء اليومي.
+
+شاركنا رأيك في التصميم الجديد 👇
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">F:18
+
+double face
+
+القصة: ربع بشت دبل فيس 
+القماش: حرير مغسول مشجر تركي</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Collection F:18 | قطعة مزدوجة الوجوه بتصميم ربع بشت المصنوع من الحرير المغسول المشجر التركي.
+
+تجمع بين فخامة التفاصيل وراحة الارتداء اليومي.</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Transforms dry technical specs into an engaging bilingual-friendly value statement that highlights both craftsmanship and comfort. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[The Adweek Copywriting Handbook]</span>
+            </div>
+          </div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Missing engagement prompt.</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">شاركنا رأيك في التصميم الجديد 👇</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Adds a localized call-to-action to drive comments and improve algorithmic distribution. <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026 (Ranking Signals)]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function copySpecificText(elemId, btnEl) {
+      const el = document.getElementById(elemId);
+      if (!el) return;
+      navigator.clipboard.writeText(el.innerText.trim()).then(() => {
+        if (btnEl) {
+          const orig = btnEl.innerText;
+          btnEl.innerText = "Copied ✓";
+          setTimeout(() => { btnEl.innerText = orig; }, 1600);
+        }
+      });
+    }
+  </script>
+</body>
+</html>
