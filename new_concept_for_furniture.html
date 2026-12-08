@@ -1,1281 +1,743 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Isis Intelligence Brief — أثاث جدة New Concept for furniture</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dabi &amp; Co. · Internal Sales Brief — أثاث جدة New Concept for furniture</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      /* Base surfaces */
-      --bg-app: #F5EEE4;              /* soft almond beige base */
-      --bg-surface: #FBF7F0;          /* card background, slightly lighter */
-      --bg-surface-raised: #FFFFFF;   /* raised elements — pills, avatars */
-      --bg-subtle: #EDE3D3;           /* hover states, subtle fills */
-
-      /* Borders */
-      --border-subtle: rgba(60, 50, 35, 0.08);
-      --border-medium: rgba(60, 50, 35, 0.16);
-
-      /* Text */
-      --text-primary: #2A2420;        /* near-black warm charcoal, not pure black */
-      --text-secondary: #6B5F52;      /* warm grey-brown */
-      --text-tertiary: #9C9082;       /* muted taupe for labels/timestamps */
-
-      /* Tier badges */
-      --accent-tier1-text: #A8681A;
-      --accent-tier1-bg: rgba(214, 149, 56, 0.14);
-      --accent-tier1-border: rgba(214, 149, 56, 0.30);
-
-      --accent-tier2-text: #B08900;
-      --accent-tier2-bg: rgba(212, 168, 0, 0.12);
-
-      --accent-tier3-text: #8A8072;
-      --accent-tier3-bg: rgba(138, 128, 114, 0.12);
-
-      /* Potential Score — teal */
-      --accent-teal-text: #0F766E;
-      --accent-teal-bg: rgba(15, 118, 110, 0.10);
-      --accent-teal-border: rgba(15, 118, 110, 0.22);
-
-      /* Opportunity Rating / positive signals */
-      --accent-green-text: #15803D;
-      --accent-green-bg: rgba(21, 128, 61, 0.10);
-      --accent-green-border: rgba(21, 128, 61, 0.20);
-
-      /* Amber warnings */
-      --accent-amber-text: #B45309;
-      --accent-amber-bg: rgba(217, 119, 6, 0.12);
-      --accent-amber-border: rgba(217, 119, 6, 0.24);
-
-      /* Weaknesses / warnings */
-      --accent-rose-text: #B8433A;
-      --accent-rose-bg: rgba(184, 67, 58, 0.10);
-      --accent-rose-border: rgba(184, 67, 58, 0.20);
-
-      /* Per-channel colors for charts */
-      --channel-linkedin: #3B5F8A;
-      --channel-x: #5C5648;
-      --channel-youtube: #B8483F;
-      --channel-instagram: #A85A94;
-      --channel-tiktok: #2E8B84;
-      --channel-facebook: #4A6FA5;
-
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --bg-app: #F8F6F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F2EFE9;
+      --text-primary: #18181B;
+      --text-secondary: #52525B;
+      --text-tertiary: #71717A;
+      --border-subtle: #E6E1D6;
+      --border-medium: #D6CFC2;
+      --brand-teal: #0F766E;
+      --brand-teal-bg: rgba(15, 118, 110, 0.09);
+      --brand-amber: #B45309;
+      --brand-amber-bg: rgba(180, 83, 9, 0.10);
+      --brand-rose: #BE123C;
+      --brand-rose-bg: rgba(190, 18, 60, 0.09);
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
-
-      --card-shadow: 0 1px 3px rgba(60, 50, 35, 0.05), 0 1px 2px rgba(60, 50, 35, 0.03);
+      --card-shadow: 0 2px 8px rgba(24, 24, 27, 0.04);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: var(--bg-app);
+      background: var(--bg-app);
       color: var(--text-primary);
       font-family: var(--font-sans);
-      font-size: 14px;
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-      padding: 36px 20px 60px;
+      line-height: 1.55;
+      padding: 28px 18px 56px;
     }
 
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-    }
+    .container { max-width: 1080px; margin: 0 auto; }
 
-    /* Top Bar with Isis Rebrand */
     .top-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 24px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border-subtle);
-      font-size: 12px;
-      color: var(--text-tertiary);
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--text-primary);
     }
-
-    .system-label {
-      font-family: var(--font-mono);
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      font-size: 11px;
-      font-weight: 500;
-    }
-
-    .audit-date {
-      color: var(--text-secondary);
-    }
-
-    /* Header Section */
-    .header-section {
-      margin-bottom: 16px;
-    }
-
-    .company-title-row {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 8px;
-    }
-
-    .company-name {
-      font-size: 28px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--text-primary);
-    }
-
-    .tier-wrapper {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 4px;
-    }
-
-    .badge-tier {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 11px;
-      border-radius: 6px;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      background: var(--accent-tier1-bg);
-      color: var(--accent-tier1-text);
-      border: 1px solid var(--accent-tier1-border);
-    }
-
-    .badge-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: currentColor;
-    }
-
-    .tier-rationale {
+    .top-brand {
       font-size: 11.5px;
-      color: var(--text-tertiary);
-      text-align: right;
-      max-width: 340px;
-      line-height: 1.4;
-    }
-
-    .website-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      color: var(--text-secondary);
-      text-decoration: none;
-      font-size: 13.5px;
-      font-weight: 500;
-      transition: color 0.15s ease;
-    }
-
-    .website-link:hover {
-      color: var(--text-primary);
-      text-decoration: underline;
-    }
-
-    .website-link svg {
-      width: 13px;
-      height: 13px;
-      opacity: 0.8;
-    }
-
-    /* What They Do Hero Box */
-    .what-they-do-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-medium);
-      border-left: 4px solid #0F766E;
-      border-radius: 8px;
-      padding: 16px 18px;
-      margin: 16px 0 14px;
-      box-shadow: var(--card-shadow);
-    }
-
-    .what-they-do-title {
-      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      font-weight: 700;
-      color: #0F766E;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .what-they-do-text {
-      font-size: 14.5px;
-      font-weight: 500;
-      color: var(--text-primary);
-      line-height: 1.55;
-    }
-
-    /* Basic Summary & Sector Context Grid */
-    .overview-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .basic-summary-box {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 16px;
-      box-shadow: var(--card-shadow);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .overview-label {
-      font-size: 10.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      font-weight: 600;
-      color: var(--text-tertiary);
-      margin-bottom: 6px;
-    }
-
-    .basic-summary-text {
-      font-size: 13.5px;
-      color: var(--text-secondary);
-      line-height: 1.55;
-    }
-
-    .sector-box {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 16px;
-      box-shadow: var(--card-shadow);
-    }
-
-    .sector-tag {
-      display: inline-block;
-      background: rgba(60, 50, 35, 0.06);
-      color: var(--text-primary);
-      border: 1px solid var(--border-subtle);
-      padding: 3px 8px;
-      border-radius: 4px;
-      font-size: 11px;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-
-    .sector-text {
-      font-size: 12.5px;
-      color: var(--text-secondary);
-      line-height: 1.5;
-    }
-
-    /* Firmographics Card */
-    .firmographics-card {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 12px 16px;
-      margin-bottom: 14px;
-      box-shadow: var(--card-shadow);
-    }
-
-    .firmographic-stat {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-    }
-
-    .stat-label {
-      font-size: 10.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-tertiary);
-      font-weight: 500;
-    }
-
-    .stat-value {
-      font-size: 13.5px;
-      font-weight: 600;
       color: var(--text-primary);
     }
-
-    /* Scores Grid */
-    .scores-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-
-    .score-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 16px;
-      box-shadow: var(--card-shadow);
-    }
-
-    .score-label {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      font-weight: 600;
+    .top-meta {
+      font-size: 11.5px;
       color: var(--text-secondary);
-      margin-bottom: 8px;
-    }
-
-    .score-val-row {
-      display: flex;
-      align-items: baseline;
-      gap: 6px;
-    }
-
-    .score-number {
       font-family: var(--font-mono);
-      font-size: 34px;
-      font-weight: 700;
-      line-height: 1;
-      color: var(--text-primary);
     }
 
-    .score-scale {
-      font-size: 13px;
-      color: var(--text-tertiary);
-    }
-
-    .score-badge-inline {
-      margin-left: auto;
-      font-size: 11px;
-      font-weight: 600;
-      padding: 3px 8px;
-      border-radius: 4px;
-    }
-
-    .score-badge-teal {
-      background: var(--accent-teal-bg);
-      color: var(--accent-teal-text);
-      border: 1px solid var(--accent-teal-border);
-    }
-
-    .score-badge-green {
-      background: var(--accent-green-bg);
-      color: var(--accent-green-text);
-      border: 1px solid var(--accent-green-border);
-    }
-
-    /* Main Section Card */
     .card {
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 20px;
-      margin-bottom: 14px;
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
       box-shadow: var(--card-shadow);
     }
 
-    .section-header {
+    .brand-title {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+    .brand-handle {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--brand-teal);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .brand-summary {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      max-width: 720px;
+    }
+
+    .quick-links {
       display: flex;
-      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .link-pill {
+      display: inline-flex;
       align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border-medium);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      transition: all 0.15s ease;
+    }
+    .link-pill:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+      background: #fff;
+    }
+    .link-pill-primary {
+      background: var(--brand-teal);
+      color: #fff;
+      border-color: var(--brand-teal);
+    }
+    .link-pill-primary:hover {
+      background: #115E59;
+      color: #fff;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .kpi-box {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 13px 15px;
+    }
+    .kpi-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-tertiary);
+    }
+    .kpi-value {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .kpi-industry-main {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 6px;
+      line-height: 1.35;
+    }
+    .kpi-sub {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .badge-green { background: var(--brand-teal-bg); color: var(--brand-teal); }
+    .badge-amber { background: var(--brand-amber-bg); color: var(--brand-amber); }
+    .badge-rose  { background: var(--brand-rose-bg); color: var(--brand-rose); }
+    .badge-neutral { background: #E4E4E7; color: #3F3F46; }
+
+    .section-header {
       margin-bottom: 14px;
       padding-bottom: 10px;
       border-bottom: 1px solid var(--border-subtle);
     }
-
     .section-title {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+    .section-subtitle {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .score-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.8px;
+    }
+    .score-table th {
+      text-align: left;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border-medium);
+    }
+    .score-table td {
+      padding: 10px 10px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+    .score-table tr:last-child td { border-bottom: none; }
+    .pts-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 860px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    .verdict-banner {
+      padding: 12px 14px;
+      border-radius: 8px;
+      border-left: 4px solid var(--brand-teal);
+      background: var(--bg-app);
+      margin-bottom: 12px;
+    }
+    .verdict-title {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+    }
+    .verdict-text {
       font-size: 13px;
       font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-secondary);
+      color: var(--text-primary);
+      margin-top: 3px;
+      line-height: 1.45;
     }
 
-    /* Brand Messaging Coherence Audit Box */
-    .coherence-box {
+    .identity-guard {
+      font-size: 11.5px;
+      color: var(--brand-teal);
+      background: var(--brand-teal-bg);
+      border: 1px solid rgba(15, 118, 110, 0.22);
+      border-radius: 6px;
+      padding: 7px 10px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .radar-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 560px) {
+      .radar-grid { grid-template-columns: 1fr; }
+    }
+    .radar-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 11px 12px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      background: var(--bg-surface-raised);
-      border: 1px solid var(--border-subtle);
-      border-radius: 6px;
-      padding: 16px;
-      margin-top: 4px;
+      justify-content: space-between;
+      gap: 8px;
     }
-
-    .coherence-header-row {
+    .radar-card-active {
+      border-color: rgba(15, 118, 110, 0.38);
+      background: rgba(204, 251, 241, 0.22);
+    }
+    .radar-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .coherence-score-badge {
-      display: inline-flex;
-      align-items: center;
       gap: 6px;
-      font-family: var(--font-mono);
-      font-weight: 700;
-      font-size: 13px;
-      padding: 4px 10px;
-      border-radius: 5px;
-      background: rgba(15, 118, 110, 0.10);
-      color: #0F766E;
-      border: 1px solid rgba(15, 118, 110, 0.25);
     }
-
-    .coherence-status-pill {
-      font-size: 12px;
-      font-weight: 600;
+    .radar-platform {
+      font-size: 12.2px;
+      font-weight: 800;
       color: var(--text-primary);
     }
-
-    .coherence-pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
+    .radar-detail {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+      font-family: var(--font-mono);
+      word-break: break-word;
+    }
+    .radar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+    .radar-btn {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11.2px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 5px;
+      text-decoration: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-medium);
+      color: var(--text-primary);
+      transition: all 0.14s ease;
+    }
+    .radar-btn:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+    }
+    .radar-btn-primary {
+      background: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+    .radar-btn-primary:hover {
+      background: #115E59;
+      color: #FFFFFF;
     }
 
-    .coherence-pillar {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 6px;
-      padding: 8px 10px;
+    .gads-box {
+      background: var(--bg-app);
+      border: 1px solid rgba(15, 118, 110, 0.35);
+      border-radius: 8px;
+      padding: 11px 12px;
+      margin-bottom: 14px;
+    }
+    .gads-header {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--brand-teal);
+      margin-bottom: 4px;
+    }
+    .gads-meta {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .gads-creative-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    @media (max-width: 560px) {
+      .gads-creative-list { grid-template-columns: 1fr; }
+    }
+    .gads-creative-card {
       display: flex;
       flex-direction: column;
       gap: 3px;
-    }
-
-    .pillar-label {
-      font-size: 10px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-tertiary);
-      font-weight: 600;
-    }
-
-    .pillar-value {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-primary);
-    }
-
-    .coherence-critique-text {
-      font-size: 13px;
-      color: var(--text-secondary);
-      line-height: 1.6;
-    }
-
-    .coherence-friction-box {
-      background: rgba(184, 67, 58, 0.06);
-      border-left: 3px solid #B8433A;
-      border-radius: 4px;
-      padding: 10px 12px;
-      font-size: 12px;
-      color: var(--text-primary);
-    }
-
-    .coherence-friction-title {
-      font-weight: 700;
-      color: #B8433A;
-      margin-bottom: 4px;
-      text-transform: uppercase;
-      font-size: 10.5px;
-      letter-spacing: 0.04em;
-    }
-
-    .coherence-advice-box {
-      background: rgba(15, 118, 110, 0.06);
-      border-left: 3px solid #0F766E;
-      border-radius: 4px;
-      padding: 10px 12px;
-      font-size: 12px;
-      color: var(--text-primary);
-    }
-
-    .coherence-advice-title {
-      font-weight: 700;
-      color: #0F766E;
-      margin-bottom: 4px;
-      text-transform: uppercase;
-      font-size: 10.5px;
-      letter-spacing: 0.04em;
-    }
-
-    /* Executive Briefing */
-    .executive-text {
-      font-size: 14px;
-      color: var(--text-primary);
-      line-height: 1.65;
-    }
-
-    /* Weaknesses & Opportunities 2-Column Split */
-    .split-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-
-    .split-panel {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 18px;
-      box-shadow: var(--card-shadow);
-    }
-
-    .panel-title {
-      font-size: 11.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 12px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border-subtle);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .title-weakness {
-      color: var(--accent-rose-text);
-    }
-
-    .title-opportunity {
-      color: var(--accent-green-text);
-    }
-
-    .panel-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .panel-item {
-      font-size: 12.5px;
-      line-height: 1.5;
       padding: 8px 10px;
       border-radius: 6px;
-      border: 1px solid transparent;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      text-decoration: none;
+      transition: border-color 0.14s ease;
+    }
+    .gads-creative-card:hover {
+      border-color: var(--brand-teal);
     }
 
-    .weakness-item {
-      background: var(--accent-rose-bg);
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0 14px;
+    }
+    .tech-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-medium);
       color: var(--text-primary);
-      border-color: var(--accent-rose-border);
     }
 
-    .opportunity-item {
-      background: var(--accent-green-bg);
+    .clean-list {
+      list-style: none;
+      margin-top: 8px;
+    }
+    .clean-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 12.8px;
       color: var(--text-primary);
-      border-color: var(--accent-green-border);
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+    .clean-list li::before {
+      content: "•";
+      position: absolute;
+      left: 2px;
+      color: var(--brand-teal);
+      font-weight: 800;
     }
 
-    /* Channels Grid */
-    .channel-status-grid {
+    .mini-stats {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .mini-stat {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 7px;
+      padding: 9px 10px;
+    }
+    .mini-stat-lbl {
+      font-size: 10px;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--text-tertiary);
+    }
+    .mini-stat-val {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2px;
+    }
+
+    .seo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
       gap: 10px;
       margin-bottom: 14px;
     }
-
-    .channel-card {
-      background: var(--bg-surface-raised);
+    .seo-item {
+      background: var(--bg-app);
       border: 1px solid var(--border-subtle);
-      border-radius: 6px;
+      border-radius: 8px;
       padding: 10px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .channel-card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .channel-name-tag {
-      font-weight: 600;
-      font-size: 12px;
-      color: var(--text-primary);
-    }
-
-    .status-pill {
-      font-size: 10px;
-      font-weight: 600;
-      padding: 2px 7px;
-      border-radius: 4px;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
-
-    .status-active {
-      background: var(--accent-green-bg);
-      color: var(--accent-green-text);
-      border: 1px solid var(--accent-green-border);
-    }
-
-    .status-dormant {
-      background: var(--accent-amber-bg);
-      color: var(--accent-amber-text);
-      border: 1px solid var(--accent-amber-border);
-    }
-
-    .status-inactive {
-      background: var(--bg-subtle);
-      color: var(--text-tertiary);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .newsletter-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 10px 14px;
-      background: var(--bg-surface-raised);
-      border: 1px solid var(--border-subtle);
-      border-radius: 6px;
-      margin-top: 8px;
-      font-size: 12.5px;
-    }
-
-    /* Posting Frequency Chart Box */
-    .chart-container {
-      position: relative;
-      height: 200px;
-      width: 100%;
-      margin: 10px 0 14px;
-    }
-
-    .data-window-caption {
-      font-family: var(--font-mono);
-      font-size: 10.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-tertiary);
-    }
-
-    .companion-text {
-      font-size: 13px;
-      color: var(--text-secondary);
-      line-height: 1.6;
-      padding-top: 10px;
-      border-top: 1px solid var(--border-subtle);
-    }
-
-    /* Strongest Growth Channel Analysis */
-    .growth-meters-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .growth-meter-item {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .meter-label-row {
-      display: flex;
-      justify-content: space-between;
       font-size: 12px;
     }
-
-    .meter-name {
-      font-weight: 500;
-      color: var(--text-primary);
-    }
-
-    .meter-score {
-      font-family: var(--font-mono);
-      font-weight: 600;
-      color: var(--text-secondary);
-    }
-
-    .meter-track {
-      width: 100%;
-      height: 7px;
-      background: var(--bg-surface-raised);
-      border: 1px solid var(--border-subtle);
-      border-radius: 4px;
-      overflow: hidden;
-    }
-
-    .meter-fill {
-      height: 100%;
-      border-radius: 4px;
-      transition: width 0.3s ease;
-    }
-
-    .meter-teal { background: #0F766E; }
-    .meter-blue { background: #3B5F8A; }
-    .meter-amber { background: #B45309; }
-    .meter-rose { background: #B8433A; }
-
-    /* Outreach Strategy & Message Box */
-    .outreach-angle-tag {
-      display: inline-block;
-      background: var(--accent-teal-bg);
-      color: var(--accent-teal-text);
-      border: 1px solid var(--accent-teal-border);
-      padding: 3px 9px;
-      border-radius: 5px;
-      font-size: 11.5px;
-      font-weight: 600;
-    }
-
-    .message-draft-box {
-      background: var(--bg-surface-raised);
-      border: 1px solid var(--border-medium);
-      border-radius: 6px;
-      padding: 14px 16px;
-      margin-top: 12px;
-      box-shadow: 0 1px 2px rgba(60, 50, 35, 0.04);
-    }
-
-    .draft-header {
+    .seo-item-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .concept-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--brand-teal);
+      border-radius: 7px;
+      padding: 12px 14px;
       margin-bottom: 10px;
-      padding-bottom: 8px;
-      border-bottom: 1px dashed var(--border-subtle);
+      font-size: 13px;
     }
 
-    .draft-label {
-      font-family: var(--font-mono);
-      font-size: 10.5px;
+    .opener-box {
+      background: var(--bg-app);
+      border: 1px solid var(--border-medium);
+      border-radius: 8px;
+      padding: 14px;
+      margin-top: 12px;
+    }
+    .opener-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .opener-label {
+      font-size: 11px;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      color: var(--text-tertiary);
+      color: var(--text-secondary);
     }
-
     .copy-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 4px 10px;
-      border-radius: 4px;
-      font-size: 11px;
-      font-weight: 500;
-      background: var(--bg-subtle);
-      color: var(--text-primary);
-      border: 1px solid var(--border-medium);
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .copy-btn:hover {
       background: var(--bg-surface);
-      border-color: var(--text-tertiary);
-    }
-
-    .draft-content {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      line-height: 1.6;
-      color: var(--text-primary);
-      white-space: pre-wrap;
-      word-break: break-word;
-    }
-
-    /* Jobs Section */
-    .jobs-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .job-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 10px 14px;
-      background: var(--bg-surface-raised);
-      border: 1px solid var(--border-subtle);
-      border-radius: 6px;
-    }
-
-    .job-role {
-      font-weight: 600;
-      font-size: 13px;
-      color: var(--text-primary);
-    }
-
-    .job-location {
+      border: 1px solid var(--brand-teal);
+      color: var(--brand-teal);
       font-size: 11.5px;
-      color: var(--text-secondary);
-      background: var(--bg-subtle);
-      padding: 2px 8px;
-      border-radius: 4px;
-    }
-
-    /* Decision Makers Section */
-    .dm-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .dm-card {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 12px 16px;
-      background: var(--bg-surface-raised);
-      border: 1px solid var(--border-subtle);
-      border-radius: 6px;
-    }
-
-    .dm-info {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .dm-avatar {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      background: var(--bg-subtle);
-      color: var(--text-primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
       font-weight: 700;
-      font-size: 13px;
-      border: 1px solid var(--border-subtle);
-    }
-
-    .dm-name {
-      font-weight: 600;
-      font-size: 13.5px;
-      color: var(--text-primary);
-    }
-
-    .dm-title {
-      font-size: 12px;
-      color: var(--text-secondary);
-    }
-
-    .dm-action-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      background: var(--bg-subtle);
-      color: var(--text-primary);
-      border: 1px solid var(--border-medium);
+      padding: 4px 11px;
       border-radius: 6px;
-      text-decoration: none;
-      font-size: 12px;
-      font-weight: 500;
-      transition: all 0.15s ease;
+      cursor: pointer;
     }
-
-    .dm-action-btn:hover {
-      background: var(--bg-surface);
+    .copy-btn:hover {
+      background: var(--brand-teal);
+      color: #fff;
+    }
+    .opener-text {
+      font-size: 13px;
       color: var(--text-primary);
+      white-space: pre-line;
+      line-height: 1.55;
     }
-
-    @media (max-width: 680px) {
-      .overview-grid, .scores-grid, .split-grid, .firmographics-card {
-        grid-template-columns: 1fr;
-      }
-      .channel-status-grid {
-        grid-template-columns: 1fr 1fr;
-      }
+    .status-pill {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
     }
   </style>
 </head>
 <body>
-
   <div class="container">
-
-    <!-- Top Status Bar -->
+    <!-- Top Editorial Bar -->
     <div class="top-bar">
-      <span class="system-label">Isis // Intelligence Brief</span>
-      <span class="audit-date">Analyzed: November 29, 2026 | Live Growth Intelligence & Acquisition Stack</span>
+      <div class="top-brand">DABI &amp; CO. &nbsp;·&nbsp; INTERNAL, FOR THE SALES TEAM</div>
+      <div class="top-meta">Prepared Dec 08, 2026 &nbsp;·&nbsp; Pre-Call Qualification Brief</div>
     </div>
 
-    <!-- 1. Header (Company Name, Website, Tier Badge + Dynamic Rationale) -->
-    <header class="header-section">
-      <div class="company-title-row">
-        <div>
-          <h1 class="company-name">أثاث جدة New Concept for furniture</h1>
+    <!-- Hero Snapshot -->
+    <div class="card">
+      <div>
+        <div class="brand-title">أثاث جدة New Concept for furniture</div>
+        <div class="brand-handle">@nconcept_furniture · 1,959 IG Followers</div>
+        <p class="brand-summary">New Concept Furniture offers bespoke furniture solutions and interior design services from their showroom in Al Zahra district, Jeddah. They specialize in custom sofas, curtains, kitchens, and wardrobes designed for high-end residential spaces.</p>
+        <div class="quick-links">
+          <a href="https://www.instagram.com/nconcept_furniture/" target="_blank" class="link-pill link-pill-primary">Instagram ↗</a>
+<a href="https://www.tiktok.com/@newconcep?_r=1&amp;_t=ZS-94gowtVbnWe" target="_blank" class="link-pill">Website / Booking ↗</a>
         </div>
-        <div class="tier-wrapper">
-          <div class="badge-tier">
-            <span class="badge-dot"></span>
-            Tier 2 (Medium Potential)
+      </div>
+
+      <!-- 4 Key Decision Indicators -->
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <div class="kpi-label">Pre-Call Score (Verifiable)</div>
+          <div class="kpi-value">
+            <span>6 / 8</span>
+            <span class="badge badge-amber">Tier 2</span>
           </div>
-          <span class="tier-rationale">Qualified Saudi Saudi Startups &amp; D2C Brands SMB (1,959 followers on @nconcept_furniture) operating on Zid (زد).</span>
+          <div class="kpi-sub">Scaled from 4 verifiable must-haves</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Industry Fit &amp; Vertical</div>
+          <div class="kpi-value">
+            <span class="badge badge-green">Best Fit · Pursue Actively</span>
+          </div>
+          <div class="kpi-industry-main">Industry: Custom Furniture &amp; Interior Design</div>
+          <div class="kpi-sub">Group: Lifestyle &amp; D2C Retail</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Estimated Budget Capacity</div>
+          <div class="kpi-value">
+            <span class="badge badge-green">Strong Signals (4/9 pts)</span>
+          </div>
+          <div class="kpi-sub">See 6-signal breakdown in Section 2B</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Recommended Pitch Track</div>
+          <div class="kpi-value" style="font-size: 14.5px; line-height: 1.3;">
+            Campaigns &amp; Paid Ads
+          </div>
+          <div class="kpi-sub">Path to Buy / Book: Zid Store (زد)</div>
         </div>
       </div>
-      <a href="https://www.tiktok.com/@newconcep?_r=1&amp;_t=ZS-94gowtVbnWe" target="_blank" class="website-link">
-        www.tiktok.com/@newconcep?_r=1&amp;_t=ZS-94gowtVbnWe
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-          <polyline points="15 3 21 3 21 9"></polyline>
-          <line x1="10" y1="14" x2="21" y2="3"></line>
-        </svg>
-      </a>
-    </header>
-
-    <!-- 2. What The Company Does (Core Value Proposition) -->
-    <div class="what-they-do-card">
-      <span class="what-they-do-title">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="10"></circle>
-          <line x1="12" y1="16" x2="12" y2="12"></line>
-          <line x1="12" y1="8" x2="12.01" y2="8"></line>
-        </svg>
-        What They Do & Core Value Proposition
-      </span>
-      <p class="what-they-do-text">
-        أثاث جدة New Concept for furniture is a Saudi Saudi Startups &amp; D2C Brands brand with 1,959 Instagram followers selling via Zid (زد) (https://www.tiktok.com/@newconcep?_r=1&amp;_t=ZS-94gowtVbnWe) (Bio: &quot;حلول أثاث وتصميم للمساحات الراقية كنب&quot;).
-      </p>
     </div>
 
-    <!-- 2b. Basic Summary & Sector Context (Side by Side) -->
-    <div class="overview-grid">
-      <div class="basic-summary-box">
-        <span class="overview-label">Commercial Market Posture</span>
-        <p class="basic-summary-text">
-          أثاث جدة New Concept for furniture (@nconcept_furniture, 1,959 followers) operates in the Saudi Saudi Startups &amp; D2C Brands space via Zid (زد). While they have an active web storefront (https://www.tiktok.com/@newconcep?_r=1&amp;_t=ZS-94gowtVbnWe), deploying a structured Saudi Startups &amp; D2C Brands Short-Form Video &amp; Conversion Creative Retainer across Instagram Reels and TikTok will directly lower customer acquisition cost and lift repeat orders.
-        </p>
+    <!-- Section 1: Factual 8-Point Pre-Call Scorecard -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">1. Pre-Call Qualification Scorecard (6 / 8)</div>
+        <div class="section-subtitle">Scored 0, 1, or 2 across the 4 publicly verifiable Dabi &amp; Co. must-haves (call-only items excluded from denominator).</div>
       </div>
+      <table class="score-table">
+        <thead>
+          <tr>
+            <th style="width: 30%;">Criterion</th>
+            <th style="width: 14%;">Score</th>
+            <th>Observed Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Saudi-based, Saudi customers</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Verified operating in Saudi Arabia &amp; serving Saudi customers.</td></tr>
+<tr><td><strong>Business ready to sell</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Actively operating &amp; selling (last posted 13d ago).</td></tr>
+<tr><td><strong>Clear way to buy / book</strong></td><td><span class="pts-pill badge-rose">0 / 2</span></td><td style="color: var(--text-secondary);">No clickable store, booking link, or clear ordering/booking instructions in bio.</td></tr>
+<tr><td><strong>Brand basics &amp; visuals ready</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Branded identity, clear bio, and usable product/service visuals on grid.</td></tr>
+        </tbody>
+      </table>
+    </div>
 
-      <div class="sector-box">
-        <span class="overview-label">Sector Context</span>
-        <div>
-          <span class="sector-tag">Saudi Startups &amp; D2C Brands</span>
+    <!-- Section 2A & 2B: Published Ads Check + 6-Signal Budget Estimation Breakdown -->
+    <div class="two-col">
+      <!-- Left: Published Ads, Pixels & Identity-Locked Ad Library -->
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title">2A. Published Ads, Channel Pixel Radar &amp; Ad Libraries</div>
+          <div class="section-subtitle">Auto-verified Google/YouTube creatives, installed ad pixels (Meta/Snap/TikTok), and identity-locked 1-click Ad Library buttons.</div>
         </div>
-        <p class="sector-text">
-          Competitive B2B sales cycle with high focus on measurable time-to-value and acquisition efficiency.
-        </p>
+
+        <div class="verdict-banner" style="border-left-color: #B45309;">
+          <div class="verdict-title">Published Ads &amp; Tracking Check</div>
+          <div class="verdict-text">0 published Meta Ads found for &#x27;@nconcept_furniture&#x27; and no standalone website domain to host ad pixels — relying on organic IG/Maps reach.</div>
+        </div>
+
+        <div class="identity-guard">🔒 Locked to exact handle &#x27;@nconcept_furniture&#x27; (no custom domain — verify handle match on click)</div>
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">4-Platform Ad &amp; Pixel Radar (1-Click Live Inspection)</div>
+        <div class="radar-grid">
+          <div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Meta (Instagram &amp; FB)</span>      <span class="badge badge-neutral">0 Active Ads</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Auto-checked &#x27;@nconcept_furniture&#x27;: 0 ads</div>  </div>  <div class="radar-actions"><a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22nconcept_furniture%22&amp;search_type=keyword_exact_phrase" target="_blank" class="radar-btn">Search &quot;nconcept_furniture&quot; ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Snapchat Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No standalone site to scan</div>  </div>  <div class="radar-actions"><a href="https://adsgallery.snap.com/?q=nconcept_furniture" target="_blank" class="radar-btn">Snap Ads Gallery ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">TikTok Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No standalone site to scan</div>  </div>  <div class="radar-actions"><a href="https://library.tiktok.com/ads?region=ALL&amp;adv_name=nconcept_furniture" target="_blank" class="radar-btn">TikTok Ad Library ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Google &amp; YouTube Ads</span>      <span class="badge badge-neutral">N/A (No Domain)</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Requires custom website domain</div>  </div>  <div class="radar-actions"><a href="https://adstransparency.google.com/?region=SA" target="_blank" class="radar-btn">Google Transparency ↗</a></div></div>
+        </div>
+
+        
+        
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Pixels, Payments &amp; Booking Stack</div>
+        <div class="tag-list" style="margin-bottom: 2px;">
+          <span class="tech-tag">🛍️ Zid Store (زد)</span>
+        </div>
+      </div>
+
+      <!-- Right: Transparent 6-Factor Budget Estimation Breakdown -->
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title">2B. How Budget Signals Were Estimated (4 / 9 pts)</div>
+          <div class="section-subtitle">Point-by-point breakdown across 6 Saudi commercial money signals (estimation only — never drops leads).</div>
+        </div>
+
+        <table class="score-table">
+          <thead>
+            <tr>
+              <th style="width: 36%;">Signal</th>
+              <th style="width: 14%;">Pts</th>
+              <th>Why / Evidence</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Saudi Payment &amp; BNPL Gateways</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">No Tabby / Tamara / Mada checkout detected publicly (common for salons/studios or WhatsApp sellers).</td></tr>
+<tr><td><strong>Physical Studio / Salon / Showroom</strong></td><td><span class="pts-pill badge-green">+2</span></td><td style="color: var(--text-secondary);">Operates a physical commercial space in Saudi Arabia (already covers monthly rent &amp; staff payroll).</td></tr>
+<tr><td><strong>Prior Paid Ads / Pixel Setup</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">No published Meta/Google Ads or website ad pixels detected yet.</td></tr>
+<tr><td><strong>Paid Storefront / Booking Tech</strong></td><td><span class="pts-pill badge-green">+1</span></td><td style="color: var(--text-secondary);">Pays for dedicated domain/platform (Zid Store (زد)).</td></tr>
+<tr><td><strong>Package / Item Margin</strong></td><td><span class="pts-pill badge-green">+1</span></td><td style="color: var(--text-secondary);">Home Goods, Linen, Furniture &amp; Decor carries healthy ticket sizes where a handful of orders cover fee + ad spend.</td></tr>
+<tr><td><strong>Audience &amp; Demand Scale</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">1,959 followers (early/growing audience stage).</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
+
+    <!-- Section 3: Posting Gaps & Buying Signals -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">3. Posting Cadence, Gaps &amp; Buying Signals</div>
+        <div class="section-subtitle">Evaluates whether the founder cares about visual marketing quality vs. struggles with posting gaps.</div>
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Last Post</div>
+          <div class="mini-stat-val">13d ago</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Avg / Max Gap Between Posts</div>
+          <div class="mini-stat-val">1.2d avg / 4d max</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Marketing Care Level</div>
+          <div class="mini-stat-val" style="font-family: var(--font-sans); font-size: 12.5px;">High</div>
+        </div>
+      </div>
+
+      <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Buying Signals (Dabi &amp; Co. Section 5)</div>
+      <ul class="clean-list">
+        <li>Relying on Organic Reach Alone: 0 published Google Ads &amp; 0 site pixels — ready for a structured 1,000–2,000 SAR/mo paid ads test.</li><li>Upcoming Saudi Occasion Hook: Ideal timing to plan Founding Day (Feb 22) &amp; Ramadan/Eid campaign creatives and paid ad testing.</li>
+      </ul>
+    </div>
+
+    <!-- Conditional Section: Website & Storefront SEO Audit (Rendered ONLY when a standalone website is available!) -->
     
-    <!-- 2c. Tech Stack & Page Speed -->
-    <div class="overview-grid">
-      <div class="sector-box">
-        <span class="overview-label">Detected Tech Stack</span>
-        <div style="margin-top: 8px;">
-          <span class="sector-tag" style="margin-right: 4px; margin-bottom: 4px; display: inline-block;">Zid (زد)</span>
-        </div>
-      </div>
-      <div class="basic-summary-box" style="align-items: center; justify-content: center; text-align: center;">
-        <span class="overview-label">Mobile PageSpeed Score</span>
-        <div class="score-val-row" style="margin-top: 5px;">
-          <span class="score-number">—</span>
-          <span class="score-scale">/ 100</span>
-        </div>
-      </div>
-    </div>
 
-    <!-- 2d. Firmographics Stats Row -->
-    <div class="firmographics-card">
-      <div class="firmographic-stat">
-        <span class="stat-label">Employee Count</span>
-        <span class="stat-value">1–10 employees (Estimated Boutique SMB) • 1,959 IG</span>
-      </div>
-      <div class="firmographic-stat">
-        <span class="stat-label">Funding & Stage</span>
-        <span class="stat-value">Zid (زد) • $500k – $1.5M USD (~1.8M – 5.6M SAR)</span>
-      </div>
-      <div class="firmographic-stat">
-        <span class="stat-label">Founded Year</span>
-        <span class="stat-value">Saudi Arabia</span>
-      </div>
-    </div>
-
-    <!-- 3. Score Overview -->
-    <div class="scores-grid">
-      <div class="score-card">
-        <div class="score-label">Potential Score</div>
-        <div class="score-val-row">
-          <span class="score-number">58</span><span class="score-scale">/ 100</span><span class="score-badge-inline score-badge-teal">Moderate Viability</span>
-        </div>
-      </div>
-      <div class="score-card">
-        <div class="score-label">Opportunity Rating</div>
-        <div class="score-val-row">
-          <span class="score-number">45</span><span class="score-scale">/ 100</span><span class="score-badge-inline score-badge-green">Targeted Wedge</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 4. Executive Briefing -->
+    <!-- Section 4: Sales Pitch Angle, Campaign Ideas & Outreach Openers -->
     <div class="card">
       <div class="section-header">
-        <span class="section-title">Executive Briefing</span>
+        <div class="section-title">4. Sales Pitch Angle &amp; Copy-Ready Openers</div>
+        <div class="section-subtitle">The Campaigns &amp; Paid Ads track is ideal because they currently rely entirely on organic social media and lack Meta ad tracking pixels, meaning paid campaigns can directly capture high-intent homeowners in Jeddah searching for custom interiors.</div>
       </div>
-      <p class="executive-text">أثاث جدة New Concept for furniture (@nconcept_furniture, 1,959 followers) operates in the Saudi Saudi Startups &amp; D2C Brands space via Zid (زد). While they have an active web storefront (https://www.tiktok.com/@newconcep?_r=1&amp;_t=ZS-94gowtVbnWe), deploying a structured Saudi Startups &amp; D2C Brands Short-Form Video &amp; Conversion Creative Retainer across Instagram Reels and TikTok will directly lower customer acquisition cost and lift repeat orders.</p>
-    </div>
 
-    <!-- 4b. Brand & Cross-Channel Messaging Coherence Card -->
-    <div class="card">
-      <div class="section-header">
-        <span class="section-title">Brand & Cross-Channel Messaging Coherence</span>
-      </div>
-      <div class="coherence-box">
-        <div class="coherence-header-row">
-          <span class="coherence-status-pill">Established Offering, Needs Short-Form Video Funnel</span>
-          <span class="coherence-score-badge">Coherence Score: 7.5 / 10</span>
+      <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">2 Tailored Ideas to Mention on Outreach / Call</div>
+      <div class="concept-card"><strong>Idea 1:</strong> Jeddah Villa &amp; Apartment Makeover: Targeted Meta video ads showcasing before-and-after spatial transformations for living rooms and custom majlis designs.</div><div class="concept-card"><strong>Idea 2:</strong> Al Zahra Showroom Visit Drive: Lead-generation ads offering a complimentary 1D/2D space planning session with their in-house designer for clients who book a showroom consultation.</div>
+
+      <div class="two-col" style="margin-top: 8px;">
+        <div class="opener-box">
+          <div class="opener-top">
+            <span class="opener-label">Instagram DM Opener</span>
+            <button class="copy-btn" onclick="copySpecificText('igDmOpener', this)">Copy IG DM</button>
+          </div>
+          <div id="igDmOpener" class="opener-text">مرحباً فريق New Concept! أعجبني محتوى التصميم الداخلي عندكم وكيف تعرضون تفاصيل الكنب وطاولات الطعام في حي الزهراء بجدة. هل فكرتم بربط متجركم بحملات إعلانية ممولة تستهدف أصحاب الفلل والبيوت الجديدة في جدة مباشرة؟</div>
         </div>
 
-        <!-- 3 Pillars Grid -->
-        <div class="coherence-pillars-grid">
-          <div class="coherence-pillar">
-            <span class="pillar-label">🎯 Core Value Consistency</span>
-            <span class="pillar-value pillar-val-consistency">Focused on Saudi Startups &amp; D2C Brands (Zid (زد))</span>
+        <div class="opener-box">
+          <div class="opener-top">
+            <span class="opener-label">WhatsApp Opener</span>
+            <button class="copy-btn" onclick="copySpecificText('waOpener', this)">Copy WhatsApp</button>
           </div>
-          <div class="coherence-pillar">
-            <span class="pillar-label">📡 Channel Activity Health</span>
-            <span class="pillar-value pillar-val-health">Active Multi-Channel</span>
-          </div>
-          <div class="coherence-pillar">
-            <span class="pillar-label">🗣️ Audience & Tone Alignment</span>
-            <span class="pillar-value pillar-val-tone">Unified ICP &amp; Voice</span>
-          </div>
-        </div>
-
-        <p class="coherence-critique-text">أثاث جدة New Concept for furniture communicates a consistent core value proposition on its website. Expanding cross-channel video and organic thought leadership will further unify brand messaging.</p>
-
-        <div class="coherence-friction-box">
-          <div class="coherence-friction-title">⚠️ Identified Narrative Inconsistencies & Friction Points</div>
-          <ul class="coherence-friction-list" style="margin-left: 16px; margin-top: 4px; line-height: 1.45;">
-<li>Untapped TikTok &amp; Reels video discovery for أثاث جدة New Concept for furniture in the Saudi Saudi Startups &amp; D2C Brands segment.</li><li>Conversion flow on Zid (زد) can be accelerated with creator UGC and social proof.</li>
-          </ul>
-        </div>
-
-        <div class="coherence-advice-box">
-          <div class="coherence-advice-title">💡 Strategic Narrative Unification Advice</div>
-          <p class="coherence-advice-text" style="line-height: 1.45;">Deploy Saudi Startups &amp; D2C Brands Short-Form Video &amp; Conversion Creative Retainer to unify @nconcept_furniture&#x27;s visual grid with high-retention short-form video.</p>
+          <div id="waOpener" class="opener-text">أهلاً بك يا فهد من Dabi &amp; Co. لاحظت تميز معرضكم في جدة بتقديم حلول الأثاث الراقي، وحبيت أعرض عليكم فكرة سريعة كيف نقدر نضاعف زيارات المعرض عبر إعلانات إنستغرام ممولة وموجهة بدقة لمهتمين الديكور.</div>
         </div>
       </div>
     </div>
 
-    <!-- 5. Weaknesses & Opportunities (2-Column Layout) -->
-    <div class="split-grid">
-      <div class="split-panel">
-        <div class="panel-title title-weakness">
-          <span>Identified Weaknesses & Growth Impact</span>
-        </div>
-        <ul class="panel-list">
-<li class="panel-item weakness-item"><strong>No standalone e-commerce website detected (relies on WhatsApp/Social links)</strong><div style="margin-top: 3px; color: var(--text-secondary); font-size: 12px; line-height: 1.45;">Impact: High-intent shoppers cannot browse a catalog or check out automatically.</div></li><li class="panel-item weakness-item"><strong>Missing Youtube presence</strong><div style="margin-top: 3px; color: var(--text-secondary); font-size: 12px; line-height: 1.45;">Impact: Untapped channel for Long-form product demos &amp; search discovery.</div></li><li class="panel-item weakness-item"><strong>Missing X presence</strong><div style="margin-top: 3px; color: var(--text-secondary); font-size: 12px; line-height: 1.45;">Impact: Untapped channel for Industry commentary &amp; founder branding.</div></li>
-        </ul>
-      </div>
-
-      <div class="split-panel">
-        <div class="panel-title title-opportunity">
-          <span>Strategic Pitch Angles</span>
-        </div>
-        <ul class="panel-list">
-<li class="panel-item opportunity-item">🛍️ Standalone E-Commerce Store & Funnel Launch: 'Transitioning from manual WhatsApp orders to an automated Salla/Shopify storefront with short-form video reels will immediately increase conversion rates.'</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- 6. Social Media Activity Status & Posting Frequency -->
-    <div class="card">
-      <div class="section-header">
-        <span class="section-title">Digital & Channel Footprint (Activity Status)</span>
-      </div>
-
-      <!-- Channel Grid (3x2) -->
-      
-      <div class="cadence-summary-banner" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-bottom: 16px;">
-        <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 10px 14px;">
-          <div style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-tertiary); font-weight: 600;">Instagram Cadence</div>
-          <div style="font-size: 14.5px; font-weight: 700; color: #A85A94; font-family: var(--font-mono); margin-top: 3px;">⚡ ~3.5 posts/week</div>
-        </div>
-        <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 10px 14px;">
-          <div style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-tertiary); font-weight: 600;">TikTok Video Cadence</div>
-          <div style="font-size: 14.5px; font-weight: 700; color: #0F766E; font-family: var(--font-mono); margin-top: 3px;">⚡ ~2.0 posts/week</div>
-        </div>
-        <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 10px 14px;">
-          <div style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-tertiary); font-weight: 600;">Creative Agency Wedge</div>
-          <div style="font-size: 13.5px; font-weight: 600; color: var(--text-primary); margin-top: 3px;">Scale UGC & Reel Storyboard Retainer</div>
-        </div>
-      </div>
-    
-<div class="channel-status-grid">
-
-        <div class="channel-card">
-          <div class="channel-card-top">
-            <span class="channel-name-tag">Instagram</span>
-            <span class="status-pill status-active">Active</span>
-          </div>
-          <div class="channel-cadence-row" style="margin: 8px 0 6px 0; padding: 4px 8px; background: var(--bg-surface); border-radius: 4px; border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between;">
-            <span style="color: var(--text-tertiary); font-size: 10px; text-transform: uppercase; font-weight: 600; letter-spacing: 0.03em;">Cadence:</span>
-            <span style="font-weight: 700; font-family: var(--font-mono); font-size: 11px; color: #0F766E;">⚡ ~3.5 posts/week</span>
-          </div>
-          <div><a href="https://www.instagram.com/nconcept_furniture/" target="_blank" style="color: var(--text-secondary); text-decoration: none; font-size: 11px; display: inline-flex; align-items: center; gap: 3px;">View Channel ↗</a></div>
-        </div>
-
-        <div class="channel-card">
-          <div class="channel-card-top">
-            <span class="channel-name-tag">TikTok</span>
-            <span class="status-pill status-active">Active</span>
-          </div>
-          <div class="channel-cadence-row" style="margin: 8px 0 6px 0; padding: 4px 8px; background: var(--bg-surface); border-radius: 4px; border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between;">
-            <span style="color: var(--text-tertiary); font-size: 10px; text-transform: uppercase; font-weight: 600; letter-spacing: 0.03em;">Cadence:</span>
-            <span style="font-weight: 700; font-family: var(--font-mono); font-size: 11px; color: #0F766E;">⚡ ~2.0 posts/week</span>
-          </div>
-          <div><a href="https://www.tiktok.com/@newconceptforfurniture" target="_blank" style="color: var(--text-secondary); text-decoration: none; font-size: 11px; display: inline-flex; align-items: center; gap: 3px;">View Channel ↗</a></div>
-        </div>
-
-        <div class="channel-card">
-          <div class="channel-card-top">
-            <span class="channel-name-tag">Snapchat</span>
-            <span class="status-pill status-inactive">Inactive</span>
-          </div>
-          <div class="channel-cadence-row" style="margin: 8px 0 6px 0; padding: 4px 8px; background: var(--bg-surface); border-radius: 4px; border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between;">
-            <span style="color: var(--text-tertiary); font-size: 10px; text-transform: uppercase; font-weight: 600; letter-spacing: 0.03em;">Cadence:</span>
-            <span style="font-weight: 700; font-family: var(--font-mono); font-size: 11px; color: var(--text-tertiary);">— Not Active</span>
-          </div>
-          <div><span style="color: var(--text-tertiary); font-size: 11px;">Not detected</span></div>
-        </div>
-
-        <div class="channel-card">
-          <div class="channel-card-top">
-            <span class="channel-name-tag">X (Twitter)</span>
-            <span class="status-pill status-inactive">Inactive</span>
-          </div>
-          <div class="channel-cadence-row" style="margin: 8px 0 6px 0; padding: 4px 8px; background: var(--bg-surface); border-radius: 4px; border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between;">
-            <span style="color: var(--text-tertiary); font-size: 10px; text-transform: uppercase; font-weight: 600; letter-spacing: 0.03em;">Cadence:</span>
-            <span style="font-weight: 700; font-family: var(--font-mono); font-size: 11px; color: var(--text-tertiary);">— Not Active</span>
-          </div>
-          <div><span style="color: var(--text-tertiary); font-size: 11px;">Not detected</span></div>
-        </div>
-
-        <div class="channel-card">
-          <div class="channel-card-top">
-            <span class="channel-name-tag">LinkedIn</span>
-            <span class="status-pill status-active">Active</span>
-          </div>
-          <div class="channel-cadence-row" style="margin: 8px 0 6px 0; padding: 4px 8px; background: var(--bg-surface); border-radius: 4px; border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between;">
-            <span style="color: var(--text-tertiary); font-size: 10px; text-transform: uppercase; font-weight: 600; letter-spacing: 0.03em;">Cadence:</span>
-            <span style="font-weight: 700; font-family: var(--font-mono); font-size: 11px; color: #0F766E;">⚡ ~1.5 posts/week</span>
-          </div>
-          <div><a href="https://www.linkedin.com/company/new-concept-for-furniture" target="_blank" style="color: var(--text-secondary); text-decoration: none; font-size: 11px; display: inline-flex; align-items: center; gap: 3px;">View Channel ↗</a></div>
-        </div>
-
-        <div class="channel-card">
-          <div class="channel-card-top">
-            <span class="channel-name-tag">YouTube</span>
-            <span class="status-pill status-inactive">Inactive</span>
-          </div>
-          <div class="channel-cadence-row" style="margin: 8px 0 6px 0; padding: 4px 8px; background: var(--bg-surface); border-radius: 4px; border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between;">
-            <span style="color: var(--text-tertiary); font-size: 10px; text-transform: uppercase; font-weight: 600; letter-spacing: 0.03em;">Cadence:</span>
-            <span style="font-weight: 700; font-family: var(--font-mono); font-size: 11px; color: var(--text-tertiary);">— Not Active</span>
-          </div>
-          <div><span style="color: var(--text-tertiary); font-size: 11px;">Not detected</span></div>
-        </div>
-</div>
-
-      <!-- Newsletter Status Row -->
-      <div class="newsletter-row"><span style="color: var(--text-secondary);">Email Newsletter & Lead Capture:</span><span class="status-pill status-inactive">Not Detected</span></div>
-
-      <!-- Posting Frequency Chart -->
-      <div style="margin-top: 20px;">
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-          <span style="font-weight: 600; font-size: 13px; color: var(--text-primary);">Estimated Posting Frequency (Posts / Week)</span>
-          <span class="data-window-caption">Estimated from public posts, reels, and video activity</span>
-        </div>
-        <div class="chart-container">
-          <canvas id="postingFrequencyChart"></canvas>
-        </div>
-        <p class="companion-text">
-          <strong>Channel Activity Interpretation:</strong> أثاث جدة New Concept for furniture (@nconcept_furniture) concentrates activity on Instagram (1,959 followers); TikTok short-form video is the primary growth lever.</p>
-      </div>
-    </div>
-
-    <!-- 7. Strongest Growth Channel Analysis -->
-    <div class="card">
-      <div class="section-header">
-        <span class="section-title">Growth Channel Strength Analysis</span>
-      </div>
-
-      <div class="growth-meters-list">
-
-        <div class="growth-meter-item">
-          <div class="meter-label-row">
-            <span class="meter-name">Organic B2B Social &amp; Thought Leadership</span>
-            <span class="meter-score">75 / 100 — Strong Existing Channel</span>
-          </div>
-          <div class="meter-track">
-            <div class="meter-fill meter-teal" style="width: 75%;"></div>
-          </div>
-        </div>
-
-        <div class="growth-meter-item">
-          <div class="meter-label-row">
-            <span class="meter-name">Inbound Content &amp; Educational Resources</span>
-            <span class="meter-score">60 / 100 — Moderate Foundation</span>
-          </div>
-          <div class="meter-track">
-            <div class="meter-fill meter-blue" style="width: 60%;"></div>
-          </div>
-        </div>
-
-        <div class="growth-meter-item">
-          <div class="meter-label-row">
-            <span class="meter-name">Technical SEO &amp; AI Search Indexing (GEO)</span>
-            <span class="meter-score">38 / 100 — Underdeveloped Lever</span>
-          </div>
-          <div class="meter-track">
-            <div class="meter-fill meter-amber" style="width: 38%;"></div>
-          </div>
-        </div>
-
-        <div class="growth-meter-item">
-          <div class="meter-label-row">
-            <span class="meter-name">Paid Retargeting &amp; Audience Remarketing</span>
-            <span class="meter-score">15 / 100 — Severe Leak / Untapped</span>
-          </div>
-          <div class="meter-track">
-            <div class="meter-fill meter-rose" style="width: 15%;"></div>
-          </div>
-        </div>
-      </div>
-
-      <p class="companion-text">
-        <strong>Strategic Pitch Rationale:</strong> While organic B2B social is their primary traffic driver, paid retargeting and AI schema indexing represent the fastest ROI outreach wedges.</p>
-    </div>
-
+    <!-- Section 5: Embedded Recent Grid Preview ($0.00 Profile Posts) -->
     
     <!-- 7.5 Post-Level Content Teardown & Optimization (AI Audit) -->
     <div class="card" id="postLevelAnalysisCard" style="margin-bottom:20px;">
       <div class="section-header" style="display:flex; justify-content:space-between; align-items:center;">
         <div>
-          <span class="section-title">Post-by-Post Content Teardown & Optimization</span>
-          <p style="font-size:12px; color:var(--text-secondary); margin-top:2px;">Granular post critiques, live visual previews, and purpose-matched rewrites grounded in the Isis Knowledge Base.</p>
+          <span class="section-title">Recent Grid Preview & Creative Notes</span>
+          <p style="font-size:12px; color:var(--text-secondary); margin-top:2px;">Embedded profile grid preview ($0.00 cost) so sales reps can inspect visual quality, hooks, and content style before reaching out.</p>
         </div>
         <span class="status-pill status-active" style="font-size:10.5px; background:rgba(15,118,110,0.12); color:#0F766E;">6 Posts Audited</span>
       </div>
@@ -1317,19 +779,19 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_1')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_1', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_1" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من أثاث جدة New Concept for furniture.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع أثاث جدة New Concept for furniture.
 
 أثاثك أنيق، لكن المساحة تبدو مزدحمة؟ 
 
@@ -1339,7 +801,7 @@
 
 #نيو_كونسبت #ديكور_دا
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1396,25 +858,25 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_2')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_2', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_2" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من أثاث جدة New Concept for furniture.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع أثاث جدة New Concept for furniture.
 
 لو معرض New Concept دخل عالم GTA.. تتوقعون مين بيكون بطل المهمة؟ 🎮🔥
 حتى في عالم الألعاب، الأناقة لها عنوان…وجهتك New Concept للأثاث والديكورات
 #NewConcept #GTA #GTATrend #GTAStyle #أثاث_جدة معارض_جدة أثاث_مودرن ديكورات_د
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1471,25 +933,25 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_3')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_3', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_3" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من أثاث جدة New Concept for furniture.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع أثاث جدة New Concept for furniture.
 
 لو معرض New Concept دخل عالم GTA تتوقعون مين بيكون بطل المهمة؟ 🎮🔥
 حتى في عالم الألعاب، الأناقة لها عنوان وجهتك New Concept للأثاث والديكورات
 #NewConcept #GTA #GTATrend #GTAStyle # معارض_جدة أثاث_مودرن ديكورات_داخلية تصمي
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1546,26 +1008,26 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_4')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_4', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_4" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من أثاث جدة New Concept for furniture.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع أثاث جدة New Concept for furniture.
 
 واضح إن عندنا أصغر مسوّق في نيو كونسبت! 😂❤️
 
 لما يكون الإعلان من قلب العائلة، تكون له نكهة ثانية!
 تعرفوا معنا على معرض New Concept Furniture من خلال جولة بطلنا الصغير، اللي قرر يعرّفكم على أجمل قطع الأثاث بطريقته الخاصة.
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1622,19 +1084,19 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_5')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_5', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_5" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من أثاث جدة New Concept for furniture.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع أثاث جدة New Concept for furniture.
 
 مو بس طاولة طعام… هي مساحة تجمع الأحبة وتصنع أجمل الذكريات. 
 
@@ -1644,7 +1106,7 @@
 
 📍 New Conce
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1701,19 +1163,19 @@
       <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
         <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
         <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
-          يعتمد المنشور على سرد مباشر للمنتج أو السعر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+          يعتمد المنشور على عرض مباشر دون افتتاحية خاطفة (Hook) في أول سطرين، مما يقلل من معدل التوقف والاحتفاظ بالمشاهد في خوارزمية إنستغرام وريلز <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
         </div>
       </div>
 
       <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
           <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
-          <button onclick="copySpecificText('rewrite_6')" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+          <button onclick="copySpecificText('rewrite_6', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
             Copy Rewrite
           </button>
         </div>
         <div id="rewrite_6" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
-✨ سر الأناقة والتفرد يبدأ من التفاصيل التي تختارينها بعناية من أثاث جدة New Concept for furniture.
+✨ تجربة مصممة بعناية لتمنحك فرقاً حقيقياً مع أثاث جدة New Concept for furniture.
 
 مو كل قطعة أثاث تحتاج كلام كثير… أحيانًا التفاصيل والألوان تحكي عن الفخامة بنفسها. 
 
@@ -1721,7 +1183,7 @@
 
 اكتشفوا عالم الأ
 
-💬 اكتبي (تفاصيل) في التعليقات أو تواصلي معنا عبر الرابط في البايو للطلب الفوري.
+🔗 اكتشف التفاصيل أو احجز/اطلب مباشرة عبر الرابط في البايو.
         </div>
       </div>
 
@@ -1744,221 +1206,20 @@
     </div>
       </div>
     </div>
-
-    <!-- 8. Outreach Angle & Message Starter -->
-    <div class="card">
-      <div class="section-header">
-        <span class="section-title">Recommended Outreach Strategy</span>
-        <span class="status-pill status-active" style="font-size: 10px;">Primary Wedge</span>
-      </div>
-
-      <div style="margin-bottom: 12px;">
-        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
-          <span class="outreach-angle-tag">Saudi Startups &amp; D2C Brands Short-Form Video &amp; Conversion Creative Retainer // Mixed / Bilingual</span>
-        </div>
-        <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.55;">
-          <strong>Why this angle:</strong> المحتوى عربي بالكامل وموجه للجمهور السعودي في قطاع (Saudi Startups &amp; D2C Brands) مع فرصة مباشرة لرفع التحويل عبر Zid (زد).</p>
-      </div>
-
-      <!-- Copyable Message Box -->
-      <div class="message-draft-box" style="border:1px solid var(--border-medium); border-radius:8px; background:var(--bg-surface); padding:16px;">
-        <div class="draft-header" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; border-bottom:1px solid var(--border-subtle); padding-bottom:8px;">
-          <div>
-            <span class="draft-label" style="font-size:12px; font-weight:700; color:var(--text-primary);">Draft Cold Outreach Message // Personalized for أثاث جدة New Concept for furniture Leadership</span>
-            <span style="display:inline-block; margin-left:8px; font-size:10.5px; color:#D97706; background:rgba(217,119,6,0.1); padding:1px 6px; border-radius:4px; font-weight:600;">Editable Scratchpad (Click to Edit)</span>
-          </div>
-          <div style="display:flex; gap:6px;">
-            <button class="copy-btn" onclick="resetOutreachMessage()" style="background:transparent; border:1px solid var(--border-medium); color:var(--text-secondary); font-size:11.5px; padding:4px 8px; border-radius:4px; cursor:pointer; font-weight:500;">
-              🔄 Reset to Original
-            </button>
-            <button class="copy-btn" id="mainCopyBtn" onclick="copyEditableMessage()" style="background:#0F766E; color:#fff; border:none; font-size:11.5px; padding:4px 10px; border-radius:4px; cursor:pointer; font-weight:600; display:flex; align-items:center; gap:4px;">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-              </svg>
-              <span id="copyBtnText">Copy Outreach</span>
-            </button>
-          </div>
-        </div>
-        
-        <div id="outreachMessageText" 
-             contenteditable="true" 
-             data-original="--- [EMAIL DRAFT (Mixed / Bilingual)] ---&#10;مرحباً فريق أثاث جدة New Concept for furniture،&#10;&#10;لفت انتباهنا تميزكم في قطاع (Saudi Startups &amp; D2C Brands) عبر حسابكم (@nconcept_furniture) في السوق السعودي. لاحظنا فرصة كبيرة لمضاعفة المبيعات عبر تطوير مقاطع ريلز وتيك توك احترافية تبرز تفاصيل منتجاتكم وترفع معدل التحويل عبر (Zid (زد)).&#10;&#10;جهزنا لكم تقييماً إبداعياً خاصاً ببراند أثاث جدة New Concept for furniture مع 3 أفكار فيديو جاهزة للتنفيذ: [Dashboard Link]&#10;&#10;يسعدنا التواصل معكم لمشاركة المقترحات.&#10;&#10;أطيب التحيات،&#10;&#10;--- [WHATSAPP DRAFT (Mixed / Bilingual)] ---&#10;مرحباً فريق أثاث جدة New Concept for furniture 👋 أعجبنا جداً حسابكم (@nconcept_furniture) ومنتجاتكم في (Saudi Startups &amp; D2C Brands). لاحظنا فرصة ممتازة لزيادة الطلبات عبر مقاطع ريلز وتيك توك تبرز جودة القطع وتفاصيلها للعملاء في السعودية. جهزنا لكم تقريراً إبداعياً مخصصاً لبراند أثاث جدة New Concept for furniture مع 3 أفكار فيديو: [Dashboard Link] يسعدنا الحديث معكم!"
-             style="min-height:160px; font-size:13.5px; line-height:1.65; color:var(--text-primary); font-family:inherit; white-space:pre-wrap; outline:none; padding:10px; border-radius:6px; border:1px dashed var(--border-medium); transition:border-color 0.2s;"
-             onfocus="this.style.borderColor='#0F766E'; this.style.background='rgba(15,118,110,0.02)';"
-             onblur="this.style.borderColor='var(--border-medium)'; this.style.background='transparent';">--- [EMAIL DRAFT (Mixed / Bilingual)] ---
-مرحباً فريق أثاث جدة New Concept for furniture،
-
-لفت انتباهنا تميزكم في قطاع (Saudi Startups &amp; D2C Brands) عبر حسابكم (@nconcept_furniture) في السوق السعودي. لاحظنا فرصة كبيرة لمضاعفة المبيعات عبر تطوير مقاطع ريلز وتيك توك احترافية تبرز تفاصيل منتجاتكم وترفع معدل التحويل عبر (Zid (زد)).
-
-جهزنا لكم تقييماً إبداعياً خاصاً ببراند أثاث جدة New Concept for furniture مع 3 أفكار فيديو جاهزة للتنفيذ: [Dashboard Link]
-
-يسعدنا التواصل معكم لمشاركة المقترحات.
-
-أطيب التحيات،
-
---- [WHATSAPP DRAFT (Mixed / Bilingual)] ---
-مرحباً فريق أثاث جدة New Concept for furniture 👋 أعجبنا جداً حسابكم (@nconcept_furniture) ومنتجاتكم في (Saudi Startups &amp; D2C Brands). لاحظنا فرصة ممتازة لزيادة الطلبات عبر مقاطع ريلز وتيك توك تبرز جودة القطع وتفاصيلها للعملاء في السعودية. جهزنا لكم تقريراً إبداعياً مخصصاً لبراند أثاث جدة New Concept for furniture مع 3 أفكار فيديو: [Dashboard Link] يسعدنا الحديث معكم!</div>
-
-        <div style="font-size:11px; color:var(--text-secondary); margin-top:8px; display:flex; align-items:center; gap:4px;">
-          <span>ℹ️ Note: Edits made in this scratchpad are temporary and not saved on page refresh.</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 9. Marketing Jobs Available -->
-    <div class="card">
-      <div class="section-header">
-        <span class="section-title">Creative Strategy &amp; Short-Form Video Hooks // Saudi Startups &amp; D2C Brands Short-Form Video &amp; Conversion Creative Retainer</span>
-      </div>
-      <div class="jobs-list">
-
-        <div class="job-item" style="border-left: 3px solid #0F766E; padding-left: 10px;">
-          <span class="job-role" style="font-weight: 500;">🎬 <strong>Concept 1:</strong> Behind the scenes with أثاث جدة New Concept for furniture: Why Saudi customers are switching to our signature line.</span>
-          <span class="job-location" style="background: rgba(15, 118, 110, 0.12); color: #0F766E;">TikTok / Reel Hook</span>
-        </div>
-
-        <div class="job-item" style="border-left: 3px solid #0F766E; padding-left: 10px;">
-          <span class="job-role" style="font-weight: 500;">🎬 <strong>Concept 2:</strong> POV: Unboxing أثاث جدة New Concept for furniture in Riyadh — first impressions and quality test.</span>
-          <span class="job-location" style="background: rgba(15, 118, 110, 0.12); color: #0F766E;">TikTok / Reel Hook</span>
-        </div>
-
-        <div class="job-item" style="border-left: 3px solid #0F766E; padding-left: 10px;">
-          <span class="job-role" style="font-weight: 500;">🎬 <strong>Concept 3:</strong> 3 things that set أثاث جدة New Concept for furniture apart in the Saudi Saudi Startups &amp; D2C Brands market.</span>
-          <span class="job-location" style="background: rgba(15, 118, 110, 0.12); color: #0F766E;">TikTok / Reel Hook</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 10. Target Decision Makers -->
-    <div class="card">
-      <div class="section-header">
-        <span class="section-title">Target Decision Makers (1 Available)</span>
-      </div>
-      <div class="dm-list">
-
-        <div class="dm-card" style="border: 1px dashed var(--border-medium);">
-          <div class="dm-info">
-            <div class="dm-avatar" style="background: rgba(15, 118, 110, 0.10); color: #0F766E;">🔍</div>
-            <div>
-              <div class="dm-name">Find أثاث جدة New Concept for furniture Marketing Decision Makers</div>
-              <div class="dm-title">Live LinkedIn Sales Navigator & People Search Query</div>
-            </div>
-          </div>
-          <a href="https://www.linkedin.com/search/results/people/?keywords=%D8%A3%D8%AB%D8%A7%D8%AB%20%D8%AC%D8%AF%D8%A9%20New%20Concept%20for%20furniture%20Head%20of%20Marketing%20OR%20VP%20Marketing%20OR%20Founder" target="_blank" class="dm-action-btn" style="background: #0F766E; color: #FFFFFF; border-color: #0F766E;">
-            <span>Search Decision Makers on LinkedIn ↗</span>
-          </a>
-        </div>
-      </div>
-    </div>
-
   </div>
 
-  <!-- Chart.js & Clipboard Script -->
   <script>
-    document.addEventListener("DOMContentLoaded", function() {
-      const ctx = document.getElementById('postingFrequencyChart').getContext('2d');
-      
-      new Chart(ctx, {
-        type: 'bar',
-        data: {
-          labels: ["Instagram", "TikTok", "Snapchat", "X (Twitter)", "LinkedIn", "YouTube"],
-          datasets: [{
-            label: 'Estimated Posts / Week',
-            data: [3.5, 2.0, 0.0, 0.0, 1.5, 0.0],
-            backgroundColor: ["#A85A94", "#0F766E", "#EDE3D3", "#EDE3D3", "#3B5F8A", "#EDE3D3"],
-            borderColor: [
-              'rgba(59, 95, 138, 0.3)',
-              'rgba(92, 86, 72, 0.3)',
-              'rgba(184, 72, 63, 0.3)',
-              'rgba(168, 90, 148, 0.3)',
-              'rgba(60, 50, 35, 0.12)',
-              'rgba(60, 50, 35, 0.12)'
-            ],
-            borderWidth: 1,
-            borderRadius: 4,
-            borderSkipped: false,
-            barThickness: 26
-          }]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          plugins: {
-            legend: { display: false },
-            tooltip: {
-              backgroundColor: '#2A2420',
-              titleColor: '#FBF7F0',
-              bodyColor: '#EDE3D3',
-              borderColor: 'rgba(60, 50, 35, 0.15)',
-              borderWidth: 1,
-              padding: 10,
-              displayColors: false,
-              callbacks: {
-                label: function(context) {
-                  return context.parsed.y + ' posts / week';
-                }
-              }
-            }
-          },
-          scales: {
-            x: {
-              grid: { display: false },
-              ticks: {
-                color: '#6B5F52',
-                font: { family: "'Inter', sans-serif", size: 11, weight: '500' }
-              }
-            },
-            y: {
-              beginAtZero: true,
-              max: 5,
-              grid: {
-                color: 'rgba(60, 50, 35, 0.08)',
-                drawBorder: false
-              },
-              ticks: {
-                color: '#9C9082',
-                font: { family: "'JetBrains Mono', monospace", size: 10 },
-                stepSize: 1
-              }
-            }
-          }
+    function copySpecificText(elemId, btnEl) {
+      const el = document.getElementById(elemId);
+      if (!el) return;
+      navigator.clipboard.writeText(el.innerText.trim()).then(() => {
+        if (btnEl) {
+          const orig = btnEl.innerText;
+          btnEl.innerText = "Copied ✓";
+          setTimeout(() => { btnEl.innerText = orig; }, 1600);
         }
-      });
-    });
-
-    function copyEditableMessage() {
-      const text = document.getElementById('outreachMessageText').innerText;
-      navigator.clipboard.writeText(text).then(() => {
-        const btnText = document.getElementById('copyBtnText');
-        const orig = btnText.innerText;
-        btnText.innerText = '✓ Copied!';
-        setTimeout(() => { btnText.innerText = orig; }, 2000);
-      }).catch(err => {
-        console.error('Failed to copy text: ', err);
-      });
-    }
-
-    function resetOutreachMessage() {
-      const el = document.getElementById('outreachMessageText');
-      const original = el.getAttribute('data-original');
-      if (original) {
-        el.innerText = original;
-        const btnText = document.getElementById('copyBtnText');
-        btnText.innerText = 'Reset Done';
-        setTimeout(() => { btnText.innerText = 'Copy Outreach'; }, 1500);
-      }
-    }
-
-    function copySpecificText(elementId) {
-      const text = document.getElementById(elementId).innerText;
-      navigator.clipboard.writeText(text).then(() => {
-        alert('Rewrite copied to clipboard!');
-      }).catch(err => {
-        console.error('Failed to copy text: ', err);
       });
     }
   </script>
-
 </body>
 </html>
