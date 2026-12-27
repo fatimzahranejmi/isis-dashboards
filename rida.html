@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dabi &amp; Co. · Internal Sales Brief — Rida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-app: #F8F6F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F2EFE9;
+      --text-primary: #18181B;
+      --text-secondary: #52525B;
+      --text-tertiary: #71717A;
+      --border-subtle: #E6E1D6;
+      --border-medium: #D6CFC2;
+      --brand-teal: #0F766E;
+      --brand-teal-bg: rgba(15, 118, 110, 0.09);
+      --brand-amber: #B45309;
+      --brand-amber-bg: rgba(180, 83, 9, 0.10);
+      --brand-rose: #BE123C;
+      --brand-rose-bg: rgba(190, 18, 60, 0.09);
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --card-shadow: 0 2px 8px rgba(24, 24, 27, 0.04);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-app);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      padding: 28px 18px 56px;
+    }
+
+    .container { max-width: 1080px; margin: 0 auto; }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--text-primary);
+    }
+    .top-brand {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+    .top-meta {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .brand-title {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+    .brand-handle {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--brand-teal);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .brand-summary {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      max-width: 720px;
+    }
+
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border-medium);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      transition: all 0.15s ease;
+    }
+    .link-pill:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+      background: #fff;
+    }
+    .link-pill-primary {
+      background: var(--brand-teal);
+      color: #fff;
+      border-color: var(--brand-teal);
+    }
+    .link-pill-primary:hover {
+      background: #115E59;
+      color: #fff;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .kpi-box {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 13px 15px;
+    }
+    .kpi-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-tertiary);
+    }
+    .kpi-value {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .kpi-industry-main {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 6px;
+      line-height: 1.35;
+    }
+    .kpi-sub {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .badge-green { background: var(--brand-teal-bg); color: var(--brand-teal); }
+    .badge-amber { background: var(--brand-amber-bg); color: var(--brand-amber); }
+    .badge-rose  { background: var(--brand-rose-bg); color: var(--brand-rose); }
+    .badge-neutral { background: #E4E4E7; color: #3F3F46; }
+
+    .section-header {
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .section-title {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+    .section-subtitle {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .score-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.8px;
+    }
+    .score-table th {
+      text-align: left;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border-medium);
+    }
+    .score-table td {
+      padding: 10px 10px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+    .score-table tr:last-child td { border-bottom: none; }
+    .pts-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 860px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    .verdict-banner {
+      padding: 12px 14px;
+      border-radius: 8px;
+      border-left: 4px solid var(--brand-teal);
+      background: var(--bg-app);
+      margin-bottom: 12px;
+    }
+    .verdict-title {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+    }
+    .verdict-text {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-top: 3px;
+      line-height: 1.45;
+    }
+
+    .identity-guard {
+      font-size: 11.5px;
+      color: var(--brand-teal);
+      background: var(--brand-teal-bg);
+      border: 1px solid rgba(15, 118, 110, 0.22);
+      border-radius: 6px;
+      padding: 7px 10px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .radar-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 560px) {
+      .radar-grid { grid-template-columns: 1fr; }
+    }
+    .radar-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .radar-card-active {
+      border-color: rgba(15, 118, 110, 0.38);
+      background: rgba(204, 251, 241, 0.22);
+    }
+    .radar-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .radar-platform {
+      font-size: 12.2px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+    .radar-detail {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+      font-family: var(--font-mono);
+      word-break: break-word;
+    }
+    .radar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+    .radar-btn {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11.2px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 5px;
+      text-decoration: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-medium);
+      color: var(--text-primary);
+      transition: all 0.14s ease;
+    }
+    .radar-btn:hover {
+      border-color: var(--brand-teal);
+      color: var(--brand-teal);
+    }
+    .radar-btn-primary {
+      background: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+    .radar-btn-primary:hover {
+      background: #115E59;
+      color: #FFFFFF;
+    }
+
+    .gads-box {
+      background: var(--bg-app);
+      border: 1px solid rgba(15, 118, 110, 0.35);
+      border-radius: 8px;
+      padding: 11px 12px;
+      margin-bottom: 14px;
+    }
+    .gads-header {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--brand-teal);
+      margin-bottom: 4px;
+    }
+    .gads-meta {
+      font-size: 11.3px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .gads-creative-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    @media (max-width: 560px) {
+      .gads-creative-list { grid-template-columns: 1fr; }
+    }
+    .gads-creative-card {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      text-decoration: none;
+      transition: border-color 0.14s ease;
+    }
+    .gads-creative-card:hover {
+      border-color: var(--brand-teal);
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0 14px;
+    }
+    .tech-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-medium);
+      color: var(--text-primary);
+    }
+
+    .clean-list {
+      list-style: none;
+      margin-top: 8px;
+    }
+    .clean-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 12.8px;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+    .clean-list li::before {
+      content: "•";
+      position: absolute;
+      left: 2px;
+      color: var(--brand-teal);
+      font-weight: 800;
+    }
+
+    .mini-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .mini-stat {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 7px;
+      padding: 9px 10px;
+    }
+    .mini-stat-lbl {
+      font-size: 10px;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--text-tertiary);
+    }
+    .mini-stat-val {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2px;
+    }
+
+    .seo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .seo-item {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12px;
+    }
+    .seo-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .concept-card {
+      background: var(--bg-app);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--brand-teal);
+      border-radius: 7px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+
+    .opener-box {
+      background: var(--bg-app);
+      border: 1px solid var(--border-medium);
+      border-radius: 8px;
+      padding: 14px;
+      margin-top: 12px;
+    }
+    .opener-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .opener-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+    }
+    .copy-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--brand-teal);
+      color: var(--brand-teal);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .copy-btn:hover {
+      background: var(--brand-teal);
+      color: #fff;
+    }
+    .opener-text {
+      font-size: 13px;
+      color: var(--text-primary);
+      white-space: pre-line;
+      line-height: 1.55;
+    }
+    .status-pill {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Editorial Bar -->
+    <div class="top-bar">
+      <div class="top-brand">DABI &amp; CO. &nbsp;·&nbsp; INTERNAL, FOR THE SALES TEAM</div>
+      <div class="top-meta">Prepared Dec 27, 2026 &nbsp;·&nbsp; Pre-Call Qualification Brief</div>
+    </div>
+
+    <!-- Hero Snapshot -->
+    <div class="card">
+      <div>
+        <div class="brand-title">Rida</div>
+        <div class="brand-handle">@ridasboutique.sa · 993 IG Followers</div>
+        <p class="brand-summary">Rida operates out of Iskan Building 6 in Dammam, offering daily wear, unstitched collections, ready-to-wear pieces like Adan&#x27;s Libas, stone bags, shoes, gents wear, and customised stitching. They fulfill orders both in-store and via shipping all over Saudi Arabia.</p>
+        <div class="quick-links">
+          <a href="https://www.instagram.com/ridasboutique.sa/" target="_blank" class="link-pill link-pill-primary">Instagram ↗</a>
+        </div>
+      </div>
+
+      <!-- 4 Key Decision Indicators -->
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <div class="kpi-label">Pre-Call Score (Verifiable)</div>
+          <div class="kpi-value">
+            <span>8 / 8</span>
+            <span class="badge badge-green">Tier 1</span>
+          </div>
+          <div class="kpi-sub">Scaled from 4 verifiable must-haves</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Industry Fit &amp; Vertical</div>
+          <div class="kpi-value">
+            <span class="badge badge-green">Best Fit · Pursue Actively</span>
+          </div>
+          <div class="kpi-industry-main">Industry: Women&#x27;s Ethnic Wear &amp; Tailoring</div>
+          <div class="kpi-sub">Group: Fashion, Accessories &amp; Design-Led</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Estimated Budget Capacity</div>
+          <div class="kpi-value">
+            <span class="badge badge-amber">Moderate Signals (3/9 pts)</span>
+          </div>
+          <div class="kpi-sub">See 6-signal breakdown in Section 2B</div>
+        </div>
+
+        <div class="kpi-box">
+          <div class="kpi-label">Recommended Pitch Track</div>
+          <div class="kpi-value" style="font-size: 14.5px; line-height: 1.3;">
+            Campaigns &amp; Paid Ads
+          </div>
+          <div class="kpi-sub">Path to Buy / Book: Instagram DM / WhatsApp</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: Factual 8-Point Pre-Call Scorecard -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">1. Pre-Call Qualification Scorecard (8 / 8)</div>
+        <div class="section-subtitle">Scored 0, 1, or 2 across the 4 publicly verifiable Dabi &amp; Co. must-haves (call-only items excluded from denominator).</div>
+      </div>
+      <table class="score-table">
+        <thead>
+          <tr>
+            <th style="width: 30%;">Criterion</th>
+            <th style="width: 14%;">Score</th>
+            <th>Observed Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Saudi-based, Saudi customers</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Verified operating in Saudi Arabia &amp; serving Saudi customers.</td></tr>
+<tr><td><strong>Business ready to sell</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Actively operating &amp; selling (last posted 4d ago).</td></tr>
+<tr><td><strong>Clear way to buy / book</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Direct WhatsApp / link-in-bio ordering path available.</td></tr>
+<tr><td><strong>Brand basics &amp; visuals ready</strong></td><td><span class="pts-pill badge-green">2 / 2</span></td><td style="color: var(--text-secondary);">Branded identity, clear bio, and usable product/service visuals on grid.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Section 2A & 2B: Published Ads Check + 6-Signal Budget Estimation Breakdown -->
+    <div class="two-col">
+      <!-- Left: Published Ads, Pixels & Identity-Locked Ad Library -->
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title">2A. Published Ads, Channel Pixel Radar &amp; Ad Libraries</div>
+          <div class="section-subtitle">Auto-verified Google/YouTube creatives, installed ad pixels (Meta/Snap/TikTok), and identity-locked 1-click Ad Library buttons.</div>
+        </div>
+
+        <div class="verdict-banner" style="border-left-color: #B45309;">
+          <div class="verdict-title">Published Ads &amp; Tracking Check</div>
+          <div class="verdict-text">0 published Meta Ads found for &#x27;@ridasboutique.sa&#x27; and no standalone website domain to host ad pixels — relying on organic IG/Maps reach.</div>
+        </div>
+
+        <div class="identity-guard">🔒 Locked to exact handle &#x27;@ridasboutique.sa&#x27; (no custom domain — verify handle match on click)</div>
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">4-Platform Ad &amp; Pixel Radar (1-Click Live Inspection)</div>
+        <div class="radar-grid">
+          <div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Meta (Instagram &amp; FB)</span>      <span class="badge badge-neutral">0 Active Ads</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Auto-checked &#x27;@ridasboutique.sa&#x27;: 0 ads</div>  </div>  <div class="radar-actions"><a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=SA&amp;q=%22ridasboutique.sa%22&amp;search_type=keyword_exact_phrase" target="_blank" class="radar-btn">Search &quot;ridasboutique.sa&quot; ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Snapchat Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No standalone site to scan</div>  </div>  <div class="radar-actions"><a href="https://adsgallery.snap.com/?q=ridasboutique.sa" target="_blank" class="radar-btn">Snap Ads Gallery ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">TikTok Ads</span>      <span class="badge badge-neutral">Manual 1-Click</span>    </div>    <div class="radar-detail" style="margin-top:5px;">No standalone site to scan</div>  </div>  <div class="radar-actions"><a href="https://library.tiktok.com/ads?region=ALL&amp;adv_name=ridasboutique.sa" target="_blank" class="radar-btn">TikTok Ad Library ↗</a></div></div>
+<div class="radar-card">  <div>    <div class="radar-top">      <span class="radar-platform">Google &amp; YouTube Ads</span>      <span class="badge badge-neutral">N/A (No Domain)</span>    </div>    <div class="radar-detail" style="margin-top:5px;">Requires custom website domain</div>  </div>  <div class="radar-actions"><a href="https://adstransparency.google.com/?region=SA" target="_blank" class="radar-btn">Google Transparency ↗</a></div></div>
+        </div>
+
+        
+        
+
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Pixels, Payments &amp; Booking Stack</div>
+        <div class="tag-list" style="margin-bottom: 2px;">
+          <span class="tech-tag" style="color:var(--text-tertiary);">No standalone website pixels / gateways</span>
+        </div>
+      </div>
+
+      <!-- Right: Transparent 6-Factor Budget Estimation Breakdown -->
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title">2B. How Budget Signals Were Estimated (3 / 9 pts)</div>
+          <div class="section-subtitle">Point-by-point breakdown across 6 Saudi commercial money signals (estimation only — never drops leads).</div>
+        </div>
+
+        <table class="score-table">
+          <thead>
+            <tr>
+              <th style="width: 36%;">Signal</th>
+              <th style="width: 14%;">Pts</th>
+              <th>Why / Evidence</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Saudi Payment &amp; BNPL Gateways</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">No Tabby / Tamara / Mada checkout detected publicly (common for salons/studios or WhatsApp sellers).</td></tr>
+<tr><td><strong>Physical Studio / Salon / Showroom</strong></td><td><span class="pts-pill badge-green">+2</span></td><td style="color: var(--text-secondary);">Operates a physical commercial space in Saudi Arabia (already covers monthly rent &amp; staff payroll).</td></tr>
+<tr><td><strong>Prior Paid Ads / Pixel Setup</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">No published Meta/Google Ads or website ad pixels detected yet.</td></tr>
+<tr><td><strong>Paid Storefront / Booking Tech</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">Uses free social/WhatsApp/Linktree bio links only.</td></tr>
+<tr><td><strong>Package / Item Margin</strong></td><td><span class="pts-pill badge-green">+1</span></td><td style="color: var(--text-secondary);">Fine Jewellery, Gold, Silver &amp; Accessories carries healthy ticket sizes where a handful of orders cover fee + ad spend.</td></tr>
+<tr><td><strong>Audience &amp; Demand Scale</strong></td><td><span class="pts-pill badge-neutral">0</span></td><td style="color: var(--text-secondary);">993 followers (early/growing audience stage).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Section 3: Posting Gaps & Buying Signals -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">3. Posting Cadence, Gaps &amp; Buying Signals</div>
+        <div class="section-subtitle">Evaluates whether the founder cares about visual marketing quality vs. struggles with posting gaps.</div>
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Last Post</div>
+          <div class="mini-stat-val">4d ago</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Avg / Max Gap Between Posts</div>
+          <div class="mini-stat-val">1.4d avg / 5d max</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-lbl">Marketing Care Level</div>
+          <div class="mini-stat-val" style="font-family: var(--font-sans); font-size: 12.5px;">High</div>
+        </div>
+      </div>
+
+      <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary);">Detected Buying Signals (Dabi &amp; Co. Section 5)</div>
+      <ul class="clean-list">
+        <li>Relying on Organic Reach Alone: 0 published Google Ads &amp; 0 site pixels — ready for a structured 1,000–2,000 SAR/mo paid ads test.</li><li>Upcoming Saudi Occasion Hook: Ideal timing to plan Founding Day (Feb 22) &amp; Ramadan/Eid campaign creatives and paid ad testing.</li>
+      </ul>
+    </div>
+
+    <!-- Conditional Section: Website & Storefront SEO Audit (Rendered ONLY when a standalone website is available!) -->
+    
+
+    <!-- Section 4: Sales Pitch Angle, Campaign Ideas & Outreach Openers -->
+    <div class="card">
+      <div class="section-header">
+        <div class="section-title">4. Sales Pitch Angle &amp; Copy-Ready Openers</div>
+        <div class="section-subtitle">The Campaigns &amp; Paid Ads track is ideal for driving high-intent WhatsApp inquiries and foot traffic from local Dammam shoppers and nationwide buyers. With zero active Meta ads currently running, targeted paid campaigns can rapidly scale their reach for new ethnic wear drops and festive seasons.</div>
+      </div>
+
+      <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px;">2 Tailored Ideas to Mention on Outreach / Call</div>
+      <div class="concept-card"><strong>Idea 1:</strong> New Collection Drop: Video-led Meta ad showcasing close-ups of premium crepe silk and embroidered details from Adan&#x27;s Libas, driving direct WhatsApp orders across Saudi Arabia.</div><div class="concept-card"><strong>Idea 2:</strong> Local Dammam Foot Traffic: Hyper-local Instagram and Facebook ads targeting women in Dammam and Khobar with a special tailoring or ready-to-wear discount to drive in-store visits to Iskan Building 6.</div>
+
+      <div class="two-col" style="margin-top: 8px;">
+        <div class="opener-box">
+          <div class="opener-top">
+            <span class="opener-label">Instagram DM Opener</span>
+            <button class="copy-btn" onclick="copySpecificText('igDmOpener', this)">Copy IG DM</button>
+          </div>
+          <div id="igDmOpener" class="opener-text">Hey Rida! Love the new Adan&#x27;s Libas crepe silk collection you dropped on the page. Quick question — have you ever tested running targeted Meta ads to drive direct WhatsApp orders across KSA for your unstitched and ready-to-wear lines?</div>
+        </div>
+
+        <div class="opener-box">
+          <div class="opener-top">
+            <span class="opener-label">WhatsApp Opener</span>
+            <button class="copy-btn" onclick="copySpecificText('waOpener', this)">Copy WhatsApp</button>
+          </div>
+          <div id="waOpener" class="opener-text">Hi Rida! Saw your gorgeous ethnic wear collections and stone bags operating out of Dammam. We help boutique fashion brands across Saudi scale up their WhatsApp orders and store foot traffic using targeted paid campaigns. Would love to share a quick idea if you&#x27;re open to it!</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 5: Embedded Recent Grid Preview ($0.00 Profile Posts) -->
+    
+    <!-- 7.5 Post-Level Content Teardown & Optimization (AI Audit) -->
+    <div class="card" id="postLevelAnalysisCard" style="margin-bottom:20px;">
+      <div class="section-header" style="display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <span class="section-title">Recent Grid Preview & Creative Notes</span>
+          <p style="font-size:12px; color:var(--text-secondary); margin-top:2px;">Embedded profile grid preview ($0.00 cost) so sales reps can inspect visual quality, hooks, and content style before reaching out.</p>
+        </div>
+        <span class="status-pill status-active" style="font-size:10.5px; background:rgba(15,118,110,0.12); color:#0F766E;">6 Posts Audited</span>
+      </div>
+      <div style="margin-top:16px;">
+        
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Video</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DhSDdb2Arqi/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://scontent-phx1-1.cdninstagram.com/v/t15.5256-10/977976979_1966589131386080_6944394250535051461_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1ODMyMTQzMTExNTc3NDYyNjEyMDMyOTE0NTkzMjMzNTU%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&amp;_nc_ohc=GdM1pro2YZ8Q7kNvwG6rd6n&amp;_nc_oc=AdpDHZkdn4HACTyoWO9on0C_bP4sdiMuEZ9QHcEtpQENtvgEQhdA3uZKyFn-qvJQG500sIdZlzg8CjsLPxiv-w5Z&amp;_nc_zt=23&amp;_nc_ht=scontent-phx1-1.cdninstagram.com&amp;_nc_gid=Cf9H32aXdS8EMV1BgPKL-Q&amp;_nc_ss=70b8c&amp;_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&amp;oh=00_AQXcK3RBo-pqJ9HSAM5w-mAUibeQ-Yatk9CMoBr8snRs4w&amp;oe=6B3179CF" 
+               alt="INSTAGRAM Video Post: 🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸 ✨ ADAN’S LIBAS – ETHNIC CHINTZ VOL. 02 ✨ 💎 ..." 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸<br><br>✨ ADAN’S LIBAS – ETHNIC CHINTZ VOL. 02 ✨<br><br>💎 Premium Ready-to-Wear Crepe Silk Collection<br><br>👗 Printed &amp; Embroidered Shirt &amp; Trouser<br>📏 Sizes: Small | Medium | Large | XL<br>📦 Available in Store &amp; On Order Booking<br><br>✨ Elegant Designs | Premium Fabric | Luxury Wear<br><br>📍 Shop Address: ISKAN Building 6, Dammam, Saudi Arabia<br><br>📸 Instagram: https://www.instagram.com/ridasboutique.sa<br>🎵 TikTok: https://www.tiktok.com/@ridasboutique.sa<br>📘 Facebook: Zainab Rayyan Collection<br><br>📲 WhatsApp Orders &amp; Booking:<br>0535741766<br><br>🕒 SHOP TIMINGS:<br>Sun–Wed: 10 AM–11 PM<br>Thu &amp; Sat: 11 AM–12 Midnight<br>Friday: 4 PM–12 Midnight<br><br>🛍️ DM OR WHATSAPP TO ORDER!<br><br>#RidasBoutique #AdansLibas #EthnicCollection #LuxuryPret #CrepeSilk
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          The caption opens with a descriptive announcement rather than a scroll-stopping hook, missing an opportunity to drive saves and comment velocity <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_1', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_1" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+✨ Crafted to stand out in every detail — discover the signature experience by Rida.
+
+🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸
+
+✨ ADAN’S LIBAS – ETHNIC CHINTZ VOL. 02 ✨
+
+💎 Premium Ready-to-Wear Crepe Silk Collection
+
+👗 Printed &amp; Embroidered Shirt &amp; Trouser
+📏 Sizes: Small | Medium | Large | XL
+📦 Available in Store 
+
+🔗 Tap the link in bio or DM us to reserve yours today.
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Feature-first opening line</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Value-driven hook + direct DM/Bio CTA</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Increases dwell time, saves, and direct conversion inquiries <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Video</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DhR-99QgfmI/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://scontent-phx1-1.cdninstagram.com/v/t15.5256-10/981022457_1772465267788183_6508649327557915609_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1ODMwMTY3NTc4NDUwMTY0MDE3MjIzMjAxMDYyNzI2NzU%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&amp;_nc_ohc=_gl91HEz6zcQ7kNvwEbzl4W&amp;_nc_oc=AdrjgUgXc4TkgY_xKTczKUu46ALIApTkWqA_4_FNbfAGrcdRFh5EeOIcIR9xT2ftxbIW7uRvaFB5LujWBOo4iU1U&amp;_nc_zt=23&amp;_nc_ht=scontent-phx1-1.cdninstagram.com&amp;_nc_gid=Cf9H32aXdS8EMV1BgPKL-Q&amp;_nc_ss=70b8c&amp;_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&amp;oh=00_AQXa83XVg4rVnTFMxZ9iZJCxQEn-BiMYBIRy4Vt8hyrcLQ&amp;oe=6B31833F" 
+               alt="INSTAGRAM Video Post: 🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸 🎉 YEAR-END SALE | 24–31 DECEMBER 🎉 🔥 FLAT 3..." 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸<br><br>🎉 YEAR-END SALE | 24–31 DECEMBER 🎉<br>🔥 FLAT 30% OFF ON EVERYTHING! 🔥<br>🛍️ All Brands • All Collections • Ladies &amp; Gents Wear • Unstitched • Ready-to-Wear • Accessories<br><br>✨ 100% ORIGINAL BRANDED COLLECTIONS – NO REPLICAS!<br><br>📍 SHOP ADDRESS: ISKAN Building 6, Dammam, Saudi Arabia<br><br>📸 Instagram: https://www.instagram.com/ridasboutique.sa<br>🎵 TikTok: https://www.tiktok.com/@ridasboutique.sa<br>📘 Facebook: Zainab Rayyan Collection<br><br>🕒 SHOP TIMINGS:<br>Sun–Wed: 10 AM–11 PM<br>Thu &amp; Sat: 11 AM–12 Midnight<br>Friday: 4 PM–12 Midnight<br><br>⏳ ONLY ONE WEEK – HURRY UP!<br><br>#RidasBoutique #YearEndSale #Flat30Off #DammamShopping #OriginalBrands FashionSale PakistaniFashion Dammam
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          The caption opens with a descriptive announcement rather than a scroll-stopping hook, missing an opportunity to drive saves and comment velocity <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_2', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_2" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+✨ Crafted to stand out in every detail — discover the signature experience by Rida.
+
+🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸
+
+🎉 YEAR-END SALE | 24–31 DECEMBER 🎉
+🔥 FLAT 30% OFF ON EVERYTHING! 🔥
+🛍️ All Brands • All Collections • Ladies &amp; Gents Wear • Unstitched • Ready-to-Wear • Accessories
+
+✨ 100% ORIGINAL BRANDE
+
+🔗 Tap the link in bio or DM us to reserve yours today.
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Feature-first opening line</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Value-driven hook + direct DM/Bio CTA</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Increases dwell time, saves, and direct conversion inquiries <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Video</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DhR-L9wAvoV/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://scontent-phx1-1.cdninstagram.com/v/t15.5256-10/981078536_2100473047279206_551338159374307411_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1ODI5ODI0MDMzOTIxMjgyMTExNzcxOTQ5MjgyOTA2MDM%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&amp;_nc_ohc=9A9nnE8bq5AQ7kNvwE-sHXA&amp;_nc_oc=Adp3tfkSaFYzOevSIWD527x99w9n85QdRFeGPvPX36q0yLa77tSz9FQnA9Wt_qiS8tsI8hIvOiRKIepjh4ldSIvP&amp;_nc_zt=23&amp;_nc_ht=scontent-phx1-1.cdninstagram.com&amp;_nc_gid=Cf9H32aXdS8EMV1BgPKL-Q&amp;_nc_ss=70b8c&amp;_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&amp;oh=00_AQXTeB_Xgih-I--JrBMfscenzOanG_geLXFLWq_lw-Xnlw&amp;oe=6B318934" 
+               alt="INSTAGRAM Video Post: 🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸 🎉 YEAR-END SALE | 24–31 DECEMBER 🎉 🔥 FLAT 3..." 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸<br><br>🎉 YEAR-END SALE | 24–31 DECEMBER 🎉<br>🔥 FLAT 30% OFF ON EVERYTHING! 🔥<br>🛍️ All Brands • All Collections • Ladies &amp; Gents Wear • Unstitched • Ready-to-Wear • Accessories<br><br>✨ 100% ORIGINAL BRANDED COLLECTIONS – NO REPLICAS!<br><br>📍 SHOP ADDRESS: ISKAN Building 6, Dammam, Saudi Arabia<br><br>📸 Instagram: https://www.instagram.com/ridasboutique.sa<br>🎵 TikTok: https://www.tiktok.com/@ridasboutique.sa<br>📘 Facebook: Zainab Rayyan Collection<br><br>🕒 SHOP TIMINGS:<br>Sun–Wed: 10 AM–11 PM<br>Thu &amp; Sat: 11 AM–12 Midnight<br>Friday: 4 PM–12 Midnight<br><br>⏳ ONLY ONE WEEK – HURRY UP!<br><br>#RidasBoutique #YearEndSale #Flat30Off #DammamShopping #OriginalBrands FashionSale PakistaniFashion Dammam
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          The caption opens with a descriptive announcement rather than a scroll-stopping hook, missing an opportunity to drive saves and comment velocity <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_3', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_3" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+✨ Crafted to stand out in every detail — discover the signature experience by Rida.
+
+🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸
+
+🎉 YEAR-END SALE | 24–31 DECEMBER 🎉
+🔥 FLAT 30% OFF ON EVERYTHING! 🔥
+🛍️ All Brands • All Collections • Ladies &amp; Gents Wear • Unstitched • Ready-to-Wear • Accessories
+
+✨ 100% ORIGINAL BRANDE
+
+🔗 Tap the link in bio or DM us to reserve yours today.
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Feature-first opening line</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Value-driven hook + direct DM/Bio CTA</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Increases dwell time, saves, and direct conversion inquiries <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Video</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DhOCD5wglo3/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://scontent-phx1-1.cdninstagram.com/v/t15.5256-10/978246198_1161607193440901_2843194350038661117_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NzE4OTM3ODU3NTk4MTExMTExOTQ0MjgyNjAxMTgxNjE%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&amp;_nc_ohc=Td2gocRlErAQ7kNvwFyLXJS&amp;_nc_oc=AdplN04fBb12LcfsmzAherpo8ozx-jiZnC2otCVT56Kpm5VibB3GtlIhtMNjnvwhCdD-TxQ2V26DToqyCE8Ci2dD&amp;_nc_zt=23&amp;_nc_ht=scontent-phx1-1.cdninstagram.com&amp;_nc_gid=Cf9H32aXdS8EMV1BgPKL-Q&amp;_nc_ss=70b8c&amp;_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&amp;oh=00_AQVQBbOmSqFRjCQCOxEWE1VSr9KKbQ6u2ZEjLZDXIl8p7Q&amp;oe=6B3185B3" 
+               alt="INSTAGRAM Video Post: 🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸 🎉 NEW YEAR SALE – FLAT 30% OFF! 🎉 🔥 30% OFF..." 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸<br><br>🎉 NEW YEAR SALE – FLAT 30% OFF! 🎉<br><br>🔥 30% OFF ON THE ENTIRE SHOP!<br>Winter | Summer | Fall &amp; All Available Stock<br><br>✨ Flat 30% OFF on EVERYTHING!<br>⏳ ONLY FOR 6 DAYS – LIMITED TIME OFFER!<br><br>📍 ISKAN Building 6, Dammam, Saudi Arabia<br>📌 Google Maps: https://maps.app.goo.gl/Rn2cZHX4DdymCicD7?g_st=iw<br><br>📸 Instagram: https://www.instagram.com/ridasboutique.sa<br>🎵 TikTok: https://www.tiktok.com/@ridasboutique.sa<br><br>🕒 SHOP TIMINGS<br>• Weekdays: 10 AM – 11 PM<br>• Thursday &amp; Saturday: 11 AM – 12 Midnight<br>• Friday: 4 PM – 12 Midnight<br><br>❤️ Follow us for New Arrivals, Latest Collections &amp; Exclusive Offers!<br><br>#RidasBoutique #NewYearSale #Flat30 0ff #DammamShopping
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          The caption opens with a descriptive announcement rather than a scroll-stopping hook, missing an opportunity to drive saves and comment velocity <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_4', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_4" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+✨ Crafted to stand out in every detail — discover the signature experience by Rida.
+
+🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸
+
+🎉 NEW YEAR SALE – FLAT 30% OFF! 🎉
+
+🔥 30% OFF ON THE ENTIRE SHOP!
+Winter | Summer | Fall &amp; All Available Stock
+
+✨ Flat 30% OFF on EVERYTHING!
+⏳ ONLY FOR 6 DAYS – LIMITED TIME OFFER!
+
+📍 ISK
+
+🔗 Tap the link in bio or DM us to reserve yours today.
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Feature-first opening line</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Value-driven hook + direct DM/Bio CTA</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Increases dwell time, saves, and direct conversion inquiries <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Video</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/DhJMmXiAZOO/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://scontent-phx1-1.cdninstagram.com/v/t51.82787-15/954438381_18390584947239944_6964381554320024461_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1NTgyODM1MjU4ODY4MjEyNjE4MzkwNTg0OTQ0MjM5OTQ0.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEzMjAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&amp;_nc_ohc=TWTifJvfgVAQ7kNvwEh6WTI&amp;_nc_oc=Adq8lBAbQsDzx_eK3aH2WHchuOgIeuapyATNxwFJL7zeEG-wVi8Er--GZW6KPr0DdYrUrzwAH5PJKDafailZOhfE&amp;_nc_zt=23&amp;_nc_ht=scontent-phx1-1.cdninstagram.com&amp;_nc_gid=Cf9H32aXdS8EMV1BgPKL-Q&amp;_nc_ss=70b8c&amp;_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&amp;oh=00_AQUMDx5onkLQ_IDaOyVM9fXhxvFsI9pAwcbQZaJingvIPg&amp;oe=6B3171E8" 
+               alt="INSTAGRAM Video Post: 🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸 📍 Shop Location: ISKAN Building 6, Dammam, ..." 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸<br><br>📍 Shop Location: ISKAN Building 6, Dammam, Saudi Arabia<br><br>📌 Google Maps:<br>https://maps.app.goo.gl/Rn2cZHX4DdymCicD7?g_st=iw<br><br>📸 Instagram:<br>https://www.instagram.com/ridasboutique.sa<br><br>🎵 TikTok:<br>https://www.tiktok.com/@ridasboutique.sa <br> <br>Whats app number-0535741766<br><br>🕒 SHOP TIMINGS:<br>• Weekdays: 10:00 AM – 11:00 PM<br>• Thursday &amp; Saturday: 11:00 AM – 12:00 Midnight<br>• Friday: 4:00 PM – 12:00 Midnight<br><br>❤️ Follow us for new arrivals, collections &amp; exclusive offers!
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          The caption opens with a descriptive announcement rather than a scroll-stopping hook, missing an opportunity to drive saves and comment velocity <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_5', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_5" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+✨ Crafted to stand out in every detail — discover the signature experience by Rida.
+
+🌸 RIDA’S BOUTIQUE &amp; STITCHING 🌸
+
+📍 Shop Location: ISKAN Building 6, Dammam, Saudi Arabia
+
+📌 Google Maps:
+https://maps.app.goo.gl/Rn2cZHX4DdymCicD7?g_st=iw
+
+📸 Instagram:
+https://www.instagram.com/ridasboutique.sa
+
+🎵 TikTo
+
+🔗 Tap the link in bio or DM us to reserve yours today.
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Feature-first opening line</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Value-driven hook + direct DM/Bio CTA</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Increases dwell time, saves, and direct conversion inquiries <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:8px; padding:18px; margin-bottom:18px; box-shadow:var(--card-shadow);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#fff; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:4px; letter-spacing:0.02em;">INSTAGRAM</span>
+          <span style="font-size:12px; color:var(--text-secondary); font-weight:500;">Format: <strong>Video</strong></span>
+        </div>
+        <a href="https://www.instagram.com/p/Dg6SeTZotAM/" target="_blank" style="font-size:12px; color:#0F766E; text-decoration:none; font-weight:600; display:flex; align-items:center; gap:4px;">
+          View Live Post ↗
+        </a>
+      </div>
+
+      <div style="display:flex; gap:16px; margin-bottom:16px; align-items:stretch;">
+        
+        <div style="flex-shrink:0; width:140px; height:140px; position:relative; border-radius:6px; overflow:hidden; border:1px solid var(--border-medium); background:var(--bg-app);">
+          <img src="https://scontent-phx1-1.cdninstagram.com/v/t15.5256-10/957033335_4033069166836324_8466384199040715070_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA1MTYzMjA2MjAyNTg3OTU2NDIyNTkxMjI3MzQ2NzE3NzA%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&amp;_nc_ohc=3DUpcFvfTXgQ7kNvwHRpm9x&amp;_nc_oc=Adq4SICtSELcm82yUMf5_TpPEkGB6bgfCtOEx5REYMZYAhBBnyPjnSK40UFhKJ4MaDMs_WGWVTnq_U2DTg5IaEpd&amp;_nc_zt=23&amp;_nc_ht=scontent-phx1-1.cdninstagram.com&amp;_nc_gid=Cf9H32aXdS8EMV1BgPKL-Q&amp;_nc_ss=70b8c&amp;_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&amp;oh=00_AQUsbI_SIsiP6X-hIjAad34MyJdhmvKtuoQjHT_jqRpytg&amp;oe=6B318F8A" 
+               alt="INSTAGRAM Video Post: ✨ RIDA’S BOUTIQUE &amp; STITCHING ✨ Explore our beautiful 2-Piece &amp; 3-Piece Col..." 
+               style="width:100%; height:100%; object-fit:cover; display:block;" 
+               loading="lazy" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:10.5px; color:var(--text-secondary); background:var(--bg-app);">
+            <span style="font-size:18px;">📷</span>
+            <span style="margin-top:4px; font-weight:600; line-height:1.2;">Media Preview Expired</span>
+            <span style="font-size:9.5px; opacity:0.75; margin-top:2px;">(Signed CDN link)</span>
+          </div>
+        </div>
+        <div style="flex-grow:1; min-width:0; display:flex; flex-direction:column;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:6px;">Original Caption:</div>
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:12px 14px; font-size:12.5px; color:var(--text-primary); line-height:1.55; flex-grow:1; max-height:120px; overflow-y:auto;">
+            ✨ RIDA’S BOUTIQUE &amp; STITCHING ✨<br><br>Explore our beautiful 2-Piece &amp; 3-Piece Collections from your favourite original brands!<br><br>🌸 SILAI PRET | Limelight | Sapphire | Ethnic | Saya | Charizma | Armaas &amp; Many More!<br><br>Beautiful Prints, Embroidery &amp; Stylish Designs – All Available at Our Boutique.<br><br>📲 WhatsApp: 0535741766<br>📩 For prices &amp; further details, message us on WhatsApp.<br><br>📍 ISKAN Building 6, Dammam, Saudi Arabia<br><br>📸 Instagram: https://www.instagram.com/ridasboutique.sa<br>🎵 TikTok: https://www.tiktok.com/@ridasboutique.sa#ridasboutique #originalbrands
+          </div>
+        </div>
+      </div>
+
+      <div style="background:rgba(239,68,68,0.06); border-left:3px solid #EF4444; border-radius:0 6px 6px 0; padding:12px 14px; margin-bottom:14px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#DC2626; font-weight:700; margin-bottom:4px;">Messaging & Hook Diagnostic:</div>
+        <div style="font-size:12.5px; color:var(--text-primary); line-height:1.55;">
+          The caption opens with a descriptive announcement rather than a scroll-stopping hook, missing an opportunity to drive saves and comment velocity <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:11px; margin-top:4px;">[How the Instagram Algorithm Works in 2026]</span>.
+        </div>
+      </div>
+
+      <div style="background:rgba(16,185,129,0.06); border-left:3px solid #10B981; border-radius:0 6px 6px 0; padding:14px; margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:#059669; font-weight:700;">Suggested Purpose-Aligned Rewrite:</div>
+          <button onclick="copySpecificText('rewrite_6', this)" style="background:#fff; border:1px solid #10B981; color:#059669; font-size:11px; font-weight:600; border-radius:4px; padding:3px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            Copy Rewrite
+          </button>
+        </div>
+        <div id="rewrite_6" style="font-size:13px; color:var(--text-primary); line-height:1.6; white-space:pre-line; font-weight:500;">
+✨ Crafted to stand out in every detail — discover the signature experience by Rida.
+
+✨ RIDA’S BOUTIQUE &amp; STITCHING ✨
+
+Explore our beautiful 2-Piece &amp; 3-Piece Collections from your favourite original brands!
+
+🌸 SILAI PRET | Limelight | Sapphire | Ethnic | Saya | Charizma | Armaas &amp; Many More!
+
+Beautiful P
+
+🔗 Tap the link in bio or DM us to reserve yours today.
+        </div>
+      </div>
+
+      
+      <div style="margin-top:14px; border-top:1px solid var(--border-subtle); padding-top:12px;">
+        <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.04em; color:var(--text-secondary); font-weight:700; margin-bottom:8px;">
+          Detailed Strategic Change Breakdown:
+        </div>
+        
+          <div style="background:var(--bg-app); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:12px; line-height:1.45;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px; flex-wrap:wrap; gap:4px;">
+              <div><strong style="color:var(--text-secondary); font-size:11px; text-transform:uppercase;">Original:</strong> <span style="color:var(--text-primary);">Feature-first opening line</span></div>
+              <div><strong style="color:#059669; font-size:11px; text-transform:uppercase;">→ Optimized:</strong> <span style="color:var(--text-primary); font-weight:500;">Value-driven hook + direct DM/Bio CTA</span></div>
+            </div>
+            <div style="color:var(--text-secondary); font-size:11.5px; margin-top:3px;">
+              <strong>Strategic Why:</strong> Increases dwell time, saves, and direct conversion inquiries <span style="display:inline-block; background:rgba(15,118,110,0.12); color:#0F766E; padding:1px 6px; border-radius:4px; font-weight:600; font-size:10.5px; margin-left:6px;">[How the Instagram Algorithm Works in 2026]</span>
+            </div>
+          </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function copySpecificText(elemId, btnEl) {
+      const el = document.getElementById(elemId);
+      if (!el) return;
+      navigator.clipboard.writeText(el.innerText.trim()).then(() => {
+        if (btnEl) {
+          const orig = btnEl.innerText;
+          btnEl.innerText = "Copied ✓";
+          setTimeout(() => { btnEl.innerText = orig; }, 1600);
+        }
+      });
+    }
+  </script>
+</body>
+</html>
